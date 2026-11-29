@@ -115,5 +115,6 @@ The old file's deferral table (HANDOFF b4f56a2:BUILD/STATE.md) was not carried o
 These are open now:
 
 - The other Droid Utility Devices (Stun Ray, Flame Thrower and the rest), in the same slot and Use action with K2's charges, and enemy and AI use of the arm (the owner, 2026-11-29): later.
+- The arm's key y is provisional (MAIN, 2026-11-29, B): K2 uses a hostile device from its right-hand target action, key 3 ("Activate Right Action", k2_keymap.2da), shared with grenades; that route gets its own ruling with the Stun Ray and Flame Thrower. K2's Y is "Clear Combat Action".
 - The K2 session list: MAIN_WORK playtest/K2-SESSION-LIST.md, kept current by CODER (MAIN, 2026-11-21). Every K2-session item goes there.
 - CODER's seed lives in the claude.ai project, not on this machine (MAIN, 2026-11-20). Its section 0 is the paste-block rule, logged under PT-2752.

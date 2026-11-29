@@ -36,7 +36,7 @@ The proposal is the icon of the nearest game item WITH art: the same base type, 
 | Presence Package | `a_imp1_13` | an item of ours | k2:ii_implant1_002 (Reflex Package, same category) |
 | Fortitude Package | `a_imp1_02` | an item of ours | k2:ii_implant1_002 (Reflex Package, same category) |
 | Will Package | `a_imp1_03` | an item of ours | k2:ii_implant1_002 (Reflex Package, same category) |
-| Shock Arm | `a_shockarm_01` | an item of ours | none |
+| Shock Arm | `a_shockarm_01` | an item of ours | K2's `d_t3m4_01` (its Droid Shock Arm, spells.2da 278; MAIN, `PT-2752`, 2026-11-29) |
 | Advanced Shock Arm | `a_shockarm_02` | an item of ours | none |
 | Dockworker's Treads | `a_boots_01` | an item of ours | none |
 | Spacer's Magboots | `a_boots_02` | an item of ours | none |

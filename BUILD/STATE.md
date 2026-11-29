@@ -1,7 +1,7 @@
 # STATE — every repository, branch and worktree, as found on disk
 
 **REBUILT FROM FILES, 2026-11-20 (about 21:15), by CODER, on MAIN's order (`PT-2752`, 2026-11-20, "your handover note is stale").
-Heads updated at the TEST 274 hash's push sitting, 2026-11-20 (about 22:00), at the next hash's, 2026-11-21 (about 08:00), the gen_feats hash's, 2026-11-21 (about 12:40), the Hardened Chassis hash's, 2026-11-21 (about 14:00), the asides hash's, 2026-11-21 (about 16:30), the lines and droid tiers hash's, 2026-11-21 (about 19:20), the spacing and Navigation lock hashes', 2026-11-22, the TEST 278 hash's, 2026-11-23 (morning), the Recommended hash's, 2026-11-23 (about 11:30), the level-up attribute hash's, 2026-11-23 (about 13:00), the TEST 280 and droid level-up hashes', pushed together, 2026-11-28, and the pane hash's, 2026-11-28 (later).**
+Heads updated at the TEST 274 hash's push sitting, 2026-11-20 (about 22:00), at the next hash's, 2026-11-21 (about 08:00), the gen_feats hash's, 2026-11-21 (about 12:40), the Hardened Chassis hash's, 2026-11-21 (about 14:00), the asides hash's, 2026-11-21 (about 16:30), the lines and droid tiers hash's, 2026-11-21 (about 19:20), the spacing and Navigation lock hashes', 2026-11-22, the TEST 278 hash's, 2026-11-23 (morning), the Recommended hash's, 2026-11-23 (about 11:30), the level-up attribute hash's, 2026-11-23 (about 13:00), the TEST 280 and droid level-up hashes', pushed together, 2026-11-28, the pane hash's, 2026-11-28 (later), and the extractor hash's, 2026-11-28 (evening).**
 The file before this one was last changed 2026-10-03 (HANDOFF b4f56a2) and is not trusted: nothing in it was carried over unchecked.
 Every line below comes from `git` on this machine (fetched at the time of writing), the MAIN_WORK ledger (`playtest/PLAYTEST-RULINGS-01.md`,
 PT-2752 entries from 2026-11-17 on), or a file named beside it. Rewritten in full each time, never appended.
@@ -12,18 +12,22 @@ All shared clones are clean and at their origin/main once this push sitting land
 
 | Repository | Shared head | origin/main | Notes |
 |---|---|---|---|
-| `KOTOR-RPG-APP` | `b6502e1` | `b6502e1` | on e6393df: the pane hash. 3fdd2b3 (K2's Skill Rank, Bonus and Total Rank rows on the Skills pane), 69eced5 (Bonus read through the in-game sheet's fold, the ability modifier included, on the pane and the hub's readout; a zero written "0"), b6502e1 (a class closed to every droid refused in the base classes' one sentence). FULL at b6502e1 6142 passed, 0 failed, 22m05s |
-| `KOTOR_RPG_MAIN_WORK` | `1f4b18bc` | `1f4b18bc` | on Docs' 9d295189 (the class entry heading) and Tester's 8803c6fe (TEST 281 rerun media): the ledger lines (281f0e50, 09dc21a6) and classes.json regenerated for the heading's two added lines (1f4b18bc, provenance only) |
+| `KOTOR-RPG-APP` | `d6a6d00` | `d6a6d00` | on b6502e1 (the pane hash, TEST 282's build): d6a6d00 cites CLASS-ROSTER-01's primary-ability table at 1128-1146. No game behaviour changes. FULL at d6a6d00 6142 passed, 0 failed, 22m43s |
+| `KOTOR_RPG_MAIN_WORK` | `44e49e24` | `44e49e24` | on 1f4b18bc: the ledger lines (a925c6e3, 44e49e24) and extract_classes.py finding the block by CLASS ENTRY, AS DATA and stopping loudly when it is missing or empty, with test_extract_classes_entry in the gate (f27246e6) |
 | `Shelf` | `1aec786` | `1aec786` | unchanged in this sitting; on 966cf6a: 90a4388 (the Sith Assassin's spread), 1aec786 (the ten base classes' closed:droid) (the folder is a symlink to ~/.local/share/kotor-rpg/packages) |
 | `Lodestar` | `a554b93` | `a554b93` | |
 | `Loom` | `9a1c3ef` | `9a1c3ef` | |
 | `Lens` | `e449221` | `e449221` | |
 | `Atlas` | `0b7cc47` | `0b7cc47` | |
-| `HANDOFF` | this commit | `ddfcd2e` before it | |
+| `HANDOFF` | this commit | `8dae9f3` before it | |
 
 KOTOR-RPG-APP-owner (the owner's clone) is at fcf7d0c, 282 commits behind app origin/main and clean. It's the owner's, not CODER's, and was not touched.
 
-## The pane hash — pushed in this sitting (accepted by MAIN, `PT-2752`, 2026-11-28)
+## The extractor hash — pushed in this sitting (accepted by MAIN, `PT-2752`, 2026-11-28)
+
+- extract_classes.py finds the class entry block by "CLASS ENTRY, AS DATA" and stops, naming that heading and writing nothing, when the heading is missing or the block holds no entries. test_extract_classes_entry.py (in the gate) runs a control and both breaks. The app's two citations read 1128-1146. Tester's TEST 282 stays on b6502e1.
+
+## The pane hash — pushed 2026-11-28 (accepted by MAIN, `PT-2752`, 2026-11-28)
 
 - The Skills pane (creation and level-up) shows K2's three rows, Skill Rank, Bonus and Total Rank (StrRefs 1579, 32129, 41904). Bonus is the in-game sheet's: Lodestar's skillRollTerms, the ability modifier included; the level-up page reads the sheet's own _sheetBonus, and the chargen hub's readout reads the same fold. The "maximum rank" line stays the cap. A zero is "0" on the pane and the hub's readout, as on the sheet. Bed a_skill_pane_reads_k2s_three_rows_test (a Battle droid at INT 10, a Human at INT 14, a Human control). Mutants 6 of 6.
 - A class closed to every droid (closed:droid, base or prestige) is refused in one sentence, "A droid cannot take this class."; unmetEntry lists no "Closed to droids". The chassis lines stay. Mutants 3 of 3.
@@ -66,11 +70,11 @@ Nothing was discarded or pruned.
 
 | Worktree | Repository | Branch | Last commit | Ahead / behind origin | Uncommitted |
 |---|---|---|---|---|---|
-| app-t272 | app | coder-t275 | b6502e1 11-28 | 0 / 0 (pushed) | none |
+| app-t272 | app | coder-t275 | d6a6d00 11-28 | 0 / 0 (pushed) | none |
 | app-arrows | app | coder-arrows | bdbf45d 11-19 14:43 | 0 / 12 (merged) | none |
 | app-icons | app | coder-icons | 0e383ee 11-19 19:23 | 0 / 10 (merged) | none |
 | app-t271 | app | coder-t271 | fb449fe 11-19 17:33 | 0 / 11 (merged) | none |
-| mainwork | MAIN_WORK | coder-wip | 1f4b18bc 11-28 | 0 / 0 (pushed) | none |
+| mainwork | MAIN_WORK | coder-wip | 44e49e24 11-28 | 0 / 0 (pushed) | none |
 | xdg/kotor-rpg/packages | Shelf | coder-wip | 1aec786 11-23 | 0 / 0 (pushed) | none |
 | loom-warn | Loom | coder-warn | 9a1c3ef 11-18 22:07 | 0 / 0 (merged) | none |
 | t263-state/a | a throwaway clone of Atlas (the "behind origin" bed) | main | 4636ddb 11-18 07:34 "t" | 1 / 0 against its local origin | none |
@@ -85,7 +89,6 @@ Other local branches, all old and not CODER's current work: app backup/pre-reins
 The old file's deferral table (HANDOFF b4f56a2:BUILD/STATE.md) was not carried over: it is from 2026-10-03 and was not checked against the ledger.
 These are open now:
 
-- The app's two citations of CLASS-ROSTER-01's primary-ability table (records.dart, recommended_at_level_up_test) read 1126-1144; Docs' heading lines moved it to 1128-1146. The next app hash.
 - The double spaces that reach the screen (MAIN, 2026-11-23): with Evasion's note and the Salvage line; skip class_arrays.toml weapon (its colour separator); check the 16 item descriptions against K2's dialog.tlk.
 - audit_source gets a test of its own (MAIN, 2026-11-21): a header without HAND-MAINTAINED fails, one saying "Generated by scripts/" fails. A later hash.
 - The K2 session list: MAIN_WORK playtest/K2-SESSION-LIST.md, kept current by CODER (MAIN, 2026-11-21). Every K2-session item goes there.

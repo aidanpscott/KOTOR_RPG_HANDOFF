@@ -969,7 +969,9 @@
 | **Tech Specialist** | **Engineer 6 or Machinist 6** | — |
 | **Beast Master** | **Scout 6 or Treasure Hunter 6** | `Beast Handling` 8 — `PT-237` |
 
-#### ⚠⚠ PRESTIGE ENTRY, AS DATA — the live table, read by the level-up Class page (owner via MAIN, 2026-10-22, `PT-2752`, TEST 191 gap 3)
+#### ⚠⚠ CLASS ENTRY, AS DATA (was PRESTIGE ENTRY, AS DATA) — the live table, read by the level-up Class page (owner via MAIN, 2026-10-22, `PT-2752`, TEST 191 gap 3)
+
+**Base classes appear here only for their droid access** (`closed:droid`), since they have no other entry requirement.
 
 Every prestige class also needs a free class slot (**three classes, maximum**, `PT-723`); that is checked for all and is not repeated below. **⚠ NO CHARACTER-LEVEL GATE (owner via MAIN, 2026-10-23, `PT-2752`, the latest decision):** `PT-142`'s *"character level 10"* is superseded by `PT-581` (the most recent ruling, which reads entry as the parent's 6 plus one: *"the earliest Droid Master IS character level 7"*), as `PT-358` already read the Beast Master. **⚠ TWO MORE TOKENS (owner, 2026-10-23):** `alignment:light` / `alignment:dark` — a Jedi prestige class needs **Neutral or a light band**, a Sith one **Neutral or a dark band** (`ALIGNMENT-01-v3 §1.1`; `PT-1005`'s *"alignment fits the side"*; the teacher is story, the GM's, and not checked); `closed:` / `only:` — the droid chassis a class is closed to (`droid` is every chassis) or the only ones open (§3b). `+` joins holdings; `|` separates alternatives; `base 6` is any of the nineteen base classes at 6 (Force base included, Saboteur included), `force-base 6` any Force base class at 6. Compiled from this file's live tables (above, `:447–452`, `PT-628` at `:481–489`) and the ledger forward (`PT-225`, `PT-237`, `PT-553`, `PT-579`, `PT-578`, `PT-1006`, `PT-2517`).
 

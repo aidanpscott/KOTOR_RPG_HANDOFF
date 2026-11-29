@@ -1,7 +1,7 @@
 # STATE — every repository, branch and worktree, as found on disk
 
 **REBUILT FROM FILES, 2026-11-20 (about 21:15), by CODER, on MAIN's order (`PT-2752`, 2026-11-20, "your handover note is stale").
-Heads updated at the TEST 274 hash's push sitting, 2026-11-20 (about 22:00), at the next hash's, 2026-11-21 (about 08:00), the gen_feats hash's, 2026-11-21 (about 12:40), the Hardened Chassis hash's, 2026-11-21 (about 14:00), the asides hash's, 2026-11-21 (about 16:30), the lines and droid tiers hash's, 2026-11-21 (about 19:20), the spacing and Navigation lock hashes', 2026-11-22, the TEST 278 hash's, 2026-11-23 (morning), the Recommended hash's, 2026-11-23 (about 11:30), the level-up attribute hash's, 2026-11-23 (about 13:00), the TEST 280 and droid level-up hashes', pushed together, 2026-11-28, the pane hash's, 2026-11-28 (later), the extractor hash's, 2026-11-28 (evening), the small hash's, 2026-11-29, and the item_text hash's, 2026-11-29 (later).**
+Heads updated at the TEST 274 hash's push sitting, 2026-11-20 (about 22:00), at the next hash's, 2026-11-21 (about 08:00), the gen_feats hash's, 2026-11-21 (about 12:40), the Hardened Chassis hash's, 2026-11-21 (about 14:00), the asides hash's, 2026-11-21 (about 16:30), the lines and droid tiers hash's, 2026-11-21 (about 19:20), the spacing and Navigation lock hashes', 2026-11-22, the TEST 278 hash's, 2026-11-23 (morning), the Recommended hash's, 2026-11-23 (about 11:30), the level-up attribute hash's, 2026-11-23 (about 13:00), the TEST 280 and droid level-up hashes', pushed together, 2026-11-28, the pane hash's, 2026-11-28 (later), the extractor hash's, 2026-11-28 (evening), the small hash's, 2026-11-29, the item_text hash's, 2026-11-29 (later), and the sheet hash's, 2026-11-29 (evening).**
 The file before this one was last changed 2026-10-03 (HANDOFF b4f56a2) and is not trusted: nothing in it was carried over unchecked.
 Every line below comes from `git` on this machine (fetched at the time of writing), the MAIN_WORK ledger (`playtest/PLAYTEST-RULINGS-01.md`,
 PT-2752 entries from 2026-11-17 on), or a file named beside it. Rewritten in full each time, never appended.
@@ -12,18 +12,22 @@ All shared clones are clean and at their origin/main once this push sitting land
 
 | Repository | Shared head | origin/main | Notes |
 |---|---|---|---|
-| `KOTOR-RPG-APP` | `829fc2b` | `829fc2b` | unchanged in this sitting; on d6a6d00: 829fc2b, the hub's skills table drawn from the Skills page's open-skill set (skillsOpenTo). TEST 283's build. FULL at 829fc2b on Shelf 6699180 6144 passed, 0 failed, 22m37s |
-| `KOTOR_RPG_MAIN_WORK` | `0bf9c934` | `0bf9c934` | on 4c0f3236 (Tester's TEST 283 media): 1eae382c (accepted as 0165f49c, rebased with no content change), item_text.json regenerated, check_item_text_fresh and test_item_description_note in the gate, a_shockarm_02's naming line in its note; 0bf9c934, audit_duplicates passing a save folder's own autosave.world.json only when every copy is in a .marks folder, with test_audit_duplicates in the gate; 0feabae1 and 298afaf2 the ledger lines |
-| `Shelf` | `6699180` | `6699180` | on 351e77a: 6699180, a_shockarm_02's naming line moved from its description to its note (the folder is a symlink to ~/.local/share/kotor-rpg/packages) |
+| `KOTOR-RPG-APP` | `c0e0a5f` | `c0e0a5f` | on 829fc2b: c0e0a5f, the in-game Abilities sheet's skills drawn from skillsOpenTo (the hub's and the Skills page's one set), with a_droids_sheet_lists_its_open_skills_test. FULL at c0e0a5f 6147 passed, 0 failed, 22m30s (a rerun: the first hit the zz-intruder-probe shelf race) |
+| `KOTOR_RPG_MAIN_WORK` | `73ada73a` | `73ada73a` | on 0bf9c934: the ledger lines b06f8c50 (TEST 283 filed) and 73ada73a (the sheet hash, the Shock Arm and the plating) |
+| `Shelf` | `6699180` | `6699180` | unchanged in this sitting; on 351e77a: 6699180, a_shockarm_02's naming line moved from its description to its note (the folder is a symlink to ~/.local/share/kotor-rpg/packages) |
 | `Lodestar` | `a554b93` | `a554b93` | |
 | `Loom` | `9a1c3ef` | `9a1c3ef` | |
 | `Lens` | `e449221` | `e449221` | |
 | `Atlas` | `0b7cc47` | `0b7cc47` | |
-| `HANDOFF` | this commit | `3169728` before it | |
+| `HANDOFF` | this commit | `ac8a40c` before it | |
 
 KOTOR-RPG-APP-owner (the owner's clone) is at fcf7d0c, 282 commits behind app origin/main and clean. It's the owner's, not CODER's, and was not touched.
 
-## The audit_duplicates and item_text hashes — pushed together in this sitting (accepted by MAIN, `PT-2752`, 2026-11-29)
+## The sheet hash — pushed in this sitting (accepted by MAIN, `PT-2752`, 2026-11-29)
+
+- The in-game Abilities sheet lists a droid's open skills only (skillsOpenTo, gated by the player's or a companion's chassis record), so the hub, the Skills page and the sheet list one set.
+
+## The audit_duplicates and item_text hashes — pushed 2026-11-29 (accepted by MAIN, `PT-2752`, 2026-11-29)
 
 - The first sitting for item_text stopped: audit_duplicates blocked on TEST 283's media (three autosave.world.json, one per save folder, by design). Option (a): the name is exempt only when every copy sits in its own .marks folder; the same name anywhere else, or any other repeated basename, still blocks (test_audit_duplicates).
 
@@ -80,11 +84,11 @@ Nothing was discarded or pruned.
 
 | Worktree | Repository | Branch | Last commit | Ahead / behind origin | Uncommitted |
 |---|---|---|---|---|---|
-| app-t272 | app | coder-t275 | 829fc2b 11-29 | 0 / 0 (pushed) | none |
+| app-t272 | app | coder-t275 | c0e0a5f 11-29 | 0 / 0 (pushed) | none |
 | app-arrows | app | coder-arrows | bdbf45d 11-19 14:43 | 0 / 12 (merged) | none |
 | app-icons | app | coder-icons | 0e383ee 11-19 19:23 | 0 / 10 (merged) | none |
 | app-t271 | app | coder-t271 | fb449fe 11-19 17:33 | 0 / 11 (merged) | none |
-| mainwork | MAIN_WORK | coder-wip | 0bf9c934 11-29 | 0 / 0 (pushed) | none |
+| mainwork | MAIN_WORK | coder-wip | 73ada73a 11-29 | 0 / 0 (pushed) | none |
 | handoff | HANDOFF (a private clone, MAIN 2026-11-29: shared trees hold origin's main only) | coder-wip | this commit 11-29 | 0 / 0 (pushed) | none |
 | xdg/kotor-rpg/packages | Shelf | coder-wip | 6699180 11-29 | 0 / 0 (pushed) | none |
 | loom-warn | Loom | coder-warn | 9a1c3ef 11-18 22:07 | 0 / 0 (merged) | none |
@@ -100,5 +104,7 @@ Other local branches, all old and not CODER's current work: app backup/pre-reins
 The old file's deferral table (HANDOFF b4f56a2:BUILD/STATE.md) was not carried over: it is from 2026-10-03 and was not checked against the ledger.
 These are open now:
 
+- The next small hash (MAIN, 2026-11-29): a bed for a companion droid's sheet (the _droidSkillsRec branch), and the_shelf_a_test_sees_is_private_test writing its probe into a scratch shelf, never the real one (the -j 3 race).
+- The Shock Arm and the chassis plating (MAIN, 2026-11-29, option (a)): a plan to MAIN first, then its own hash. The plating is Type 2 by PT-776 if MAIN rules so; WEAPON-MATRIX-01:134 still reads Type 1.
 - The K2 session list: MAIN_WORK playtest/K2-SESSION-LIST.md, kept current by CODER (MAIN, 2026-11-21). Every K2-session item goes there.
 - CODER's seed lives in the claude.ai project, not on this machine (MAIN, 2026-11-20). Its section 0 is the paste-block rule, logged under PT-2752.

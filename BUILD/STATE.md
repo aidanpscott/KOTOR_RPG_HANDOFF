@@ -125,6 +125,9 @@ These are open now:
 
 - The 2a/2b hash, held, reported to MAIN before pushing (MAIN, 2026-11-29): app de884a7, Lodestar 4c8e3fa, MAIN_WORK 2f8302f8, Shelf 0d9b5d8. Waiting on MAIN for the Military Droid grant (Type 3 refused at level 1: options a/b/c) and the strike line's " — at least 1" wording. At push: Lodestar first, then the app's lock to it, then a FULL at that hash.
 - K2-SESSION-LIST item 13 holds what only a capture settles about the combat bar.
+- The Military Droid's grant, K2's Droid Modular Plating Mark I (d_armor_02, medium), is legal at level 1 only because plating proficiency is not enforced (the owner, 2026-11-30, Q1 (a)): if it is ever enforced, Military Droid's grant must be re-ruled (Plating Proficiency Medium is a level-7 feat).
+- Guided Strike and the other lightsaber form openings that pair a power with a swing (Sarlacc Sweep, Deflecting Slash, Guided Strike, Vornskr's Ferocity): a build slice for later (MAIN, 2026-11-30, TEST 286 odd one 6). Absent from the bar until built.
+- The Consular's and Sith Inquisitor's kit "1 tier-1 saber upgrade, chosen or rolled" never reaches the bag (MAIN, 2026-11-30, TEST 286 odd one 8): reported, awaiting its own ruling.
 - TEST 285's report-only odd ones (MAIN, 2026-11-29): the purse selling the kit after 2a, the purse store's revert to Standard Gear, a Scout's Attacks Recommended, the Marksman Rifle's blank icon and the Shock Arm's bare store pane. Reported, nothing changed.
 - K2-SESSION-LIST item 14 (K2's Equip box for an unarmed droid) stays open; 2b (i) draws "—" meanwhile.
 - The other Droid Utility Devices (Stun Ray, Flame Thrower and the rest), in the same slot and Use action with K2's charges, and enemy and AI use of the arm (the owner, 2026-11-29): later.

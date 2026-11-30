@@ -33,7 +33,7 @@
 
 **⚠ `ENGINE-SPEC-04-COMBAT §5`'s *"a mode, not a multiplier"* is superseded by `PT-666` (the owner).** The Difficulty setting IS a damage multiplier: K2's numbers, ×0.5 / ×1.0 / ×1.5.
 
-**Rounding:** the multiplier rounds down, but a hit that does damage always does at least 1 (`PT-1622`).
+**Rounding:** the multiplier rounds down, but a hit that does damage always does at least 1 (`PT-1622`; confirmed by the owner, `PT-2752`, 2026-11-29). See `RULES-01-v2 §2` for the full rule.
 
 **What's scaled:** blows, shots, grenades and powers from outside the party, against the party. Not mines, hazards, ongoing damage or the bleed. Enemies take normal damage (the owner, `PT-2752`, 2026-11-09).
 

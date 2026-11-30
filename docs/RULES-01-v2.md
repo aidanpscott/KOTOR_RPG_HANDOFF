@@ -70,6 +70,8 @@ resolve(check_type, actor, target?, context) → Resolution
 11. **Fire outcome hooks** — `on_hit`, `on_miss`, `on_damage`, `on_kill` as applicable, in priority order (§3.1).
 12. **Emit `Resolution`.**
 
+**A hit always deals at least 1** (the owner, `PT-1622`; confirmed `PT-2752`, 2026-11-29). The damage roll plus all its modifiers cannot go below 1 on a hit. Anything applied after the roll — resistance or immunity by kind, halving on a made save, a shield's absorption — still applies afterwards, and can reduce it below 1. The fight log marks a raised hit with the words " — at least 1" (the owner, `PT-2752`, 2026-11-30).
+
 ### 2.1 Resolution returns a breakdown, never an integer
 
 ```yaml

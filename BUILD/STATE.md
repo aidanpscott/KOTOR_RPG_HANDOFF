@@ -1,29 +1,35 @@
 # STATE — every repository, branch and worktree, as found on disk
 
 **REBUILT FROM FILES, 2026-11-20 (about 21:15), by CODER, on MAIN's order (`PT-2752`, 2026-11-20, "your handover note is stale").
-Heads updated at the TEST 274 hash's push sitting, 2026-11-20 (about 22:00), at the next hash's, 2026-11-21 (about 08:00), the gen_feats hash's, 2026-11-21 (about 12:40), the Hardened Chassis hash's, 2026-11-21 (about 14:00), the asides hash's, 2026-11-21 (about 16:30), the lines and droid tiers hash's, 2026-11-21 (about 19:20), the spacing and Navigation lock hashes', 2026-11-22, the TEST 278 hash's, 2026-11-23 (morning), the Recommended hash's, 2026-11-23 (about 11:30), the level-up attribute hash's, 2026-11-23 (about 13:00), the TEST 280 and droid level-up hashes', pushed together, 2026-11-28, the pane hash's, 2026-11-28 (later), the extractor hash's, 2026-11-28 (evening), the small hash's, 2026-11-29, the item_text hash's, 2026-11-29 (later), the sheet hash's, 2026-11-29 (evening), the scratch shelf hash's, 2026-11-29 (night), the Shock Arm hash's, 2026-11-29 (late), its Docs prose merge, 2026-11-29 (later), the purse hash's, 2026-11-29 (after TEST 284), and the combat-bar hash's, 2026-11-29 (after TEST 285).**
+Heads updated at the TEST 274 hash's push sitting, 2026-11-20 (about 22:00), at the next hash's, 2026-11-21 (about 08:00), the gen_feats hash's, 2026-11-21 (about 12:40), the Hardened Chassis hash's, 2026-11-21 (about 14:00), the asides hash's, 2026-11-21 (about 16:30), the lines and droid tiers hash's, 2026-11-21 (about 19:20), the spacing and Navigation lock hashes', 2026-11-22, the TEST 278 hash's, 2026-11-23 (morning), the Recommended hash's, 2026-11-23 (about 11:30), the level-up attribute hash's, 2026-11-23 (about 13:00), the TEST 280 and droid level-up hashes', pushed together, 2026-11-28, the pane hash's, 2026-11-28 (later), the extractor hash's, 2026-11-28 (evening), the small hash's, 2026-11-29, the item_text hash's, 2026-11-29 (later), the sheet hash's, 2026-11-29 (evening), the scratch shelf hash's, 2026-11-29 (night), the Shock Arm hash's, 2026-11-29 (late), its Docs prose merge, 2026-11-29 (later), the purse hash's, 2026-11-29 (after TEST 284), the combat-bar hash's, 2026-11-29 (after TEST 285), and the TEST 286 sitting's, (A) straight through, 2026-11-30 to 2026-12-01 (closed 06:32 EST).**
 The file before this one was last changed 2026-10-03 (HANDOFF b4f56a2) and is not trusted: nothing in it was carried over unchecked.
 Every line below comes from `git` on this machine (fetched at the time of writing), the MAIN_WORK ledger (`playtest/PLAYTEST-RULINGS-01.md`,
 PT-2752 entries from 2026-11-17 on), or a file named beside it. Rewritten in full each time, never appended.
 
 ## Heads — the shared clones in KOTOR_APP_PROJECT
 
-All shared clones are clean and at their origin/main once this push sitting lands (app, MAIN_WORK, Shelf and HANDOFF pushed together).
+All shared clones are clean and at their origin/main once this push sitting lands (Shelf, Lodestar, MAIN_WORK, Loom, the app and HANDOFF, in that order).
 
 | Repository | Shared head | origin/main | Notes |
 |---|---|---|---|
-| `KOTOR-RPG-APP` | `560aa68` | `560aa68` | on 0bd7724: 9715cc6 the combat bar draws the real thing (K2's i_attack and the spent action's own icon, the gear item used, the seven generated placeholders, the bar split by fight state, Treat and Repair outside a fight at no Action); dba0789 the_hotbar_test held to the ruled bar; 560aa68 the bar's bottom cycle arrow drawn as K2 does, its up arrow flipped vertically. FULL at 560aa68 (Shelf 4f827f2) 6184 passed, 0 failed, 23m12s |
-| `KOTOR_RPG_MAIN_WORK` | `3ca4fbea` | `3ca4fbea` | on 7307e6e7 (Tester's TEST 285 media): K2's i_attack extracted and the combat bar's placeholders generated and listed on ICONS-TO-CREATE (ade8e8a5's twin); extract_shell_frame writes only the textures named on its command line, with its bed in the gate (c46f058d's twin); the ledger lines to TEST 285's filing, the owner's 2a/2b rulings and the cycle-arrow ruling; K2-SESSION-LIST item 15 (does K2 floor a hit's damage at 1) |
-| `Shelf` | `4f827f2` | `4f827f2` | unchanged this sitting (0d9b5d8, the 2a plating, is held with the 2a/2b hash). On d5361d0: 4f827f2, the basic Shock Arm's icon = d_t3m4_01 (the folder is a symlink to ~/.local/share/kotor-rpg/packages) |
-| `Lodestar` | `a554b93` | `a554b93` | |
-| `Loom` | `9a1c3ef` | `9a1c3ef` | |
+| `KOTOR-RPG-APP` | `5a655c8` | `5a655c8` | on 560aa68: de884a7, 9ec17bb, bd2eadc, 50d6031 the 2a/2b hash (Battle and Assassin plating, a hit deals at least 1); 23579e4 TEST 286's fixes (Throw draws the grenade carried, the oval cleared when the turn passes, Repair with no droid in reach says so); 0479b7a companion faces, Treat's Action only, Overwatch in the attack column; f26c83e K2's Recommended on Purchase Gear and the credits row reopening the store; 5a655c8 the lock at Lodestar 4c8e3fa. FULL at 5a655c8 (Shelf 3467766) 6213 passed, 0 failed, 22m56s. Pushed 2026-12-01 06:32:34 EST |
+| `KOTOR_RPG_MAIN_WORK` | `5663aad8` | `5663aad8` | the joint re-extract of Docs' 5a18cc4b (programmings.json), PROGRAMMINGS-01:29 the Military Droid at Droid Modular Plating Mark I (130cr), the ledger to the sitting's (A) order. Pushed 2026-11-30 06:18 EST. Two later ledger lines (the GO orders of 2026-12-01) are held on the private coder-wip for the next hash |
+| `Shelf` | `3467766` | `3467766` | on d5361d0's line: 0d9b5d8 Battle and Assassin at Droid Impact Armor Mark I; 3467766 the Military Droid at Droid Modular Plating Mark I, the orphan Type 3 blueprint removed. Pushed 2026-11-30 06:17:44 EST, the window's start (the folder is a symlink to ~/.local/share/kotor-rpg/packages) |
+| `Lodestar` | `4c8e3fa` | `4c8e3fa` | a hit deals at least 1 (atLeastOne, the floored outcome). Pushed 2026-11-30 06:18 EST |
+| `Loom` | `2628a2d` | `2628a2d` | 1487a64 the palette guard's pour at 951 (the owner's two Shock Arms in droid-utility, Shelf d5361d0); 2628a2d the lock at Lodestar 4c8e3fa. Suite 472 passed, 0 failed. Pushed 2026-12-01 06:30:54 EST |
 | `Lens` | `e449221` | `e449221` | |
 | `Atlas` | `0b7cc47` | `0b7cc47` | |
-| `HANDOFF` | this commit | `38b1257` before it | |
+| `HANDOFF` | this commit | `89dbd9c` before it | fc10e0a the docs mirror refresh; bc33013 STATE's DEFERRED rows; this commit the heads |
 
 KOTOR-RPG-APP-owner (the owner's clone) is at fcf7d0c, 282 commits behind app origin/main and clean. It's the owner's, not CODER's, and was not touched.
 
-## The combat-bar hash — pushed in this sitting (accepted by MAIN, `PT-2752`, 2026-11-29)
+## The TEST 286 sitting — (A), straight through (MAIN, `PT-2752`, 2026-11-30 and 2026-12-01)
+
+- Order: Shelf, Lodestar and MAIN_WORK (2026-11-30 06:17-06:18 EST); stopped at the app's gate on check_engine_pin (Loom pinned behind Lodestar); stopped again on Loom's palette guard (949, the Shelf's pour is 951 since d5361d0); on MAIN's go, Loom 2628a2d (06:30:54), the app 5a655c8 (06:32:34), then HANDOFF.
+- The window when origin's Shelf was ahead of origin's app: 2026-11-30 06:17:44 EST to 2026-12-01 06:32:34 EST.
+- Tester gets TEST 287 on app 5a655c8 at MAIN's line.
+
+## The combat-bar hash — pushed 2026-11-29 (accepted by MAIN, `PT-2752`, 2026-11-29)
 
 - The combat bar draws the real thing (the owner's HUD note and MAIN's ruled list): the action slot is K2's i_attack until an action is spent, then that action's own icon or placeholder; the gear slot and Gear's column draw the item used; Treat draws the medpac carried, never on a droid; Dash and Rest are K2's empty frame, named on hover; the bar shows only what can be done in or out of a fight; Treat and Repair work outside a fight at no Action. Seven generated placeholders (gen_hud_placeholders.py, one index). extract_shell_frame.py writes only the textures it is named. The bottom cycle arrow points down: K2's lbl_miarr_1 flipped vertically (the owner, 2026-11-29). Tester gets TEST 286 on this hash.
 
@@ -102,20 +108,21 @@ Nothing was discarded or pruned.
 
 | Worktree | Repository | Branch | Last commit | Ahead / behind origin | Uncommitted |
 |---|---|---|---|---|---|
-| app-t272 | app | coder-t275 | de884a7 11-29 | 1 / 0: the 2a/2b hash, held for MAIN (report before push); FULL needs its own hash once Lodestar 4c8e3fa is pushed and the lock moved | none (pubspec_overrides for Lodestar set aside as ~/.cache/kotor-coder/pubspec_overrides.lodestar-4c8e3fa.yaml) |
+| app-t272 | app | coder-t275 | 5a655c8 11-30 06:18 | 0 / 0 (pushed) | none (pubspec_overrides for Lodestar set aside as ~/.cache/kotor-coder/pubspec_overrides.lodestar-4c8e3fa.yaml) |
 | app-arrows | app | coder-arrows | bdbf45d 11-19 14:43 | 0 / 12 (merged) | none |
 | app-icons | app | coder-icons | 0e383ee 11-19 19:23 | 0 / 10 (merged) | none |
 | app-t271 | app | coder-t271 | fb449fe 11-19 17:33 | 0 / 11 (merged) | none |
-| mainwork | MAIN_WORK | coder-wip | 2f8302f8 11-29 | 1 / 0: the 2a rows (STARTING-EQUIPMENT-01 Armour, WEAPON-MATRIX-01:134, starting_equipment.json, upgrades.json), held with the 2a/2b hash | none |
-| handoff | HANDOFF (a private clone, MAIN 2026-11-29: shared trees hold origin's main only) | coder-wip | this commit 11-29 | 0 / 0 (pushed) | none |
-| xdg/kotor-rpg/packages | Shelf | coder-wip | 0d9b5d8 11-29 | 1 / 0: Battle and Assassin's chassis_items at Droid Impact Armor Mark I, held with the 2a/2b hash | none |
-| lodestar-wip | Lodestar | coder-wip | 4c8e3fa 11-29 | 1 / 0: a hit deals at least 1 (atLeastOne), held with the 2a/2b hash | none |
+| mainwork | MAIN_WORK | coder-wip | 55b2483a 12-01 06:27 | 2 / 0: the two GO orders of 2026-12-01 in the ledger, held for the next hash | none |
+| handoff | HANDOFF (a private clone, MAIN 2026-11-29: shared trees hold origin's main only) | coder-wip | this commit 12-01 | 0 / 0 (pushed) | none |
+| xdg/kotor-rpg/packages | Shelf | coder-wip | 3467766 11-30 04:05 | 0 / 0 (pushed) | none |
+| lodestar-wip | Lodestar | coder-wip | 4c8e3fa 11-29 20:12 | 0 / 0 (pushed) | none |
+| loom-wip | Loom (a real clone, made 2026-12-01 on MAIN's order) | coder-wip | 2628a2d 12-01 06:27 | 0 / 0 (pushed) | none |
 | loom-warn | Loom | coder-warn | 9a1c3ef 11-18 22:07 | 0 / 0 (merged) | none |
 | t263-state/a | a throwaway clone of Atlas (the "behind origin" bed) | main | 4636ddb 11-18 07:34 "t" | 1 / 0 against its local origin | none |
 | wt-111-merge | the-uninvited (not KOTOR) | detached | b0f493f 11-19 11:42 | on origin/feature/SCRUM-111-terminal-ui | build-config.log (untracked) |
 
 Also in the folder, not git: full-*.log (FULL stamps), gate-*.txt, m27x*.json (mutant lists), mut/ (the mutant runner), reco/ (the Recommended table's draft scripts), and the probe, worldscale and biomeshot scratch folders.
-Elsewhere: the old session's prunable Lodestar worktree entry was pruned 2026-11-29 and its branch name reused for lodestar-wip (the old coder-wip was fully on origin/main). ~/.cache/kotor-coder/Lodestar is a symlink to the shared Lodestar, not a clone.
+Elsewhere: the old session's prunable Lodestar worktree entry was pruned 2026-11-29 and its branch name reused for lodestar-wip (the old coder-wip was fully on origin/main). ~/.cache/kotor-coder/Lodestar and ~/.cache/kotor-coder/Loom are symlinks to the shared trees, not clones: Loom's 2026-12-01 suite ran in the shared tree by that mistake, and was put back. loom-wip is the private Loom.
 Other local branches, all old and not CODER's current work: app backup/pre-reinstall-local-2026-10-01 (45 ahead), app rescue/pc-2026-09-28 (1), HANDOFF rescue/pc-2026-09-28 (1), MAIN_WORK in-game-batch-4 (1).
 
 ## DEFERRED (`PT-1608`)

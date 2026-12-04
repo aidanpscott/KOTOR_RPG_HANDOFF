@@ -1,7 +1,7 @@
 # STATE — every repository, branch and worktree, as found on disk
 
 **REBUILT FROM FILES, 2026-11-20 (about 21:15), by CODER, on MAIN's order (`PT-2752`, 2026-11-20, "your handover note is stale").
-Heads updated at the TEST 274 hash's push sitting, 2026-11-20 (about 22:00), at the next hash's, 2026-11-21 (about 08:00), the gen_feats hash's, 2026-11-21 (about 12:40), the Hardened Chassis hash's, 2026-11-21 (about 14:00), the asides hash's, 2026-11-21 (about 16:30), the lines and droid tiers hash's, 2026-11-21 (about 19:20), the spacing and Navigation lock hashes', 2026-11-22, the TEST 278 hash's, 2026-11-23 (morning), the Recommended hash's, 2026-11-23 (about 11:30), the level-up attribute hash's, 2026-11-23 (about 13:00), the TEST 280 and droid level-up hashes', pushed together, 2026-11-28, the pane hash's, 2026-11-28 (later), the extractor hash's, 2026-11-28 (evening), the small hash's, 2026-11-29, the item_text hash's, 2026-11-29 (later), the sheet hash's, 2026-11-29 (evening), the scratch shelf hash's, 2026-11-29 (night), the Shock Arm hash's, 2026-11-29 (late), its Docs prose merge, 2026-11-29 (later), the purse hash's, 2026-11-29 (after TEST 284), the combat-bar hash's, 2026-11-29 (after TEST 285), the TEST 286 sitting's, (A) straight through, 2026-11-30 to 2026-12-01 (closed 06:32 EST), and the tooling hash's, 2026-12-01 (07:10).**
+Heads updated at the TEST 274 hash's push sitting, 2026-11-20 (about 22:00), at the next hash's, 2026-11-21 (about 08:00), the gen_feats hash's, 2026-11-21 (about 12:40), the Hardened Chassis hash's, 2026-11-21 (about 14:00), the asides hash's, 2026-11-21 (about 16:30), the lines and droid tiers hash's, 2026-11-21 (about 19:20), the spacing and Navigation lock hashes', 2026-11-22, the TEST 278 hash's, 2026-11-23 (morning), the Recommended hash's, 2026-11-23 (about 11:30), the level-up attribute hash's, 2026-11-23 (about 13:00), the TEST 280 and droid level-up hashes', pushed together, 2026-11-28, the pane hash's, 2026-11-28 (later), the extractor hash's, 2026-11-28 (evening), the small hash's, 2026-11-29, the item_text hash's, 2026-11-29 (later), the sheet hash's, 2026-11-29 (evening), the scratch shelf hash's, 2026-11-29 (night), the Shock Arm hash's, 2026-11-29 (late), its Docs prose merge, 2026-11-29 (later), the purse hash's, 2026-11-29 (after TEST 284), the combat-bar hash's, 2026-11-29 (after TEST 285), the TEST 286 sitting's, (A) straight through, 2026-11-30 to 2026-12-01 (closed 06:32 EST), the tooling hash's, 2026-12-01 (07:10), and the saber-upgrade hash's, 2026-12-04 (16:16 to about 16:30 EST).**
 The file before this one was last changed 2026-10-03 (HANDOFF b4f56a2) and is not trusted: nothing in it was carried over unchecked.
 Every line below comes from `git` on this machine (fetched at the time of writing), the MAIN_WORK ledger (`playtest/PLAYTEST-RULINGS-01.md`,
 PT-2752 entries from 2026-11-17 on), or a file named beside it. Rewritten in full each time, never appended.
@@ -12,16 +12,23 @@ All shared clones are clean and at their origin/main once this push sitting land
 
 | Repository | Shared head | origin/main | Notes |
 |---|---|---|---|
-| `KOTOR-RPG-APP` | `5a655c8` | `5a655c8` | on 560aa68: de884a7, 9ec17bb, bd2eadc, 50d6031 the 2a/2b hash (Battle and Assassin plating, a hit deals at least 1); 23579e4 TEST 286's fixes (Throw draws the grenade carried, the oval cleared when the turn passes, Repair with no droid in reach says so); 0479b7a companion faces, Treat's Action only, Overwatch in the attack column; f26c83e K2's Recommended on Purchase Gear and the credits row reopening the store; 5a655c8 the lock at Lodestar 4c8e3fa. FULL at 5a655c8 (Shelf 3467766) 6213 passed, 0 failed, 22m56s. Pushed 2026-12-01 06:32:34 EST |
-| `KOTOR_RPG_MAIN_WORK` | `6acbcb35` | `6acbcb35` | 6acbcb35 the tooling hash: frontends_preflight.py and the push guard's engine and Shelf rule (A); audit_source's derived documents checked in a scratch corpus and the gate's per-check tree guard (B); check_extracts blocking a provenance lag in every profile (C); four beds in the gate. On the three ledger lines of 2026-12-01. Pushed 2026-12-01 07:06:23 EST |
-| `Shelf` | `3467766` | `3467766` | on d5361d0's line: 0d9b5d8 Battle and Assassin at Droid Impact Armor Mark I; 3467766 the Military Droid at Droid Modular Plating Mark I, the orphan Type 3 blueprint removed. Pushed 2026-11-30 06:17:44 EST, the window's start (the folder is a symlink to ~/.local/share/kotor-rpg/packages) |
+| `KOTOR-RPG-APP` | `86ebfc3` | `86ebfc3` | on 5a655c8: 6ced4c3 the saber-upgrade hash (K2's "Upgrades" page after Standard Gear, "Random", one reader choicesFor, the purse at the cheapest pick, the Initiate collision withheld) and test_tier.sh recording the Shelf, Lodestar and Lens heads it ran against; 86ebfc3 the two Jedi Consular fixtures pick an upgrade. FULL at 86ebfc3 (pairing Shelf ef11c43, Lodestar 4c8e3fa, Lens e449221) 6221 passed, 0 failed, 26m35s. Pushed 2026-12-04 16:22 EST |
+| `KOTOR_RPG_MAIN_WORK` | `5f80bf9d` | `5f80bf9d` | 1af4bf9f the 12-04 ledger entry; 20bdc48f Docs' 8b2814c3 (docs/crystal-count) folded in; 853158c6 its re-extract; 2fc475ea the preflight accepting the app's stamp only on the candidate pairing, and the guard refusing a PREFLIGHT_SUITE stamp; 5f80bf9d the choices extracted and generated as choose_one. Pushed 2026-12-04 16:22 EST |
+| `Shelf` | `ef11c43` | `ef11c43` | on 3467766: ef11c43 choose_one for the Consular, Sith Inquisitor and Initiate, nine K2 crystal blueprints (base object). Preflight 2 of 2 (app FULL 6221/0 on the pairing, Loom 472/0). Pushed 2026-12-04 16:20:56 EST, the window's start after the 16:16:10 fast-forward (the folder is a symlink to ~/.local/share/kotor-rpg/packages) |
 | `Lodestar` | `4c8e3fa` | `4c8e3fa` | a hit deals at least 1 (atLeastOne, the floored outcome). Pushed 2026-11-30 06:18 EST |
 | `Loom` | `2628a2d` | `2628a2d` | 1487a64 the palette guard's pour at 951 (the owner's two Shock Arms in droid-utility, Shelf d5361d0); 2628a2d the lock at Lodestar 4c8e3fa. Suite 472 passed, 0 failed. Pushed 2026-12-01 06:30:54 EST |
 | `Lens` | `e449221` | `e449221` | |
 | `Atlas` | `0b7cc47` | `0b7cc47` | |
-| `HANDOFF` | this commit | `190a4cf` before it (Tester's TEST 287 order) | 3806da7 CODER-STATE's Pushing rules (the preflight and the sitting line); this commit the ledger mirror and the heads |
+| `HANDOFF` | this commit | `61ab6bb` before it (MAIN's TEST 287 acceptance) | e182cb1 CODER-STATE's line on the two icon checks; this commit the ledger mirror and the heads |
 
 KOTOR-RPG-APP-owner (the owner's clone) is at fcf7d0c, 282 commits behind app origin/main and clean. It's the owner's, not CODER's, and was not touched.
+
+## The saber-upgrade hash — app 86ebfc3, MAIN_WORK 5f80bf9d, Shelf ef11c43 (MAIN, `PT-2752`, 2026-11-30 and 2026-12-04)
+
+- The pick: OK on Standard Gear goes on to K2's list page headed "Upgrades" (48426); "Random" (1559) lights a row; OK takes it; Back returns. The purse never reaches the array's pick. Rows are the catalogue rows starting_items names by id (`choose_one = [{ item, catalogue }]`).
+- Consular and Sith Inquisitor: Deflection Emitter, Synthesized Kunda Lens, Discharge Energy Cell; the purse prices the pick at 295cr. Initiate (item taken): K2's nine crystals, then the three.
+- An Initiate who is also a Consular or Inquisitor: the grant withheld, the aptitude offered; the next rung is proposed, not built.
+- 3 and 4 of 12-04: test_tier.sh stamps the pairing; the preflight takes the app's stamp only on the candidates; the guard refuses a PREFLIGHT_SUITE stamp.
 
 ## The tooling hash — MAIN_WORK 6acbcb35 (MAIN, `PT-2752`, 2026-12-01, A, B and C)
 
@@ -115,13 +122,13 @@ Nothing was discarded or pruned.
 
 | Worktree | Repository | Branch | Last commit | Ahead / behind origin | Uncommitted |
 |---|---|---|---|---|---|
-| app-t272 | app | coder-t275 | 5a655c8 11-30 06:18 | 0 / 0 (pushed) | none (pubspec_overrides for Lodestar set aside as ~/.cache/kotor-coder/pubspec_overrides.lodestar-4c8e3fa.yaml) |
+| app-t272 | app | coder-t275 | 86ebfc3 12-04 15:48 | 0 / 0 (pushed) | none (pubspec_overrides for Lodestar set aside as ~/.cache/kotor-coder/pubspec_overrides.lodestar-4c8e3fa.yaml) |
 | app-arrows | app | coder-arrows | bdbf45d 11-19 14:43 | 0 / 12 (merged) | none |
 | app-icons | app | coder-icons | 0e383ee 11-19 19:23 | 0 / 10 (merged) | none |
 | app-t271 | app | coder-t271 | fb449fe 11-19 17:33 | 0 / 11 (merged) | none |
-| mainwork | MAIN_WORK | coder-wip | 6acbcb35 12-01 | 0 / 0 (pushed) | none |
-| handoff | HANDOFF (a private clone, MAIN 2026-11-29: shared trees hold origin's main only) | coder-wip | this commit 12-01 | 0 / 0 (pushed) | none |
-| xdg/kotor-rpg/packages | Shelf | coder-wip | 3467766 11-30 04:05 | 0 / 0 (pushed) | none |
+| mainwork | MAIN_WORK | coder-wip | 5f80bf9d 12-04 | 0 / 0 (pushed) | none |
+| handoff | HANDOFF (a private clone, MAIN 2026-11-29: shared trees hold origin's main only) | coder-wip | this commit 12-04 | 0 / 0 (pushed) | none |
+| xdg/kotor-rpg/packages | Shelf | coder-wip | ef11c43 12-04 | 0 / 0 (pushed) | none |
 | lodestar-wip | Lodestar | coder-wip | 4c8e3fa 11-29 20:12 | 0 / 0 (pushed) | none |
 | loom-wip | Loom (a real clone, made 2026-12-01 on MAIN's order) | coder-wip | 2628a2d 12-01 06:27 | 0 / 0 (pushed) | none |
 | loom-warn | Loom | coder-warn | 9a1c3ef 11-18 22:07 | 0 / 0 (merged) | none |

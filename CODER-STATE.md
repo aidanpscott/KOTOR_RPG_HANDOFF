@@ -22,6 +22,7 @@ Every "for a ruling" item shows steps 1–3 done, with citations. If the documen
 - Every repository is guarded (`scripts/push_guard.py`): the gate SENDABLE at the head pushed. Commit, run `python3 scripts/gate.py` from the shared MAIN_WORK, then push. The app also needs a passing test stamp at the commit.
 - An engine (Lodestar, Lens) or Shelf push also needs `python3 scripts/frontends_preflight.py` (from the shared MAIN_WORK) passing at the exact heads: every front-end in check_engine_pin's FRONT_ENDS proven on the candidates (MAIN, PT-2752, 2026-12-01).
 - THE SITTING LINE: after any engine push, move every front-end's lock (check_engine_pin's FRONT_ENDS: the app and Loom today) in the same sitting, before the next gate. Fetch and rebase MAIN_WORK and HANDOFF first (others push there); rerun the gate after a rebase.
+- Run the gate (and frontends_preflight.py) from the shared MAIN_WORK clone only: check_power_icons and check_mod_feat_icons find the games and mods from the corpus's own location, so they block from a private worktree and pass there (MAIN, PT-2752, 2026-12-04).
 - Mirror changed docs to `HANDOFF/docs` (only those that exist there), then `scripts/refresh_handoff_ledger.py` and `scripts/check_docs_mirror.py`. HANDOFF is text only.
 
 ## Data

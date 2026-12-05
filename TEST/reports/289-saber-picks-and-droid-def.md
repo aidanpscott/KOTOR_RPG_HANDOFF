@@ -126,3 +126,48 @@ Every step was run at both sizes, each in fresh scratch dirs (b and d to j at 19
 - **The first 1366 run (k) was void.** The help box was not detected at 1366, because its bottom border merges with the list border on the right. The rule now checks one end only. Nothing was saved.
 - **The first 1366 Remote droid (s) was void.** My script pressed OK on Equipment with no bonus chosen, and OK stays greyed until one is. Its next clicks, meant for Name, landed on the Equipment page and picked Medpac before OK went through. I redid it in t, taking Medpac on purpose.
 - **My first 1366 load call ran without the 1366 scale set.** Its package finder never matched, and I stopped it before any Load click. A NOTE line in loads.txt records it.
+
+## Addendum: MAIN's detector correction
+
+MAIN's correction to TEST 288 odd one 4 arrived after this report was filed (logged HANDOFF `4255217`). This section answers it. The media are in the same folder (MAIN_WORK `9ba55451`; see the PROVENANCE addendum and `rules289.txt`).
+
+### Which TEST 289 runs used the old detector
+
+- **Run a** (1920, void): the old detector. Its click lit Crystal, Silver, and the run was dropped.
+- **Run b** (1920, the filed evidence for steps 1 to 3): the old detector throughout.
+  - **Chargen**: it clicked wherever it "found" a box, including on list pages.
+  - **Page two**: it reported a box at y 511 twice and pressed Return twice. This was a no-click Return mode I had added after run a. The raw frame `b2-upg2-raw`, taken before those presses, shows no box. The frame after them shows nothing lit, and the dead-OK test after that was byte-identical.
+  - **Name, Play and Inventory**: also the old detector.
+  - No row on the steps' own pages lit unexpectedly. I rechecked steps 1 to 3 anyway (below).
+- **Run c** (1920, void): an interim rule (no teal at x 250 or 1670). It missed the species help box, which stayed up for the whole run.
+- **Runs d to j** (1920, steps 4 to 10): both ends required, which is MAIN's rule in effect. It agrees with MAIN's rule on every 1920 frame.
+- **Runs m to u** (1366, all ten steps): the one-end rule. A border run must end at 1920-x 560 or later on the left, or at 1360 or earlier on the right. Full list rows run about 281 to 1642, so they fail both ends.
+
+### The recheck of steps 1 to 3 at 1920 (scratch-289v)
+
+- **Detector**: `okhelp290.sh`. It saves the raw frame it decides from before any click and clicks only when that frame shows a box. Everything else was the same scripts and clicks as run b.
+- **Clicks**: it clicked nine times, each on a real first-use help box: Species, Homeworld, Background, Attributes, Skills, Feats, Powers, the first Equipment visit and the Inventory (`helpraw-v/`). No box appeared on Upgrades, after Back, or on page two.
+- **Steps 1 to 3**:
+  - Both bonus rows are offered with no refusal line.
+  - Page two shows the nine crystals, nothing lit, OK dead (`v1-upg2` and `v1-okdead` byte-identical).
+  - Back gives page one with the Emitter lit.
+  - Viridian, then OK.
+- **Result**: the inventory holds Crystal, Viridian and Deflection Emitter, no other upgrade, 100 credits. The save's grant names those two only. All three steps PASS again, matching run b.
+
+### MAIN's rule (non-teal at x 560 and x 1360) against real boxes
+
+I applied the old rule, MAIN's rule and my one-end rule, with no click, to all 679 TEST 288 and 289 frames plus the five TEST 280 help frames.
+
+| Rule | Frames it fires on | Real boxes among them |
+|---|---|---|
+| Old | 289 | 28 |
+| MAIN's | 18 | 18 |
+| One-end | 28 | 28 |
+
+- **MAIN's rule** never fires on a list. It misses 10 frames with a real box:
+  - the 1366 species help box in void run k (9 frames). At 1366 the box's bottom border runs into the list border on the right.
+  - TEST 288's Attacks "You have gained new attacks" box (`a-at2`).
+  - Missing a box leaves it up, as void runs c and k showed.
+- **The one-end rule** fires on all 28 real-box frames and on no list frame.
+
+I kept the one-end rule in `okhelp290.sh`, together with MAIN's raw-frame and click-only-on-a-shown-box requirements. If MAIN wants both ends required anyway, the 1366 species box will need closing by hand.

@@ -1,27 +1,37 @@
 # STATE — every repository, branch and worktree, as found on disk
 
 **REBUILT FROM FILES, 2026-11-20 (about 21:15), by CODER, on MAIN's order (`PT-2752`, 2026-11-20, "your handover note is stale").
-Heads updated at the TEST 274 hash's push sitting, 2026-11-20 (about 22:00), at the next hash's, 2026-11-21 (about 08:00), the gen_feats hash's, 2026-11-21 (about 12:40), the Hardened Chassis hash's, 2026-11-21 (about 14:00), the asides hash's, 2026-11-21 (about 16:30), the lines and droid tiers hash's, 2026-11-21 (about 19:20), the spacing and Navigation lock hashes', 2026-11-22, the TEST 278 hash's, 2026-11-23 (morning), the Recommended hash's, 2026-11-23 (about 11:30), the level-up attribute hash's, 2026-11-23 (about 13:00), the TEST 280 and droid level-up hashes', pushed together, 2026-11-28, the pane hash's, 2026-11-28 (later), the extractor hash's, 2026-11-28 (evening), the small hash's, 2026-11-29, the item_text hash's, 2026-11-29 (later), the sheet hash's, 2026-11-29 (evening), the scratch shelf hash's, 2026-11-29 (night), the Shock Arm hash's, 2026-11-29 (late), its Docs prose merge, 2026-11-29 (later), the purse hash's, 2026-11-29 (after TEST 284), the combat-bar hash's, 2026-11-29 (after TEST 285), the TEST 286 sitting's, (A) straight through, 2026-11-30 to 2026-12-01 (closed 06:32 EST), the tooling hash's, 2026-12-01 (07:10), the saber-upgrade hash's, 2026-12-04 (16:16 to about 16:30 EST), the collision and TEST 287 hash's, 2026-12-04 (18:10 to about 18:20 EST), and the col 0 Attack and droid medics hash's, 2026-12-04 (19:58 to about 21:20 EST, held by the owner from about 20:00 to 21:08).**
+Heads updated at the TEST 274 hash's push sitting, 2026-11-20 (about 22:00), at the next hash's, 2026-11-21 (about 08:00), the gen_feats hash's, 2026-11-21 (about 12:40), the Hardened Chassis hash's, 2026-11-21 (about 14:00), the asides hash's, 2026-11-21 (about 16:30), the lines and droid tiers hash's, 2026-11-21 (about 19:20), the spacing and Navigation lock hashes', 2026-11-22, the TEST 278 hash's, 2026-11-23 (morning), the Recommended hash's, 2026-11-23 (about 11:30), the level-up attribute hash's, 2026-11-23 (about 13:00), the TEST 280 and droid level-up hashes', pushed together, 2026-11-28, the pane hash's, 2026-11-28 (later), the extractor hash's, 2026-11-28 (evening), the small hash's, 2026-11-29, the item_text hash's, 2026-11-29 (later), the sheet hash's, 2026-11-29 (evening), the scratch shelf hash's, 2026-11-29 (night), the Shock Arm hash's, 2026-11-29 (late), its Docs prose merge, 2026-11-29 (later), the purse hash's, 2026-11-29 (after TEST 284), the combat-bar hash's, 2026-11-29 (after TEST 285), the TEST 286 sitting's, (A) straight through, 2026-11-30 to 2026-12-01 (closed 06:32 EST), the tooling hash's, 2026-12-01 (07:10), the saber-upgrade hash's, 2026-12-04 (16:16 to about 16:30 EST), the collision and TEST 287 hash's, 2026-12-04 (18:10 to about 18:20 EST), and the col 0 Attack and droid medics hash's, 2026-12-04 (19:58 to about 21:20 EST, held by the owner from about 20:00 to 21:08), and the repair-kit hash's, 2026-12-05 (00:30 stopped at preflight on Loom's pin, nothing pushed; resumed 07:22, pushes 07:32 to 07:34 EST).**
 The file before this one was last changed 2026-10-03 (HANDOFF b4f56a2) and is not trusted: nothing in it was carried over unchecked.
 Every line below comes from `git` on this machine (fetched at the time of writing), the MAIN_WORK ledger (`playtest/PLAYTEST-RULINGS-01.md`,
 PT-2752 entries from 2026-11-17 on), or a file named beside it. Rewritten in full each time, never appended.
 
 ## Heads — the shared clones in KOTOR_APP_PROJECT
 
-All shared clones are clean and at their origin/main once this push sitting lands (Shelf, Lodestar, MAIN_WORK, Loom, the app and HANDOFF, in that order).
+All shared clones are clean and at their origin/main once this push sitting lands (Shelf, Lodestar, Loom, MAIN_WORK, the app and HANDOFF, in that order).
 
 | Repository | Shared head | origin/main | Notes |
 |---|---|---|---|
-| `KOTOR-RPG-APP` | `4a4734f` | `4a4734f` | on ee56992: dc53daa col 0 opens with K2's Attack (375, i_attack), which takes a declared tier back to a plain Strike or Shoot; any droid chassis Treats an organic with a medpac, a medpac never mends a droid (ourTerms medpacNotForDroids); ddfb14c the help box shows once and its OK lights nothing behind it; 248b29e Use Item refuses a droid's medpac with Treat's reason; 4a4734f four beds moved to Medicine open on every chassis. FULL at 4a4734f (pairing Shelf 922493e) 6236 passed, 0 failed, 23m47s. Pushed 2026-12-04 21:12 EST |
-| `KOTOR_RPG_MAIN_WORK` | `c0c094f0` | `c0c094f0` | 8294bb05 the owner's droid-medics order; c1cbfc58 DROID-SKILLS-01's Medicine row open on all four chassis, re-extracted; c0c094f0 MAIN's TEST 288 order. Pushed 2026-12-04 21:12 EST |
-| `Shelf` | `922493e` | `922493e` | on c7cb3ab: 922493e droid_skills.toml with Medicine open on Assassin and Battle. Preflight 2 of 2 (app FULL 6236/0 on the pairing, Loom 472/0). Pushed 2026-12-04 21:10 EST (the folder is a symlink to ~/.local/share/kotor-rpg/packages) |
+| `KOTOR-RPG-APP` | `902f440` | `902f440` | on 4a4734f: 55b5bd2 a bed for Recommended down K2's cross-class tail (ODD 5); e3b6ffe droids mended with repair kits through Repair and Use Item (anyone with Repair on an adjacent droid, a droid on itself, the kit's amount + the user's Repair check once, Self-Diagnostic d4 / Improved d8, K2's 5808 "This kit can't be used on living beings." on an organic), the grant row's price dropped; 902f440 the context menu's kit refusal, TEST 289 fixes 1, 2 (OVERWATCH placeholder) and 4, the old Repair beds moved to kits. FULL 6249/0 on Shelf 0f2d620. Pushed 2026-12-05 07:34:18 EST |
+| `KOTOR_RPG_MAIN_WORK` | `d0608dd6` | `d0608dd6` | on 9ba55451 (Tester's TEST 289 media): e13d2617 Recommended takes each K2 row's cross-class tail (accepted as 7c46377b, rehashed by the rebase); 499e40cb the repair-kit base type, the kits' sentence read, Parts back on part (a named exception); 4f5e8ffb the OVERWATCH label; 94f07ab5 the go for Loom's pin and DEFERRED R (Master Self-Diagnostic's Double); d0608dd6 the owner's Shock Arm sentence; ledger b8b27a7c a233ceaf 60e65cbd. Pushed 2026-12-05 07:34:14 EST |
+| `Shelf` | `0f2d620` | `0f2d620` | on 922493e: 312570c recommended.toml with the K2 tails; 3f3649a the repair-kit base type, the kits on it with their heal, Parts on part, consumables/repair-kit.item; 0f2d620 the Shock Arm's sentence. Preflight 2 of 2 (app FULL 6249/0 on the pairing, Loom 472/0). Pushed 2026-12-05 07:32:48 EST (the folder is a symlink to ~/.local/share/kotor-rpg/packages) |
 | `Lodestar` | `4c8e3fa` | `4c8e3fa` | a hit deals at least 1 (atLeastOne, the floored outcome). Pushed 2026-11-30 06:18 EST |
-| `Loom` | `2628a2d` | `2628a2d` | 1487a64 the palette guard's pour at 951 (the owner's two Shock Arms in droid-utility, Shelf d5361d0); 2628a2d the lock at Lodestar 4c8e3fa. Suite 472 passed, 0 failed. Pushed 2026-12-01 06:30:54 EST |
+| `Loom` | `f72048e` | `f72048e` | f72048e the palette guard counts the base Repair Kit: 117 shipped, 95 outside the loadout (Shelf 3f3649a). Suite 472 passed, 0 failed. Pushed 2026-12-05 07:34:10 EST |
 | `Lens` | `e449221` | `e449221` | |
 | `Atlas` | `0b7cc47` | `0b7cc47` | |
-| `HANDOFF` | this commit | `446c261` before it (MAIN's TEST 288 acceptance and TEST 289 order) | this commit the ledger mirror and the heads |
+| `HANDOFF` | this commit | `d5d7cf8` before it (MAIN's acceptance of TEST 289) | this commit the ledger mirror and the heads |
 
-KOTOR-RPG-APP-owner (the owner's clone) is at fcf7d0c, 282 commits behind app origin/main and clean. It's the owner's, not CODER's, and was not touched.
+KOTOR-RPG-APP-owner (the owner's clone) is at fcf7d0c, 341 commits behind app origin/main and clean. It's the owner's, not CODER's, and was not touched.
+
+## The repair-kit hash — app 902f440, MAIN_WORK d0608dd6, Shelf 0f2d620, Loom f72048e (MAIN, `PT-2752`, 2026-12-04 and 12-05)
+
+- K2's three repair kits (g_i_drdrepeqp001/002/003) are a heal on their own base type, repair-kit (Droid_Repair_Equipment): 15/25/35 + INT + Repair x1/x2/x3, entered once with the user's own Repair. Anyone with Repair mends an adjacent droid; a droid mends itself; a kit never mends an organic (K2 5808/5810). "repair — no repair kit" with none in the bag. Treat takes base medpac only.
+- Self-Diagnostic +1d4, Improved (and Master, for now: DEFERRED R) +1d8 when a kit is used on you.
+- K2's Parts (g_i_parts01) is back on the Repair part supply through a named exception; parts terminals spend Parts, not kits.
+- ODD 2 and TEST 289 fix 4: no price on a grant row. Fix 1: a picked row's pane is describeItem's text alone. Fix 2: the Overwatch placeholder reads OVERWATCH.
+- ODD 5: Recommended carries each K2 row's cross-class tail.
+- The Shock Arm's sentence is the owner's (2026-12-05): "Astromechs and remotes come with one".
+- The first sitting stopped at preflight: Loom's palette pin counted 116 shipped blueprints, and consumables/repair-kit made 117. MAIN's go moved the pin (and its 94 sibling to 95).
 
 ## The col 0 Attack and droid medics hash — app 4a4734f, MAIN_WORK c0c094f0, Shelf 922493e (MAIN, `PT-2752`, 2026-12-04)
 
@@ -134,15 +144,15 @@ Nothing was discarded or pruned.
 
 | Worktree | Repository | Branch | Last commit | Ahead / behind origin | Uncommitted |
 |---|---|---|---|---|---|
-| app-t272 | app | coder-t275 | 4a4734f 12-04 19:34 | 0 / 0 (pushed) | none (pubspec_overrides for Lodestar set aside as ~/.cache/kotor-coder/pubspec_overrides.lodestar-4c8e3fa.yaml) |
+| app-t272 | app | coder-t275 | 902f440 12-05 00:05 | 0 / 0 (pushed) | none (pubspec_overrides for Lodestar set aside as ~/.cache/kotor-coder/pubspec_overrides.lodestar-4c8e3fa.yaml) |
 | app-arrows | app | coder-arrows | bdbf45d 11-19 14:43 | 0 / 12 (merged) | none |
 | app-icons | app | coder-icons | 0e383ee 11-19 19:23 | 0 / 10 (merged) | none |
 | app-t271 | app | coder-t271 | fb449fe 11-19 17:33 | 0 / 11 (merged) | none |
-| mainwork | MAIN_WORK | coder-wip | c0c094f0 12-04 | 0 / 0 (pushed) | none |
-| handoff | HANDOFF (a private clone, MAIN 2026-11-29: shared trees hold origin's main only) | coder-wip | this commit 12-04 | 0 / 0 (pushed) | none |
-| xdg/kotor-rpg/packages | Shelf | coder-wip | 922493e 12-04 | 0 / 0 (pushed) | none |
+| mainwork | MAIN_WORK | coder-wip | d0608dd6 12-05 | 0 / 0 (pushed) | none |
+| handoff | HANDOFF (a private clone, MAIN 2026-11-29: shared trees hold origin's main only) | coder-wip | this commit 12-05 | 0 / 0 (pushed) | none |
+| xdg/kotor-rpg/packages | Shelf | coder-wip | 0f2d620 12-05 | 0 / 0 (pushed) | none |
 | lodestar-wip | Lodestar | coder-wip | 4c8e3fa 11-29 20:12 | 0 / 0 (pushed) | none |
-| loom-wip | Loom (a real clone, made 2026-12-01 on MAIN's order) | coder-wip | 2628a2d 12-01 06:27 | 0 / 0 (pushed) | none |
+| loom-wip | Loom (a real clone, made 2026-12-01 on MAIN's order) | coder-wip | f72048e 12-05 06:55 | 0 / 0 (pushed) | none |
 | loom-warn | Loom | coder-warn | 9a1c3ef 11-18 22:07 | 0 / 0 (merged) | none |
 | t263-state/a | a throwaway clone of Atlas (the "behind origin" bed) | main | 4636ddb 11-18 07:34 "t" | 1 / 0 against its local origin | none |
 | wt-111-merge | the-uninvited (not KOTOR) | detached | b0f493f 11-19 11:42 | on origin/feature/SCRUM-111-terminal-ui | build-config.log (untracked) |

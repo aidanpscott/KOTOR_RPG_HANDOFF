@@ -840,11 +840,12 @@ on it.
 > magnitudes, so there is nothing to contradict: **the shape has one home and
 > the values have one home.**
 
-### The five
+### The six
 
 | Consumable | Does | Takes | Used on | Worn at | Note |
 |---|---|---|---|---|---|
 | Medpac | heal | amount | an ally within reach | — | `SKILL-RESOLUTION-01 §5.3` — Medicine spends one |
+| Repair kit | heal | amount | yourself, a droid; or an adjacent droid | — | `SKILL-RESOLUTION-01 §5.3` — Repair spends one. K2's `Droid_Repair_Equipment` (droidorhuman 2): a droid mends itself, and anyone with Repair may mend an adjacent droid (the owner, `PT-2752`, 2026-12-04, "Yes, on an adjacent droid"); a kit never mends an organic. |
 | Adrenal | ability | ability · amount · rounds | yourself | — | — |
 | Shield generator | absorb | pool · kinds · vulnerable | yourself or an ally within reach | forearms | ⚠ `forearms` IS THE ORGANIC FAMILY'S (`Forearm_Bands` 0x180); THE 14 DROID SHIELDS ARE `Droid_Shield` 0x400 — THE BELT — so each shield ITEM states its own `worn_at` (`PT-2725`, TEST 149; both games read from `baseitems.2da`). `ACTION-ECONOMY-01 §3` — *"using a consumable or activating a worn device, on yourself or an ally within reach"*; worn AND spent |
 | Charge | damage · damage_over_time · condition · ability_penalty | damage → amount · kinds · save · deploy · plus_vs_droid? · set_dc? ; damage_over_time → amount · kinds · rounds · save · deploy · count? · sides? · set_dc? ; condition → condition · rounds · save · deploy · set_dc? ; ability_penalty → ability · amount · rounds · save · deploy · set_dc? | aimed at a target | — | thrown or placed, and the item says which — `deploy`; the placed half is `§5.2`'s Demolitions. ⚠ `set_dc` — a placed mine's tier DC (`PT-2709`): `SKILL-RESOLUTION-01 §2.1` *"setting a mine uses the tier DC; disabling adds +2; recovering adds +5"*, the tier being K1 `traps.2da`'s `setdc` for the mine's grade (MINOR 15 · AVERAGE 20 · DEADLY 25, `PT-654`'s K1 port). The mine's EFFECT keeps its own stated save. |
@@ -1185,7 +1186,7 @@ spend an item this document has to name**, and the other four do not — Mines a
 | Supply | Name | Spent by | Note |
 |---|---|---|---|
 | spike | Security spike | Slicing | SKILL-RESOLUTION-01 §5.2 — Computer spikes are Slicing's cost, base by terminal grade. Security's spikes are the SAME item and are OPTIONAL there: that row is the one skill where the consumable is insurance rather than a cost, so a lock never requires one. |
-| part | Repair part | Repair | SKILL-RESOLUTION-01 §5.2 — base cost by damage. |
+| part | Repair part | Repair | SKILL-RESOLUTION-01 §5.2 — base cost by damage. The item is K2's Parts (`g_i_parts01`), which K2 files in `Programming_Spikes` beside the Computer Spike, so `extract_item_base_types` names it as an exception; the three repair kits are `§9`'s `repair-kit`, not parts (MAIN, `PT-2752`, 2026-12-04). |
 
 **⚠ THE FIRST COLUMN IS THE id AND THE SECOND IS WHAT A PLAYER READS**, the same
 shape `§4c`'s wield classes use. `spike` is what a blueprint writes and what the
@@ -1371,7 +1372,8 @@ they are — and not by matching text.
 | charge | Charge | Consumables | `Trap_Kit` · `Fragmentation_Grenades` · `Stun_Grenades` · `Thermal_Detonator` · `Poison_Grenade` · `Flash_Grenade` · `Sonic_Grenade` · `Sonic_Grenade_Type2` · `Adhesive_Grenade` · `Cryoban_Grenade` · `Fire_Grenade` · `Ion_Grenade` |  |
 | rocket | Rocket | Consumables | `Rocket` |  |
 | spike | Security spike | Supplies | `Security_Spikes` · `Programming_Spikes` |  |
-| part | Repair part | Supplies | `Droid_Repair_Equipment` |  |
+| repair-kit | Repair kit | Consumables | `Droid_Repair_Equipment` |  |
+| part | Repair part | Supplies | **—** | K2's Parts sits in `Programming_Spikes` (row 60) with the spikes; it reaches `part` by name in `extract_item_base_types` (MAIN, `PT-2752`, 2026-12-04). |
 | object | Object | Objects | `Data_Pad` · `Aesthetic_Item` · `Disguise_Item` |  |
 | mask | Mask | Worn slots | `Mask` |  |
 | gauntlets | Gauntlets | Worn slots | `Gauntlets` |  |

@@ -1625,3 +1625,11 @@ Recommended is dimmed everywhere, and so is Quick Character, until recommended b
 ## Q — YOUR STORY: A CLICK LANDS WHERE THE CARET DRAWS (`PT-2752`, 2026-10-22)
 
 The story is drawn in K2's bitmap face over an invisible text field that takes the keys (as Name's is). The keys are exact; a click maps through the hidden field's own line-wrapping, which is not the bitmap face's, so on a long story a click can land a little off. MAIN asked for it fixed if small. It is not: the fix is to read the caret's place from the bitmap face's own line layout (`K2BitmapText`'s wrap), which needs a position-to-offset function in the face itself, then route the field's taps through it. Recorded here instead.
+
+## R — MASTER SELF-DIAGNOSTIC's "DOUBLE" (`PT-2752`, 2026-12-05)
+
+**Not built; Master reads as Improved (+1d8 when a repair kit is used on you) for now (MAIN, 2026-12-05).** FEATS-LIBRARY-01:226 gives Master Self-Diagnostic a "Double"; the repair-kit hash (app e3b6ffe) built Self-Diagnostic's +1d4 and Improved's +1d8 only, and `_selfDiagnosticSides` returns 8 for Master.
+
+     WHAT           Master Self-Diagnostic's "Double", as FEATS-LIBRARY-01:226 states it
+     WHY DEFERRED   MAIN's ruling with the repair-kit hash; Master reads as Improved meanwhile
+     PICK UP WHEN   MAIN orders it

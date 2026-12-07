@@ -166,6 +166,10 @@ KOTOR-RPG-APP-owner (the owner's clone) is at fcf7d0c, 341 commits behind app or
 - The hash before them (app ee3a63b, MAIN_WORK 1265c4fd, Shelf ab30306, HANDOFF d720d15) is pushed: the lines and droid tiers.
 - The first sitting for the spacing hash (2026-11-22) was refused by audit_paths on Tester's og277.py; the trees went back to origin until Tester's f319ca38.
 
+## Testing notes
+
+- KEEP A TEST RUN'S SOUND OFF THE OWNER'S SPEAKERS (MAIN, `PT-2752`, 2026-12-07, TEST 293 finding 1, answered by Tester): the app's audio (flutter_soloud on miniaudio) plays through ALSA, i.e. pipewire-alsa, which ignores PULSE_SINK. It honours PIPEWIRE_PROPS: launch the app with PIPEWIRE_PROPS='{target.object=<sink>}' (Tester uses a null sink named wbtest) and the stream is on that sink from its first sample. Tester's launch.sh does this and stops the app if the stream lands on any other sink. Nothing is needed in the sound seam.
+
 ## Every worktree under ~/.cache/kotor-coder (a symlink to /mnt/games2/ai-work/kotor-coder)
 
 Nothing was discarded or pruned.

@@ -16,7 +16,7 @@ All shared clones are clean and at their origin/main once this push sitting land
 | `KOTOR_RPG_MAIN_WORK` | `9eb1c2a9` | `9eb1c2a9` | on 65561566: e6ffa002 e8c021d9 914a5782 9eb1c2a9 ledger; b912cdaa check_docs_mirror blocks in a push sitting and warns otherwise, blocking bed test_docs_mirror_blocks_in_a_sitting.py; 2fed6aa5 K2-SESSION-LIST item 36 (K2's feedback icons). Pushed in this sitting |
 | `Shelf` | `c0c09a3` | `c0c09a3` | unchanged |
 | `Lodestar` | `37f8e35` | `37f8e35` | unchanged |
-| `Loom` | `9bd3755` | `9bd3755` | unchanged |
+| `Loom` | `6de51e2` | `6de51e2` | on 9bd3755: 6de51e2 Lodestar locked at 37f8e35 (check_engine_pin found Loom behind the Lodestar pushed last sitting); suite 472 passed (preflight). Pushed in this sitting |
 | `Lens` | `e449221` | `e449221` | |
 | `Atlas` | `0b7cc47` | `0b7cc47` | |
 | `HANDOFF` | this commit | `4398be9` before it (MAIN's TEST 299 go) | this commit the ledger mirror and the heads |

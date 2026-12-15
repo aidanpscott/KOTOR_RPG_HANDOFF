@@ -1508,6 +1508,8 @@
 
 ### Sadism → Sated — Force-sensitive. ⚠ Ported, `PT-474`.
 
+*⚠ `Sadism`: Its name's text was first read from a modded `dialog.tlk` (the retired corpus copy, `data/tlk/k2_dialog.tlk`, strrefs 136375–136521, entries the installed game does not have). That copy is no longer read: the text here is authored, and there is no strref to look for (MAIN, `PT-2752`, 2026-12-14, the TLK hash).*
+
 | Tier | Level | Description | Effect |
 |---|---|---|---|
 | **Sadism** | **9** | The dark side's cruelty, turned on those who cannot fight back. | **Damaging Force powers deal `+50%` against a target that is `stunned`, `paralysed`, `shaken`, `panicked` or `cowering`.** |
@@ -1524,6 +1526,8 @@
 ---
 
 ### Constancy → Respite — Force-sensitive. ⚠ Ported, `PT-474`.
+
+*⚠ `Constancy`, `Respite`: Their names' text was first read from a modded `dialog.tlk` (the retired corpus copy, `data/tlk/k2_dialog.tlk`, strrefs 136375–136521, entries the installed game does not have). That copy is no longer read: the text here is authored, and there is no strref to look for (MAIN, `PT-2752`, 2026-12-14, the TLK hash).*
 
 | Tier | Level | Description | Effect |
 |---|---|---|---|
@@ -1564,6 +1568,8 @@
 
 ### Shield Boost — ⚠ ANY droid chassis. Authored, `PT-475`/`PT-476`.
 
+*⚠ `Shield Boost`: Its name's text was first read from a modded `dialog.tlk` (the retired corpus copy, `data/tlk/k2_dialog.tlk`, strrefs 136375–136521, entries the installed game does not have). That copy is no longer read: the text here is authored, and there is no strref to look for (MAIN, `PT-2752`, 2026-12-14, the TLK hash).*
+
 | Tier | Level | Description | Effect |
 |---|---|---|---|
 | **Shield Boost** | **1** | A knack for tuning a personal shield past its rated strength. | **A shield generator you equip absorbs `10` more points of damage before it fails.** |
@@ -1579,6 +1585,8 @@
 ---
 
 ### Last Stand — ⚠ Ported and retranslated, `PT-477`.
+
+*⚠ `Last Stand`: Its name's text was first read from a modded `dialog.tlk` (the retired corpus copy, `data/tlk/k2_dialog.tlk`, strrefs 136375–136521, entries the installed game does not have). That copy is no longer read: the text here is authored, and there is no strref to look for (MAIN, `PT-2752`, 2026-12-14, the TLK hash).*
 
 **No prerequisite.**
 
@@ -1605,6 +1613,8 @@
 ---
 
 ### Payday — Pirate only. ⚠ Ported from the mod block, `PT-474`.
+
+*⚠ `Payday`: Its name's text was first read from a modded `dialog.tlk` (the retired corpus copy, `data/tlk/k2_dialog.tlk`, strrefs 136375–136521, entries the installed game does not have). That copy is no longer read: the text here is authored, and there is no strref to look for (MAIN, `PT-2752`, 2026-12-14, the TLK hash).*
 
 | Tier | Level | Description | Effect |
 |---|---|---|---|

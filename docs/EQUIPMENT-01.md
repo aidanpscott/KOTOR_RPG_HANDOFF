@@ -1336,8 +1336,8 @@ they are — and not by matching text.
 | sonic-rifle | Sonic Rifle | Ranged | `Sonic_Rifle` |  |
 | blaster-carbine | Blaster Carbine | Ranged | `Blaster_Carbine` |  |
 | blaster-rifle | Blaster Rifle | Ranged | `Blaster_Rifle` |  |
-| marksman-rifle | Marksman Rifle | Ranged | **—** | AUTHORED. PT-1473 added it and the games have no such row. ⚠ Wield class: the Blaster Rifle's (`weaponwield` 5) — `PT-1783` makes it that rifle reworked, `PT-2709` item 6. |
-| sniper-rifle | Sniper Rifle | Ranged | **—** | AUTHORED. PT-1786. ⚠ Wield class: the Blaster Rifle's (`weaponwield` 5) — `PT-1783` makes it that rifle reworked, `PT-2709` item 6. |
+| marksman-rifle | Marksman Rifle | Ranged | **—** | AUTHORED. PT-1473 added it and the games have no such row. ⚠ Wield class: the Blaster Rifle's (`weaponwield` 5) — `PT-1783` makes it that rifle reworked, `PT-2709` item 6. ⚠ Feats Required: the Blaster Rifle's too, `Weapon Proficiency: Blaster Rifle` (`FEATS-LIBRARY-01`: *"Rifles, carbines, and repeaters"*), joined through the same rifle (MAIN, `PT-2752`, 2026-12-06). |
+| sniper-rifle | Sniper Rifle | Ranged | **—** | AUTHORED. PT-1786. ⚠ Wield class: the Blaster Rifle's (`weaponwield` 5) — `PT-1783` makes it that rifle reworked, `PT-2709` item 6. ⚠ Feats Required: the Blaster Rifle's too, `Weapon Proficiency: Blaster Rifle` (`FEATS-LIBRARY-01`: *"Rifles, carbines, and repeaters"*), joined through the same rifle (MAIN, `PT-2752`, 2026-12-06). |
 | repeating-blaster | Repeating Blaster | Ranged | `Repeating_Blaster` |  |
 | heavy-repeating-blaster | Heavy Repeating Blaster | Ranged | `Heavy_Repeating_Blaster` |  |
 | bowcaster | Bowcaster | Ranged | `Bowcaster` |  |

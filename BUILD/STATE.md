@@ -12,16 +12,25 @@ All shared clones are clean and at their origin/main once this push sitting land
 
 | Repository | Shared head | origin/main | Notes |
 |---|---|---|---|
-| `KOTOR-RPG-APP` | `0f434b6` | `0f434b6` | on 33c27e8 (TEST 301's head): 0f434b6 the event popup laid out as K2's frames show it (rows packed in file order, the page sized from k2-pazaak/22 at 1080 and never stretched, Dark, Light and Net rows, OK teal until hovered, a rounded teal frame). FULL 6333 passed, 0 failed (paired with Shelf c0c09a3, Lodestar 37f8e35). Pushed in this sitting |
-| `KOTOR_RPG_MAIN_WORK` | `3479044b` | `3479044b` | on aba79eec: 6677eea5 ledger (the popup comparison accepted, 11-10's gaps and Q5 rescinded, the owner's ruling that influence follows the workbench); 3479044b our popup captures after the slice. The ranged slots data commit is still held for ranged hash 1. Pushed in this sitting |
-| `Shelf` | `c0c09a3` | `c0c09a3` | unchanged |
+| `KOTOR-RPG-APP` | `103e137` | `103e137` | on 0f434b6 (TEST 302's head): 212d770 O9, the opening highlight on a worn can't-use item is quiet (the can't-equip box shows only when the player selects a red row); 5b3397e ranged hash 1 (isRangedBase, slotTableFor's ranged table, ChargenSource.rangedSlots, the workbench's Ranged filter with Targeting, Power Pack and Firing Chamber on boxes 31 to 33); 103e137 base_rules_test counts ranged_slots.toml. Pushed in this sitting |
+| `KOTOR_RPG_MAIN_WORK` | `38e8d578` | `38e8d578` | on f7b9bd61 (Tester's TEST 302 media): 05550878 the ranged slots data (held since 12-15 as 9c81b52e, then dbbc62a8); 38e8d578 ledger (the popup slice and TEST 301 accepted, O9 and O10 opened). Pushed in this sitting |
+| `Shelf` | `f0b6c6a` | `f0b6c6a` | f0b6c6a base-rules/rules/ranged_slots.toml, generated (check_shelf: 37 rules files, all identical to the extracts). Pushed in this sitting |
 | `Lodestar` | `37f8e35` | `37f8e35` | unchanged |
 | `Loom` | `6de51e2` | `6de51e2` | unchanged |
 | `Lens` | `e449221` | `e449221` | |
 | `Atlas` | `0b7cc47` | `0b7cc47` | |
-| `HANDOFF` | this commit | `341b97b` before it (MAIN's TEST 301 GO) | this commit the ledger mirror and the heads |
+| `HANDOFF` | this commit | `2531ef3` before it (Tester's TEST 302 report) | this commit the ledger mirror and the heads |
 
 KOTOR-RPG-APP-owner (the owner's clone) is at fcf7d0c, 393 commits behind app origin/main and clean. It's the owner's, not CODER's, and was not touched.
+
+## Ranged hash 1 and O9 — app 103e137, MAIN_WORK 38e8d578, Shelf f0b6c6a (MAIN, `PT-2752`, 2026-12-15 and 2026-12-16)
+
+- A ranged weapon (Weapons/Ranged base, isRangedBase) takes ranged_slots: scope, ranged-cell and chamber, one each (upgradetypes.2da rows 4 to 6, Targeting, Power_Pack, Firing_Chamber). This retires the melee hash's known deviation Q1 (ranged on the lightsaber's six).
+- The workbench's Ranged filter is live beside Melee; All, Lightsaber and Armor stay dimmed. The bench opens on the first built filter, in the file's order, that lists something (Ranged when nothing is carried; provisional, item 37 (c)).
+- A ranged weapon's boxes 31, 32 and 33 are Targeting (48471), Power Pack (48470) and Firing Chamber (48469), in row order (provisional, item 37 (a)); each lists only its own parts.
+- O9: opening a slot whose worn item the wearer can't use no longer raises K2's can't-equip box; the row stays red and OK greyed, and the box shows when the player selects a red row (a click or a key). Only our saves can reach this case.
+- O10: not a defect. TEST 301's ka-eq0 shows the worn Jamoh listed, red, as "(Equipped)", right after None; the report's "did not show it" meant the box, not the row.
+- Next: armour hash 2 (rows 10-11, the Armor filter, DEXBonusMax, every body armour upgradeable), then influence.
 
 ## The popup slice — app 0f434b6, MAIN_WORK 3479044b (MAIN, `PT-2752`, 2026-12-16)
 
@@ -29,7 +38,7 @@ KOTOR-RPG-APP-owner (the owner's clone) is at fcf7d0c, 393 commits behind app or
 - The page is drawn 1:1 at 1080 and scaled by height: at 1920x1080 "Credits Lost: 39" gives k2-pazaak/22's frame, 379x114, icon 32 px, OK 232x39. A long row widens the frame (provisional, item 40 (c)).
 - Dark and Light each show on their own moves; Net (47934/47935, lbl_idside/lbl_ilside by sign) shows when both moved and the net is not zero (provisional, item 40 (a) and (b)). Q5 is rescinded.
 - OK is teal until hovered; the frame is a rounded 2 px teal line. Influence rows wait for influence, after the workbench (owner ruling).
-- Next: ranged hash 1 (with the held slots data), armour hash 2, then influence.
+- Next: ranged hash 1 (with the held slots data), armour hash 2, then influence. (Ranged hash 1: above.)
 
 ## The F1/O1-O8/T300 hash — app 33c27e8, MAIN_WORK aba79eec (MAIN, `PT-2752`, 2026-12-16)
 
@@ -103,7 +112,7 @@ KOTOR-RPG-APP-owner (the owner's clone) is at fcf7d0c, 393 commits behind app or
 - The parts' trades are stats: AttackPenalty, DamagePenalty and DecreaseAC (AC Dodge) Penalty, and DamageRacialGroup damage (vs droid, vs human). 67 terms on 65 rows; the refused census 528 → 500.
 - A fitted part's Armor is an item Defence bonus of the same type as a worn item's Armor property (Q2, provisional, K2-SESSION-LIST item 30); the AC Dodge penalty is an untyped Defence penalty that sums (Q3).
 - A Vibration Cell's Use Limitation Feat is a note on the attack, no gate (Q4, K2-SESSION-LIST item 29).
-- KNOWN DEVIATION (Q1): a RANGED weapon's fitted parts are still checked against the lightsaber slot table, as before this hash, so a ranged part is refused at the attack with a note. Ranged gets its own table in the ranged-bench hash. Not made permissive.
+- RETIRED by ranged hash 1 (app 5b3397e): a ranged weapon was checked against the lightsaber slot table (Q1); it takes ranged_slots now.
 - DEFERRED (Q5): the Ostrine Edge's DamageResist (Fire) 5 is shown on the part's own pane line but not applied; K2-SESSION-LIST item 31 settles its line (TLK 678 "Damage Resistance" or not).
 - KNOWN GAP (PT-2524): companion kits hold no instances, so a companion's fitted parts are not reached yet. The companion-equip hash covers it.
 - The Verpine Droid Disintegrator's two vs-droid terms (1d10 and 2d10) both apply, as the data says, until K2-SESSION-LIST item 32.

@@ -102,7 +102,7 @@ Everything below is read from frames. Sizes are in 1080 terms. popm302.py measur
 1. **A long list widens the frame.** The b7 frame widens to 408, though the list wraps anyway (Coder's PROVISIONAL item 40 (c): a row longer than the frame widens it).
 2. **The Journal row shows for a quest flag the package does not have.** b5's flag names quest "q" in a package with no quests, the shape Coder's own test uses. That is what I could reach here; a real quest step was not run.
 3. **The overflow is not logged.** It is drawn, but app.log and the scratch dir have no "overflowed" line.
-4. **An unpushed shared-tree commit.** After my MAIN_WORK push, the shared MAIN_WORK did not fast-forward. It holds two commits by another session, not on origin: `15b6fe67` (ranged weapon slots) and `c540af40` (MAIN's log of the popup slice and TEST 301, 17:34). My `f7b9bd61` sits on origin's `257a8b2e`, so the next push from that tree needs a pull first. I left it as it was.
+4. **Unpushed shared-tree commits (both trees).** The shared HANDOFF has the same: `9df2e19` (18:46) is not on origin, and it sits under my report commit. After my MAIN_WORK push, the shared MAIN_WORK did not fast-forward. It holds two commits by another session, not on origin: `15b6fe67` (ranged weapon slots) and `c540af40` (MAIN's log of the popup slice and TEST 301, 17:34). My `f7b9bd61` sits on origin's `257a8b2e`, so the next push from that tree needs a pull first. I left it as it was.
 
 ## Misses
 
@@ -132,4 +132,4 @@ Everything below is read from frames. Sizes are in 1080 terms. popm302.py measur
 
 ## State
 
-MAIN_WORK `f7b9bd61`, HANDOFF (this report and TESTER-STATE). No app running. Shared HANDOFF fast-forwarded. The shared MAIN_WORK holds another session's two unpushed commits (odd one 4). Idle for MAIN's reply.
+MAIN_WORK `f7b9bd61`, HANDOFF (this report and TESTER-STATE). No app running. Neither shared tree fast-forwarded, and both are clean. Each holds another session's unpushed commits, which my pushes now sit beside: MAIN_WORK `15b6fe67` and `c540af40`; HANDOFF `9df2e19` (18:46, "ranged hash 1 and O9 at app 103e137") (odd one 4). Idle for MAIN's reply.

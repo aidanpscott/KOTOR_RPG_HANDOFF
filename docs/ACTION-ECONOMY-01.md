@@ -528,6 +528,12 @@
 
 > **The feat chain is what makes dual-wielding viable.** **At −4 with no feat it is a bad trade; at −1 it is a good one.**
 
+### A balanced off-hand weapon (MAIN, `PT-2752`, 2026-12-18, TEST 305 D2)
+
+**A balanced weapon in the off hand lowers the main hand's penalty by 2, and the off hand's by nothing.** K2's own words: a Small weapon's pane says *"Balanced: +2/+0 vs. two-weapon penalty if used in the off hand"* (dialog.tlk 42145), and each Two-Weapon Fighting feat says *"Use of a "balanced" weapon in the off hand can further reduce the attack penalty by 2/0"* — main hand / off hand (1128, 1134, 1255). **Balanced is `baseitems.2da`'s `weaponsize` 2**: the short sword, the vibroblade, every pistol and the short lightsaber. The main hand's line names it as K2's feedback does: `− dual-wield 4 + small offhand bonus 2`.
+
+**Never zero still holds**: the main hand's penalty with the bonus stops at −1, so it is +1 with Advanced Two-Weapon Fighting and nothing with Master. *(K2's own feats reach 0 and +2 on the main hand; ours stop at −1, as `§7.6`'s table does.)* **A double-bladed weapon gets none**: `§7.6`'s reduced table is its balance.
+
 ## 7.2a Off-hand damage adds half Strength — `PT-2727`
 
 **⚠⚠ A weapon in the off hand adds HALF the Strength modifier to damage, rounded down.** **The main hand keeps the whole modifier.** *Owner ruling, 2026-10-03; K2 and d20 both do this — Onjo's Short Lightsaber reads `+1` where his main-hand Lightsaber reads `+3` at Strength 17.*

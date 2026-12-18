@@ -502,6 +502,17 @@ resref is what says what a thing is.
 
 **`ArmorAlignmentGroup (<group>) N` is +N Defence against an attacker in that group, and against nobody else.** One item carries it: Nomi's Armband, `+1 vs. Dark Side`. The group is the bands' own line (`PROPERTY-VOCAB-01 §7a`), read from the ATTACKER's own score at the moment it attacks; it is never part of the Defence the sheet shows.
 
+### 5.7 Accessories — Armor and attack (MAIN, `PT-2752`, 2026-12-18; Armor provisional until K2-SESSION-LIST item 42)
+
+**An accessory is anything worn in a slot that is not the body or a hand**: gauntlets, a belt, a mask, an implant, a forearm band, a droid's own slots. Twelve state an Armor property and twelve an attack bonus or penalty.
+
+- **Armor is its own bonus, the best among the accessories, on top of the body armour's.** Two accessories with Armor do not stack; the better counts. The sheet and the fight line name it by its kind: `+ gauntlets 3`. *(Provisional: a gauntlet that did nothing while armour was worn would make those items dead in play. Item 42 records K2's answer.)*
+- **An accessory's attack folds with the armour's own, as one worn-attack term**: the best bonus and every penalty, named by whoever counts in it (`+ mask 2`, `− armour and belt 6`).
+
+> ### As built — §5.7
+>
+> Built (MAIN, `PT-2752`, 2026-12-18): `wornBy` reads every non-body slot's catalogue Armor and attack; the Armor sits inside the worn bonus (every Defence total counts it) and `defenceTerms`' `armourApart` shows it as its own term.
+
 ## 6. Ability score generation — the blocker is closed
 
 > ***"At character generation each of the six physical attributes is at 8, with 30 points to invest in them. Any attribute can be increased to a maximum of 18 at this time, but beyond 14 there are increased point costs."***

@@ -119,6 +119,7 @@ An earlier draft said *past tense*. That was imprecise. **`character.damaged` do
 | `character.condition-applied` / `.condition-expired` | transient — *until its own duration* |
 | `character.moved` | **campaign** ⚠ `PT-1417` — was `session` |
 | `character.alignment-shifted` | **permanent** — `PT-1279`, alignment history is not compactable. ⚠ `PT-2752`: an author may write it as a conversation effect, `tier` (1–5, `ALIGNMENT-01 §2.4`) and `side` (`light`/`dark`), the shape `storyShift` builds; Messages shows every move of the score in K2's words. |
+| `companion.influence-shifted` | **permanent** — `PT-2752` (MAIN, 2026-12-19, Q7), like alignment: what a companion thinks of you is history. An author writes it as a conversation effect: `companion` (the blueprint path, `characters/kreia`), `side` (`gained`/`lost`) and `tier` (1–4, `INFLUENCE-01 §3`) or a raw `by`. The engine drops one for a companion not in the party at that moment (`INFLUENCE-01 §9`). |
 | `character.side-chosen` | **permanent** — `PT-2433`, and see below |
 | `character.faction-changed` | campaign |
 

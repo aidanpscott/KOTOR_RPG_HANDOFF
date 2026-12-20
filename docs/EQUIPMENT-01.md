@@ -506,7 +506,7 @@ resref is what says what a thing is.
 
 **An accessory is anything worn in a slot that is not the body or a hand**: gauntlets, a belt, a mask, an implant, a forearm band, a droid's own slots. Twelve state an Armor property and twelve an attack bonus or penalty.
 
-- **Armor is its own bonus, the best among the accessories, on top of the body armour's.** Two accessories with Armor do not stack; the better counts. The sheet and the fight line name it by its kind: `+ gauntlets 3`. *(Provisional: a gauntlet that did nothing while armour was worn would make those items dead in play. Item 42 records K2's answer.)*
+- **Armor is its own bonus, the best among the accessories, on top of the body armour's.** Two accessories with Armor do not stack; the better counts. The fight line names it by its kind: `+ gauntlets 3`. The Character sheet shows only the Defense total, as K2's character_p does (LBL_DEFENSE 1059 and LBL_DEFENSE_STAT, no description box, and no Defense breakdown string in dialog.tlk; MAIN, `PT-2752`, 2026-12-19, TEST 307 finding 1). *(Provisional: a gauntlet that did nothing while armour was worn would make those items dead in play. Item 42 records K2's answer.)*
 - **An accessory's attack folds with the armour's own, as one worn-attack term**: the best bonus and every penalty, named by whoever counts in it (`+ mask 2`, `− armour and belt 6`).
 
 > ### As built — §5.7

@@ -677,7 +677,7 @@ property it already had. We take K2's name because we take K2's disruptors
 
 `PT-1734` queued this because a courier reported six numbers and the router could not reproduce them: *"the tab-delimited copy… is truncated… the fuller `k1_baseitems.2da` has no field delimiters I could parse."*
 
-**Both of those are the wrong file or the wrong reader.** `data/2da/k1/k1_baseitems.2da` is a **TSV export** whose first bytes are `row	name	`; the parseable originals are the **binary `2DA V2.b`** files beside it, and `scripts/parse2da.py` reads them:
+**Both of those are the wrong file or the wrong reader.** `data/2da/k1/k1_baseitems.2da` is a **TSV export** whose first bytes are `row	name	`; the parseable originals are the **binary `2DA V2.b`** files beside it, and `scripts/parse2da.py` reads them. *(Since `PT-2752`, MAIN 2026-12-21, F2, `k1_baseitems.2da` is itself K1's shipped binary, and `check_2da_installs.py` holds every table to its game's copy.)*
 
     data/2da/k1/baseitems.2da       92 rows · 61 columns   sha256 e9d031faf0a5d3d4…
     data/2da/k2/k2_baseitems.2da   104 rows · 61 columns   sha256 b1bac4f46a0fae3e…

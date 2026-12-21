@@ -37,7 +37,7 @@ The proposal is the icon of the nearest game item WITH art: the same base type, 
 | Fortitude Package | `a_imp1_02` | an item of ours | k2:ii_implant1_002 (Reflex Package, same category) |
 | Will Package | `a_imp1_03` | an item of ours | k2:ii_implant1_002 (Reflex Package, same category) |
 | Shock Arm | `a_shockarm_01` | an item of ours | K2's `d_t3m4_01` (its Droid Shock Arm, spells.2da 278; MAIN, `PT-2752`, 2026-11-29) |
-| Advanced Shock Arm | `a_shockarm_02` | an item of ours | none |
+| Advanced Shock Arm | `a_shockarm_02` | an item of ours | none; every list draws its generated placeholder, `assets/placeholders/hud/advanced_shock_arm.png` (MAIN, `PT-2752`, 2026-12-21, TEST 309 odd 3) |
 | Dockworker's Treads | `a_boots_01` | an item of ours | none |
 | Spacer's Magboots | `a_boots_02` | an item of ours | none |
 | Tarisian Streetwalkers | `a_boots_03` | an item of ours | none |

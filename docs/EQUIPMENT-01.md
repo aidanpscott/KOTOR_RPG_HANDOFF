@@ -239,7 +239,7 @@ had already resolved the other way.
 >
 > **And K1's numbers make a cleaner system.** **A vibrosword is 2d6, so a K1 lightsaber sits exactly one die step above it.** **K2's 2d10 is two steps, which widens the gap between a Jedi and everyone else for no reason our port needs.** **⚠⚠ THIS COMPARISON IS STALE. `PT-1747` moved Vibrosword to `1d12`, a different die type entirely — "one die step above a `2d6`" no longer describes a real relationship, since there is no clean step from `1d12` to `2d8`. Not rewritten here: whether K1's lightsaber dice still make "a cleaner system" against the new Vibrosword value is a fresh comparison, not a mechanical correction of the old one.**
 
-**⚠⚠ FULL CORRECTION HISTORY, RESOLVED.** An earlier draft cited **2d6** for the standard lightsaber — wrong for both games, and actually the Short Lightsaber's K1 value; the secondary source appears to have confused them. A later pass "corrected" it to **2d10**, which is ALSO wrong — that is K2's value and PT-339's own adopted "now" figure, mistakenly carried into this table's K1 column instead of K1's real number. **Confirmed directly against `data/2da/k1/baseitems.2da` (row 8: `numdice` 2, `dietoroll` 8): K1's real standard Lightsaber die is `2d8`.** This also resolves an odd stated progression the wrong value created — a two-handed Double-Bladed Lightsaber (`2d10`) tying with a one-handed standard Lightsaber (the erroneous `2d10`) had no in-universe reason to be equal; at the corrected `2d8`, K1's own three lightsabers form a clean ascending step (Short `2d6`, standard `2d8`, Double `2d10`), strengthening this section's own "K1 numbers make a cleaner system" argument rather than undermining it.
+**⚠⚠ FULL CORRECTION HISTORY, RESOLVED.** An earlier draft cited **2d6** for the standard lightsaber — wrong for both games, and actually the Short Lightsaber's K1 value; the secondary source appears to have confused them. A later pass "corrected" it to **2d10**, which is ALSO wrong — that is K2's value and PT-339's own adopted "now" figure, mistakenly carried into this table's K1 column instead of K1's real number. **Confirmed directly against `data/2da/k1/k1_baseitems.2da` (row 8: `numdice` 2, `dietoroll` 8): K1's real standard Lightsaber die is `2d8`.** This also resolves an odd stated progression the wrong value created — a two-handed Double-Bladed Lightsaber (`2d10`) tying with a one-handed standard Lightsaber (the erroneous `2d10`) had no in-universe reason to be equal; at the corrected `2d8`, K1's own three lightsabers form a clean ascending step (Short `2d6`, standard `2d8`, Double `2d10`), strengthening this section's own "K1 numbers make a cleaner system" argument rather than undermining it.
 
 **`critthreat` 2 means 19–20; `critthreat` 1 means 20 only.** **Both as we had them.**
 
@@ -679,13 +679,13 @@ property it already had. We take K2's name because we take K2's disruptors
 
 **Both of those are the wrong file or the wrong reader.** `data/2da/k1/k1_baseitems.2da` is a **TSV export** whose first bytes are `row	name	`; the parseable originals are the **binary `2DA V2.b`** files beside it, and `scripts/parse2da.py` reads them. *(Since `PT-2752`, MAIN 2026-12-21, F2, `k1_baseitems.2da` is itself K1's shipped binary, and `check_2da_installs.py` holds every table to its game's copy.)*
 
-    data/2da/k1/baseitems.2da       92 rows · 61 columns   sha256 e9d031faf0a5d3d4…
+    data/2da/k1/k1_baseitems.2da       92 rows · 61 columns   sha256 e9d031faf0a5d3d4…
     data/2da/k2/k2_baseitems.2da   104 rows · 61 columns   sha256 b1bac4f46a0fae3e…
 
 **Ninety-two rows, so 66–68 were never past the end.** Anyone can repeat it:
 
 ```
-python3 scripts/parse2da.py data/2da/k1/baseitems.2da --dump
+python3 scripts/parse2da.py data/2da/k1/k1_baseitems.2da --dump
 ```
 
 **⚠ WHAT IS STILL NOT CONFIRMED IS AUTHOR'S SIX NUMBERS THEMSELVES.** Its report is not in `HANDOFF/` and `PT-1734` records the claim rather than the values, so **the list could not be compared to this one**. What is confirmed is the ground truth and the consistency check the claim rested on — the K1 sums — which agree exactly.
@@ -1620,6 +1620,16 @@ six categories are one mechanism rather than six similar ones:**
 **⚠ THE WORD IS `equip`, NEVER `use`.** A gate decides whether the thing goes
 on. **Once it is on, it works exactly as any other item does** — there is no
 reduced effect and no penalty anywhere in the mechanism.
+
+**⚠ A FITTED PART IS GATED THE SAME WAY, AT THE MOMENT IT WOULD COUNT — MAIN
+2026-12-21, TEST 309 odd 2, `PT-2752`.** A part's own Use Limitation Feat (the
+four melee Vibration Cells, `u_m_cell_02/06/10/14`: Weapon Focus OR Weapon
+Specialization Melee Weapons) goes through **the same wear gate** as an item's,
+with the same `§17.2` `OR`. The fit is never refused: the part stays fitted and
+**adds nothing** to a wielder who lacks the feat, and the sheet names why, in
+the wear gate's words followed by *"<part> adds nothing."* A wielder who has
+either feat gets the part in full. This replaces the earlier note on the
+attack ("Use Limitation Feat ... is not modelled", MAIN 2026-12-06 Q4).
 
 ### 17.2 ⚠⚠⚠ Several gates of ONE category are `OR`. Across categories they are `AND` — RULED, `PT-2342`
 

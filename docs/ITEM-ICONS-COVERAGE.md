@@ -7,8 +7,10 @@ A standard blueprint with no catalogue row of its own (`items/weapons/ion-blaste
 ## ⚠⚠ OWNER RULING, 2026-12-21 (`PT-2752`, via MAIN, Q2): EVERY ITEM WITH NO REAL ICON DRAWS A MARKED PLACEHOLDER
 
 Supersedes the 2026-10-19 ruling 3 (keep K2's empty slot) and the 2026-11-29 (A) keep-empty rule. `scripts/gen_item_placeholders.py`
-draws one for every catalogue row the app finds no real art for (its own icon, the row it draws by ruling, or K2's icon for an item of
-its name): **74 on 2026-12-21**. **The mark is the file name:** `assets/placeholders/items/ph_<resref>.png`, and no real icon is ever named
+draws one for every catalogue row the app finds no real art for (its own icon, the row it draws by ruling, K2's icon for an item of
+its name, or the icon of a base type of its name; one function, item_icons.dart itemIcon, decides it everywhere): **73 on 2026-12-21**
+(48 player items, 25 creature-only). The Training Lightsaber left the list the same day: its base type's K2 lightsaber is ruled art
+(PT-2721; MAIN, PT-2752, TEST 312 P2). **The mark is the file name:** `assets/placeholders/items/ph_<resref>.png`, and no real icon is ever named
 with `ph_`. `rules/ICONS-TO-CREATE.md` lists them from the placeholders' own index; `check_item_placeholders.py` warns the count on every
 gate run; the app's bed `every_icon_less_item_draws_a_marked_placeholder_test` holds both directions. The tables below are the
 2026-11 census and its proposals, kept as the owner's references; the count above is the live one.
@@ -33,7 +35,7 @@ The proposal is the icon of the nearest game item WITH art: the same base type, 
 
 | Item | Id | Why | Proposed icon (from) |
 |---|---|---|---|
-| Training Lightsaber | `a_w_trnsbr01` | an item of ours | k2:iw_lghtsbr_007 (Lightsaber, same category) |
+| Training Lightsaber | `a_w_trnsbr01` | an item of ours (since 2026-12-21 it draws its base type's ruled K2 lightsaber, iw_lghtsbr_001) | k2:iw_lghtsbr_007 (Lightsaber, same category) |
 | Training Double-Bladed Lightsaber | `a_w_trnsbr03` | an item of ours | k2:iw_dblsbr_006 (Double-Bladed Lightsaber, same category) |
 | Training Short Lightsaber | `a_w_trnsbr02` | an item of ours | k2:iw_shortsbr_006 (Short Lightsaber, same category) |
 | Marksman Rifle | `a_w_mrksmnrfl01` | an item of ours | k1:iw_blstrcrbn_001 (Blaster Carbine, same category) |

@@ -13,7 +13,7 @@ All shared clones are clean and at their origin/main once this push sitting land
 | Repository | Shared head | origin/main | Notes |
 |---|---|---|---|
 | `KOTOR-RPG-APP` | `e9e61ee` | `e9e61ee` | on 42050b2: 4e8061e a marked ph_ placeholder for every catalogue item with no real icon, through one row icon rule (rowIcon) in play and chargen, the Advanced Shock Arm's moved from the HUD set, the bed both ways; 3eaa8be beds for chargen's step and the worn motivator's square; e9e61ee the HUD's separate fallback dropped. Pushed in this sitting |
-| `KOTOR_RPG_MAIN_WORK` | `f9eb671c` | `f9eb671c` | on 79681fad: 16acf3f7 ledger (MAIN 2026-12-21, Q1, the owner's placeholder ruling); 9b65a36e gen_item_placeholders.py, ICONS-TO-CREATE's items from the marks, check_item_placeholders.py (a warning) and its test in the gate; 812bcfee test_gen_item_placeholders in the gate; f9eb671c the Q3 research and item 33. Pushed in this sitting |
+| `KOTOR_RPG_MAIN_WORK` | `01d27c59` | `01d27c59` | on 79681fad: 16acf3f7 ledger (MAIN 2026-12-21, Q1, the owner's placeholder ruling); 9b65a36e gen_item_placeholders.py, ICONS-TO-CREATE's items from the marks, check_item_placeholders.py (a warning) and its test in the gate; 812bcfee test_gen_item_placeholders in the gate; f9eb671c the Q3 research and item 33; 01d27c59 the count line marked so the gate shows it. Pushed in this sitting |
 | `Shelf` | `645106d` | `645106d` | unchanged |
 | `Lodestar` | `625beff` | `625beff` | unchanged |
 | `Loom` | `2428361` | `2428361` | unchanged |
@@ -23,7 +23,7 @@ All shared clones are clean and at their origin/main once this push sitting land
 
 KOTOR-RPG-APP-owner (the owner's clone) is at fcf7d0c, 408 commits behind app origin/main and clean. It's the owner's, not CODER's, and was not touched.
 
-## The placeholder hash — app e9e61ee, MAIN_WORK f9eb671c (OWNER RULING via MAIN, `PT-2752`, 2026-12-21, Q2)
+## The placeholder hash — app e9e61ee, MAIN_WORK 01d27c59 (OWNER RULING via MAIN, `PT-2752`, 2026-12-21, Q2)
 
 - Every catalogue item with no real icon (74: the 38 authored, the 5 motivators, the Acolyte's Vestments, 25 creature hides and natural weapons, 5 whose game icon is missing) draws a placeholder marked by its file name, assets/placeholders/items/ph_<resref>.png. No real icon carries ph_.
 - One rule (rowIcon in item_icons.dart) for play and chargen: own icon, base-type icon, K2's icon by name (and ruled art), then the placeholder.

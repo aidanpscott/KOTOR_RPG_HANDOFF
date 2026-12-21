@@ -4,6 +4,15 @@
 
 A standard blueprint with no catalogue row of its own (`items/weapons/ion-blaster`) draws the game's icon for the item of its name, K2's first. A guard test fails if any carried item that maps to game art draws an empty cell (`every_item_the_games_draw_has_its_icon_test.dart`).
 
+## ⚠⚠ OWNER RULING, 2026-12-21 (`PT-2752`, via MAIN, Q2): EVERY ITEM WITH NO REAL ICON DRAWS A MARKED PLACEHOLDER
+
+Supersedes the 2026-10-19 ruling 3 (keep K2's empty slot) and the 2026-11-29 (A) keep-empty rule. `scripts/gen_item_placeholders.py`
+draws one for every catalogue row the app finds no real art for (its own icon, the row it draws by ruling, or K2's icon for an item of
+its name): **74 on 2026-12-21**. **The mark is the file name:** `assets/placeholders/items/ph_<resref>.png`, and no real icon is ever named
+with `ph_`. `rules/ICONS-TO-CREATE.md` lists them from the placeholders' own index; `check_item_placeholders.py` warns the count on every
+gate run; the app's bed `every_icon_less_item_draws_a_marked_placeholder_test` holds both directions. The tables below are the
+2026-11 census and its proposals, kept as the owner's references; the count above is the live one.
+
 ## The 71 without art, and why
 
 | Why | Count |
@@ -37,7 +46,7 @@ The proposal is the icon of the nearest game item WITH art: the same base type, 
 | Fortitude Package | `a_imp1_02` | an item of ours | k2:ii_implant1_002 (Reflex Package, same category) |
 | Will Package | `a_imp1_03` | an item of ours | k2:ii_implant1_002 (Reflex Package, same category) |
 | Shock Arm | `a_shockarm_01` | an item of ours | K2's `d_t3m4_01` (its Droid Shock Arm, spells.2da 278; MAIN, `PT-2752`, 2026-11-29) |
-| Advanced Shock Arm | `a_shockarm_02` | an item of ours | none; every list draws its generated placeholder, `assets/placeholders/hud/advanced_shock_arm.png` (MAIN, `PT-2752`, 2026-12-21, TEST 309 odd 3) |
+| Advanced Shock Arm | `a_shockarm_02` | an item of ours | none; every list draws its marked placeholder, `assets/placeholders/items/ph_a_shockarm_02.png` (owner ruling, `PT-2752`, 2026-12-21, Q2; first TEST 309 odd 3) |
 | Dockworker's Treads | `a_boots_01` | an item of ours | none |
 | Spacer's Magboots | `a_boots_02` | an item of ours | none |
 | Tarisian Streetwalkers | `a_boots_03` | an item of ours | none |

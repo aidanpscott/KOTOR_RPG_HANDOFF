@@ -13,7 +13,7 @@ All shared clones are clean and at their origin/main once this push sitting land
 | Repository | Shared head | origin/main | Notes |
 |---|---|---|---|
 | `KOTOR-RPG-APP` | `c855eb9` | `c855eb9` | on 8bb257a: 83cf62c TEST 313's F1-F3 and O9-O13 (one acquired item is one item everywhere, placeholder dashes inside the frame, every scroll thumb drags, a spare copy is its own Equip row, the Acolyte's robe named, wearable starting gear worn, the action oval reads the swing); c855eb9 a redundant worn-only condition dropped. Pushed in this sitting |
-| `KOTOR_RPG_MAIN_WORK` | `2fd215dd` | `2fd215dd` | on b91454b0 (Tester's TEST 313 media): f3e1b047 MAIN's acceptance of the glove hash and the TEST 313 findings; ff65f2a0 the sparring gloves' sentence (owner ruling) in ITEMS-05 and items.json; 2fd215dd the CODER result. Pushed in this sitting |
+| `KOTOR_RPG_MAIN_WORK` | `f775c54f` | `f775c54f` | on b91454b0 (Tester's TEST 313 media): f3e1b047 MAIN's acceptance of the glove hash and the TEST 313 findings; ff65f2a0 the sparring gloves' sentence (owner ruling) in ITEMS-05 and items.json; 2fd215dd the CODER result; f775c54f three item extracts rebuilt for ITEMS-05's checksum. Pushed in this sitting |
 | `Shelf` | `543e16a` | `543e16a` | on 645106d: base-rules regenerated for the sparring gloves' sentence. Pushed in this sitting |
 | `Lodestar` | `625beff` | `625beff` | unchanged |
 | `Loom` | `2428361` | `2428361` | unchanged |
@@ -23,7 +23,7 @@ All shared clones are clean and at their origin/main once this push sitting land
 
 KOTOR-RPG-APP-owner (the owner's clone) is at fcf7d0c, 408 commits behind app origin/main and clean. It's the owner's, not CODER's, and was not touched.
 
-## The TEST 313 fixes hash — app c855eb9, MAIN_WORK 2fd215dd, Shelf 543e16a (MAIN, `PT-2752`, 2026-12-22)
+## The TEST 313 fixes hash — app c855eb9, MAIN_WORK f775c54f, Shelf 543e16a (MAIN, `PT-2752`, 2026-12-22)
 
 - F3: one acquired item is one item. The Inventory, Equip and the bench read the bag less what is worn, plus what was worn from the start and never in the bag (chargen's own equipment-set). The bench's bare-stats copy was a plain blueprint left after a fit.
 - F1: placeholders inset 4 px inside the frame, dashes redrawn at a visible width (Inventory, Equip list, store, Purchase Gear). F2: every scroll thumb drags (k2DragThumb).

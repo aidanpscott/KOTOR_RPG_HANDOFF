@@ -12,16 +12,24 @@ All shared clones are clean and at their origin/main once this push sitting land
 
 | Repository | Shared head | origin/main | Notes |
 |---|---|---|---|
-| `KOTOR-RPG-APP` | `c855eb9` | `c855eb9` | on 8bb257a: 83cf62c TEST 313's F1-F3 and O9-O13 (one acquired item is one item everywhere, placeholder dashes inside the frame, every scroll thumb drags, a spare copy is its own Equip row, the Acolyte's robe named, wearable starting gear worn, the action oval reads the swing); c855eb9 a redundant worn-only condition dropped. Pushed in this sitting |
-| `KOTOR_RPG_MAIN_WORK` | `f775c54f` | `f775c54f` | on b91454b0 (Tester's TEST 313 media): f3e1b047 MAIN's acceptance of the glove hash and the TEST 313 findings; ff65f2a0 the sparring gloves' sentence (owner ruling) in ITEMS-05 and items.json; 2fd215dd the CODER result; f775c54f three item extracts rebuilt for ITEMS-05's checksum. Pushed in this sitting |
-| `Shelf` | `543e16a` | `543e16a` | on 645106d: base-rules regenerated for the sparring gloves' sentence. Pushed in this sitting |
+| `KOTOR-RPG-APP` | `d09e7dd` | `d09e7dd` | on c855eb9: fb1611a the lightsaber bench (six boxes, the colour swap and its load-time fit, fixed colours, part deflection in the roll, every tab live); d09e7dd the Equipment mock reads the Consular's colour word. Pushed in this sitting |
+| `KOTOR_RPG_MAIN_WORK` | `32eacb61` | `32eacb61` | on f775c54f: e3dab096 MAIN's TEST 313 fixes acceptance and K2-SESSION-LIST items 43 and 44; d764d9ed the lightsaber bench data (saber colours, K1 twins, deflect stats, test_lightsaber_bench_data) and MAIN's design rulings; 07c4d7bd the deflect gate census; b53b77f6 the twins' property column; 32eacb61 the build logged. Pushed in this sitting |
+| `Shelf` | `07ce775` | `07ce775` | on 543e16a: 4e17a57 base-rules for the lightsaber bench (saber_colours.toml, crystal blueprints, K1 twins, the Consular's green) and the workbench bed's sabers and parts; 07ce775 the twins' property column. Pushed in this sitting |
 | `Lodestar` | `625beff` | `625beff` | unchanged |
 | `Loom` | `2428361` | `2428361` | unchanged |
 | `Lens` | `e449221` | `e449221` | |
 | `Atlas` | `0b7cc47` | `0b7cc47` | |
-| `HANDOFF` | this commit | `9de743f` before it (MAIN's TEST 313 acceptance and TEST 314 order) | this commit: the ledger mirrored, and the heads, written in a private clone (handoff-wip) |
+| `HANDOFF` | this commit | `b0675e0` before it (MAIN's TEST 315 order) | this commit: the ledger mirrored, and the heads, written in a private clone (handoff-wip) |
 
 KOTOR-RPG-APP-owner (the owner's clone) is at fcf7d0c, 408 commits behind app origin/main and clean. It's the owner's, not CODER's, and was not touched.
+
+## The lightsaber bench hash — app d09e7dd, MAIN_WORK 32eacb61, Shelf 07ce775 (MAIN, `PT-2752`, 2026-12-22)
+
+- Every bench tab live; All first, in K2's file order. A saber's boxes: Lens, Emitter, Energy Cell, Color, Power Crystal, Power Crystal (Q1, provisional).
+- The Color box only swaps; the old crystal goes to the bag. 42 sabers' colours in saber_colours.toml; Visas's, Freedon's and Malak's fixed. A Training Lightsaber's class word is fitted once per log on load (Q2), without an "Item(s) Received" box.
+- Part deflection (13 K2 parts and their K1 twin) is one term in the deflection roll (Q3). The 18 K1 crystal twins read as K2's (owner ruling, Q5); three stay plot.
+- Mutants: app 15 of 15, Python 6 of 8 (two give identical output on today's data). FULL t316b: 6548 passed, 0 failed.
+- Open: the Advanced Stabilizer Gloves' worn deflect +5 is read by nothing; the three plot K1 crystals keep category lightsaber-crystal.
 
 ## The TEST 313 fixes hash — app c855eb9, MAIN_WORK f775c54f, Shelf 543e16a (MAIN, `PT-2752`, 2026-12-22)
 

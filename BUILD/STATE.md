@@ -13,17 +13,17 @@ All shared clones are clean and at their origin/main once this push sitting land
 | Repository | Shared head | origin/main | Notes |
 |---|---|---|---|
 | `KOTOR-RPG-APP` | `d09e7dd` | `d09e7dd` | on c855eb9: fb1611a the lightsaber bench (six boxes, the colour swap and its load-time fit, fixed colours, part deflection in the roll, every tab live); d09e7dd the Equipment mock reads the Consular's colour word. Pushed in this sitting |
-| `KOTOR_RPG_MAIN_WORK` | `32eacb61` | `32eacb61` | on f775c54f: e3dab096 MAIN's TEST 313 fixes acceptance and K2-SESSION-LIST items 43 and 44; d764d9ed the lightsaber bench data (saber colours, K1 twins, deflect stats, test_lightsaber_bench_data) and MAIN's design rulings; 07c4d7bd the deflect gate census; b53b77f6 the twins' property column; 32eacb61 the build logged. Pushed in this sitting |
+| `KOTOR_RPG_MAIN_WORK` | `5e9b92f9` | `5e9b92f9` | on f775c54f: e3dab096 MAIN's TEST 313 fixes acceptance and K2-SESSION-LIST items 43 and 44; d764d9ed the lightsaber bench data (saber colours, K1 twins, deflect stats, test_lightsaber_bench_data) and MAIN's design rulings; 07c4d7bd the deflect gate census; b53b77f6 the twins' property column; 32eacb61 the build logged; 5e9b92f9 the part-penalty census counts the deflection terms. Pushed in this sitting |
 | `Shelf` | `07ce775` | `07ce775` | on 543e16a: 4e17a57 base-rules for the lightsaber bench (saber_colours.toml, crystal blueprints, K1 twins, the Consular's green) and the workbench bed's sabers and parts; 07ce775 the twins' property column. Pushed in this sitting |
 | `Lodestar` | `625beff` | `625beff` | unchanged |
-| `Loom` | `2428361` | `2428361` | unchanged |
+| `Loom` | `379e540` | `379e540` | on 2428361: the palette census counts the twelve colour crystal blueprints. Pushed in this sitting |
 | `Lens` | `e449221` | `e449221` | |
 | `Atlas` | `0b7cc47` | `0b7cc47` | |
-| `HANDOFF` | this commit | `b0675e0` before it (MAIN's TEST 315 order) | this commit: the ledger mirrored, and the heads, written in a private clone (handoff-wip) |
+| `HANDOFF` | this commit | `4013c4b` before it (this hash's ledger mirror) | this commit: the MAIN_WORK and Loom heads corrected after the sitting, in a private clone (handoff-wip) |
 
 KOTOR-RPG-APP-owner (the owner's clone) is at fcf7d0c, 408 commits behind app origin/main and clean. It's the owner's, not CODER's, and was not touched.
 
-## The lightsaber bench hash — app d09e7dd, MAIN_WORK 32eacb61, Shelf 07ce775 (MAIN, `PT-2752`, 2026-12-22)
+## The lightsaber bench hash — app d09e7dd, MAIN_WORK 5e9b92f9, Shelf 07ce775, Loom 379e540 (MAIN, `PT-2752`, 2026-12-22)
 
 - Every bench tab live; All first, in K2's file order. A saber's boxes: Lens, Emitter, Energy Cell, Color, Power Crystal, Power Crystal (Q1, provisional).
 - The Color box only swaps; the old crystal goes to the bag. 42 sabers' colours in saber_colours.toml; Visas's, Freedon's and Malak's fixed. A Training Lightsaber's class word is fitted once per log on load (Q2), without an "Item(s) Received" box.

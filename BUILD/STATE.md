@@ -16,14 +16,14 @@ All shared clones are clean and at their origin/main once this push sitting land
 | `KOTOR_RPG_MAIN_WORK` | `e4784117` | `e4784117` | on 1fba3011: 7eba2ad0 mut_runner refuses a git link; 360b4bd9 K2-SESSION-LIST item 45 and item 31 widened; c09afbcd MAIN's crafting answers and the owner's provisional cost ruling; ecd5c3f9 extract_crafting, the generator's recipes and made items, test_crafting_data, check_crafting_costs, test_check_crafting in the gate; 651e26ab and e4784117 the build and its FULL logged. Pushed in this sitting |
 | `Shelf` | `9285b9d` | `9285b9d` | on 9800101: base-rules crafting.toml, crafting_currencies.toml and 278 items/created/ blueprints; the workbench bed's Lab Station (4,1) and crafting footlocker (4,2). Pushed in this sitting |
 | `Lodestar` | `625beff` | `625beff` | unchanged |
-| `Loom` | `379e540` | `379e540` | unchanged |
+| `Loom` | `9a301a6` | `9a301a6` | on 379e540: 9a301a6 the palette census counts the 278 made-item blueprints (407). Pushed in this sitting |
 | `Lens` | `e449221` | `e449221` | |
 | `Atlas` | `0b7cc47` | `0b7cc47` | |
 | `HANDOFF` | this commit | `c2abf35` before it (MAIN's TEST 314 acceptance) | this commit: the ledger mirror and these heads, for the crafting hash |
 
 KOTOR-RPG-APP-owner (the owner's clone) is at fcf7d0c, 434 commits behind app decdea5 and clean. It's the owner's, not CODER's, and was not touched.
 
-## The crafting hash — app decdea5, MAIN_WORK e4784117, Shelf 9285b9d (MAIN, `PT-2752`, 2026-12-23, the crafting design, Q1-Q6, OWNER RULING Q3)
+## The crafting hash — app decdea5, MAIN_WORK e4784117, Shelf 9285b9d, Loom 9a301a6 (MAIN, `PT-2752`, 2026-12-23, the crafting design, Q1-Q6, OWNER RULING Q3)
 
 - The workbench's "[Use the workbench to create or breakdown items.]" opens component_p and the Lab Station's "[Use the Lab Station now.]" opens chemical_p. The recipes are K2's itemcreate (209), Mira's 5 (only with Mira), tutitemcreate (5, only when a package names it) and chemicalcreate (64); the 9 level-50 rows are not listed. A recipe above the skill of the member in control is listed and refused in K2's words.
 - The cost and the yield are PROVISIONAL (item 45) and live in lib/play/crafting_costs.dart alone; check_crafting_costs.py gates it. Components and Chemicals are counts. Breakdown takes one carried, unworn, non-plot, catalogued item.

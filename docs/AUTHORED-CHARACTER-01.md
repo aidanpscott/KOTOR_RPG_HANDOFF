@@ -165,6 +165,8 @@ reaction   = [                                  # ⚠ PT-1441 — INLINE, no fil
 
 **A creature with no list is unchanged.** Its doctrine's support ladder still names the power it uses, and nothing here checks that ladder against a list it does not have.
 
+**⚠ A COMPANION'S RECORD AND THESE FIELDS (MAIN, `PT-2752`, 2026-12-23, Q2).** A companion's record is seeded from its blueprint: `[character]` class and level, `[abilities]`, and `[skills]` as its starting ranks, the same as a player's chargen ranks. Later `skill.ranked` events add on top. The fold seeds it when the log has no `character.created` for that subject, so a `party.joined` with no seed beside it still reads the blueprint. **Feats:** this format has no feats field; once it has one, the seed reads it. **Powers:** this field (§2d) already exists. Today the seed does not copy it into the companion's record, and no Shelf companion sets it (only two enemies do: tester-powers' apprentice and tester-scale's inquisitor). Whether the seed reads it now is MAIN's call, asked 2026-12-23.
+
 ### ⚠ A CHARACTER BLUEPRINT NAMES ITS SPECIES — `PT-1490`
 
 **`BUILD 64` found that a placement has no KIND.** This document gives a blueprint a name, class, level, faction, abilities, vitality and protection — **and no species and no chassis.** The Sith Trooper's file names none, Loom's writer offers none, `OpenedCharacter` has no field for one.

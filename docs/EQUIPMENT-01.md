@@ -1303,6 +1303,12 @@ these are the other four — 105 catalogue items with nowhere to go.
 the things that go in them are not interchangeable: a droid cannot wear a belt
 and a person cannot mount a targeting computer. Two vocabularies, one anatomy.
 
+**⚠⚠ WHO CAN WEAR AN ITEM (MAIN, `PT-2752`, 2026-12-24, the N3 ruling).** An item's wearer is its own
+`baseitems.2da` `droidorhuman` row. An item with no wearer of its own takes its base type's row, so
+the authored Sparring Gloves, Echani Sparring Gloves and the five authored implants are organic-only,
+like their base types. A carried K1 object (a glow rod, a datapad) is not worn and has no wearer.
+`check_item_wearers.py` holds every wearable item to a wearer its rows allow.
+
 ---
 
 ## 14. ⚠⚠ The mapping — which `baseitems.2da` rows each base type is

@@ -84,6 +84,7 @@ challenge  = 3                       # ⚠⚠ §2b — what beating it is worth
 faction     = "sith"                 # §2
 alignment   = 50                     # ⚠⚠ §2c — 0-100; absent is 50
 powers      = []                     # ⚠⚠ §2d — power ids, in the order it reaches for them
+feats       = []                     # ⚠⚠ §2e — feat ids beyond its class's; optional
 
 [abilities]
 str = 14
@@ -165,7 +166,18 @@ reaction   = [                                  # ⚠ PT-1441 — INLINE, no fil
 
 **A creature with no list is unchanged.** Its doctrine's support ladder still names the power it uses, and nothing here checks that ladder against a list it does not have.
 
-**⚠ A COMPANION'S RECORD AND THESE FIELDS (MAIN, `PT-2752`, 2026-12-23, Q2).** A companion's record is seeded from its blueprint: `[character]` class and level, `[abilities]`, and `[skills]` as its starting ranks, the same as a player's chargen ranks. Later `skill.ranked` events add on top. The fold seeds it when the log has no `character.created` for that subject, so a `party.joined` with no seed beside it still reads the blueprint. **Feats:** this format has no feats field; once it has one, the seed reads it. **Powers:** this field (§2d) already exists. Today the seed does not copy it into the companion's record, and no Shelf companion sets it (only two enemies do: tester-powers' apprentice and tester-scale's inquisitor). Whether the seed reads it now is MAIN's call, asked 2026-12-23.
+**⚠ A COMPANION'S RECORD AND THESE FIELDS (MAIN, `PT-2752`, 2026-12-23, Q2).** A companion's record is seeded from its blueprint: `[character]` class and level, `[abilities]`, and `[skills]` as its starting ranks, the same as a player's chargen ranks. Later `skill.ranked` events add on top. The fold seeds it when the log has no `character.created` for that subject, so a `party.joined` with no seed beside it still reads the blueprint. **Feats:** §2e is the field (MAIN, 2026-12-25), and the seed reads it. **Powers:** this field (§2d) already exists. Today the seed does not copy it into the companion's record, and no Shelf companion sets it (only two enemies do: tester-powers' apprentice and tester-scale's inquisitor). Whether the seed reads it now is MAIN's call, asked 2026-12-23.
+
+### ⚠⚠ 2e · `feats` — THE FEATS IT HOLDS BEYOND ITS CLASS's. `PT-2752`
+
+> **A list of feat ids from the feats table, in `[character]`, optional. Absent or empty means it holds none beyond its class's.** The opener refuses anything that is not a list of text, in words.
+
+**Ruled (MAIN, `PT-2752`, 2026-12-25, the shared-bag design Q2):**
+- **A companion's feats are her class's granted feats by level, from the table chargen uses, plus this list.** The class's are never listed here: they are read from the class table at her current level, with her class's starting proficiencies, as the player's are.
+- **The seed writes each listed feat as her own `character.feat-taken`** (`source = "authored"`), so she holds it from the join.
+- **What reads them:** her wear gates (Equip's red rows, her worn kit in a fight). The K2 workbench session's frame 1039 is the bed: Atton, Scoundrel 5, sees the Jedi Robe, Battle Armor, Flex Heavy Armor and Mira's jacket red, and his Clothing, the Light Combat Suit and his own jacket teal.
+- **Loom writes it**, as the creature form's `feats` box under `attacks` (ids separated by commas), written only when set.
+- **Not built yet:** the package check of a listed id against the feats table (as `powerUnknown` checks powers). No Shelf blueprint sets it.
 
 ### ⚠ A CHARACTER BLUEPRINT NAMES ITS SPECIES — `PT-1490`
 

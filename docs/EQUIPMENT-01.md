@@ -1295,7 +1295,7 @@ these are the other four — 105 catalogue items with nowhere to go.
 | Base type | Name | Slot | Worn at | Note |
 |---|---|---|---|---|
 | droid-sensor | Droid sensor | head | head | 32 items. ONE TYPE FOR FOUR 2DA ROWS - Search Scope, Motion Sensors, Sonic Sensors and Targeting Computers are baseac 0 and dexbonus -1 alike, and no rule tells them apart. §11's test: a mechanical shape, not a display taxonomy. Split one out against real evidence if it ever appears. |
-| droid-spike-mount | Droid spike mount | hands | hands | 26 items. The Computer and Security mounts, merged for the same reason. This is where the fifteen-step d_interface_ ladder lives. |
+| droid-spike-mount | Droid spike mount | hands · implant | interface | 26 items. The Computer and Security mounts, merged for the same reason. This is where the fifteen-step d_interface_ ladder lives. ⚠⚠ HANDS OR IMPLANT (MAIN, `PT-2752`, 2026-12-24, N3): both rows carry `equipableslots` 0x208, bit 3 HANDS and bit 9 IMPLANT, and K2 draws a droid's two squares as one interface board facing either way; `interface` is that pair, as `forearms` is the arms'. |
 | droid-utility | Droid utility device | arm_l · arm_r | forearms | 33 items. ⚠ THE SAME PAIR AS `§12`'s forearm band — *"the slots are the same five"*, and `PT-2346` corrected both together. |
 | droid-shield | Droid shield | belt | belt | 14 items. A SHIELD IS BELT-SLOT IN THIS GAME, which is the finding §12 records. |
 

@@ -76,7 +76,7 @@ An earlier draft said *past tense*. That was imprecise. **`character.damaged` do
 | `character.attack-taken` | permanent |
 | `character.skill-points-saved` | permanent |
 | `character.grant-resolved` | permanent |
-| `character.equipment-set` | permanent |
+| `character.equipment-set` | permanent — ⚠ `PT-2752` (MAIN, 2026-12-25, the shared-bag design D1/D8): the payload is the whole worn map. The player's is untagged; a companion's carries her tag as `subject`, which Lodestar's replay drops (it is not a slot). Her seed writes one at the join from her blueprint's `[equipment]` and `[equipment.fitted]`; a save seeded before then has none, and her blueprint's kit is read. |
 | `character.identity-set` | permanent |
 | `character.step-reopened` | permanent |
 
@@ -101,6 +101,8 @@ An earlier draft said *past tense*. That was imprecise. **`character.damaged` do
 > **⚠ `xp-awarded` RATHER THAN `xp-gained` OR `experience-awarded`.** *Awarded* is what `EXPERIENCE-01` itself says — *"XP IS AWARDED FOR THE CREATURE'S CHALLENGE RATING"* — and the vocabulary's own style is `character.<past participle>`: `created`, `levelled`, `damaged`, `downed`, `revived`. `xp` rather than `experience` because `progress.xp` is already the field's name and two spellings of one quantity is how a reader comes to miss half of it.
 >
 > **⚠⚠ AND IT IS AN INCREMENT, WHERE `character.levelled` CARRIES A TOTAL.** That is a real difference and it is stated rather than left to be discovered: `levelled.xp` is *the total at the moment of levelling* — a snapshot, which is what lets an authored character state where it starts — and `xp-awarded.amount` is *what this fight paid*. Replay adds the second and SETS from the first, in log order, so a character made at level 20 and then played accumulates from its stated total rather than from zero.
+>
+> **⚠⚠ A LEVEL TAKEN IN PLAY ALSO CARRIES `vitality_of` AND `vitality` (MAIN, `PT-2752`, 2026-12-25, TEST 320 F2).** `PT-2489` rules a level raises the maximum and leaves the current as it is; nothing logged the current, and a character with no vitality on the log folds to full, so a companion at 40 of 40 who took a level read 40/44 on her sheet and 44 of 44 on the play line, and came back healed after a reload. The level event names whose vitality it left (`vitality_of`, the player's handle or the companion's tag) and at what (`vitality`), as a mine and a rest already do; `projectPlayState` reads the pair off any kind.
 >
 >     subject   who earned it
 >     amount    ⚠ the increment, after §3's split — not the encounter's total

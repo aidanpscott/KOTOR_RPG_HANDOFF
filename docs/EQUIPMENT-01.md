@@ -1409,7 +1409,7 @@ they are — and not by matching text.
 **⚠ A BASE TYPE MAY CLAIM SEVERAL ROWS AND NO ROW IS CLAIMED TWICE.** `charge`
 is twelve — eleven grenade types and the trap kit — because `§11`'s test is
 mechanical shape and not display taxonomy; `droid-sensor` is four for the same
-reason. **Eighty rows are claimed, none of them twice**, and the check enforces
+reason. **Eighty-six rows are claimed, none of them twice**, and the check enforces
 that rather than trusting it.
 
 ### 14a · The rows no base type claims

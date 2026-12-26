@@ -206,4 +206,16 @@ Whether influence is a specialisation or a checklist is a property of the **camp
 | **Presence** (Q6) | The engine drops a shift for a companion who is not in the party at that moment (`PARTY-01` L102: a companion left behind builds nothing), and the app writes one `app.log` line naming the companion and the line. Loom's verify advises an author whose line can run with the companion absent; advice, not a fault. |
 | **Gates** (Q9) | `influence = { companion = "characters/kreia", band = "trusted" }` (the §2.1 bands: hostile, wary, neutral, trusted, confidant, bonded), or K2's windows: `between = [30, 70]` (both inclusive), `greater = 59`, `less = 51`. One of the four per term. The line after a reply reads the influence that reply just moved (`influenceOnto`), so a shift opens or closes the next line's gated replies at once. |
 | **What the player sees** | Only K2's two Status Summary rows, `Influence Gained: <name>` (48607) and `Influence Lost: <name>` (48608): one row per companion per direction, a gain and a loss both shown, never netted, in `statussummary_p`'s order after Net Shift. **No number anywhere and no sheet line** (Q9): K2 never shows it. Two companions in one batch waits on K2-SESSION-LIST 40 (f). |
-| **Not yet** | Drift (§4.1), departure at Hostile, the mastery gate (§4.3), reverse pull (§5), the check modifier (§1, Q10), and band hysteresis (Q8, to be asked when departure and Bonded read bands). |
+| **Not yet** | ~~Drift (§4.1)~~ (built in I1, §10), departure at Hostile, the mastery gate (§4.3), reverse pull (§5), the check modifier (§1, Q10), and band hysteresis (Q8, to be asked when departure and Bonded read bands). |
+
+## 10. Drift, as built (I1; MAIN, `PT-2752`, 2026-12-26)
+
+| Piece | Shape |
+|---|---|
+| **When** | At each `session.started` that closes a played session (one that does not open the log or follow another marker, `PT-2432`). Completed sessions only: the sitting being played pays nothing until the next sitting opens. No event of its own; the companion's alignment fold derives it (`driftPullsFor`, `alignmentFrom`'s `pulls`). |
+| **Who** | A companion on the roster at that marker, fielded or waiting. One who has left (Dismiss, Remove, a story departure) does not drift. |
+| **How far** | §4.1's rate from her influence at the marker: 0 at 50 and below, 1 at 51-69, 2 at 70-89, 3 at 90-100. Drift's own bands, built as written. |
+| **Toward** | The player's own score at the end of that session, and never past it (§4.2). Either direction. |
+| **Not a shift** | No Wisdom resistance, no Neutral reduction. Hysteresis on her alignment bands (§4.4) applies as to every move of the score. |
+| **What the player sees** | One Feedback line per move, at the marker: "<name> has moved closer to the light side of the Force." (K2's degree and side, our frame, as for every companion alignment move). Her sheet's arc shows the moved score. |
+

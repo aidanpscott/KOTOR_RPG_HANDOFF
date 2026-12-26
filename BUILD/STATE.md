@@ -13,17 +13,17 @@ All shared clones are clean and at their origin/main once this push sitting land
 | Repository | Shared head | origin/main | Notes |
 |---|---|---|---|
 | `KOTOR-RPG-APP` | `676fb15` | `676fb15` | on 1d59c3d: I1, each companion's drift toward the player on her sheet and in Feedback at the session marker, and the fight resume's Force bed; the Lodestar lock at 3f37a5d. Pushed in this sitting |
-| `KOTOR_RPG_MAIN_WORK` | `bfa8ba05` | `bfa8ba05` | on d2e72122: MAIN's influence rulings, the I1 result and FULL, INFLUENCE-01 §10. Pushed in this sitting |
+| `KOTOR_RPG_MAIN_WORK` | `83c913f1` | `83c913f1` | on 6e873145 (Tester's TEST 326 media): MAIN's influence rulings, the I1 result and FULL, INFLUENCE-01 §10. Pushed in this sitting |
 | `Shelf` | `623855e` | `623855e` | unchanged in this sitting |
 | `Lodestar` | `3f37a5d` | `3f37a5d` | drift (driftPerSession, driftPullsFor, scoresAtMarkers; alignmentFrom's pulls). Pushed in this sitting |
 | `Loom` | `1555748` | `1555748` | Lodestar pinned at 3f37a5d. Pushed in this sitting |
 | `Lens` | `e449221` | `e449221` | |
 | `Atlas` | `0b7cc47` | `0b7cc47` | |
-| `HANDOFF` | this commit | `32f0ebe` before it (Tester's TEST 326 order) | this commit: the ledger mirror and these heads, for I1 |
+| `HANDOFF` | this commit | `c04ca9f` before it (Tester's TEST 326 report) | this commit: the ledger mirror and these heads, for I1 |
 
 KOTOR-RPG-APP-owner (the owner's clone) is at fcf7d0c, behind app 887dd99 and clean. It's the owner's, not CODER's, and was not touched.
 
-## I1, drift — app 676fb15, Lodestar 3f37a5d, Loom 1555748, MAIN_WORK bfa8ba05 (MAIN, `PT-2752`, 2026-12-26, the F6-F10 hash accepted, the influence slices ruled)
+## I1, drift — app 676fb15, Lodestar 3f37a5d, Loom 1555748, MAIN_WORK 83c913f1 (MAIN, `PT-2752`, 2026-12-26, the F6-F10 hash accepted, the influence slices ruled)
 
 - Once per completed session, a companion on the roster (fielded or waiting) with influence above 50 moves toward the player's alignment by 1, 2 or 3 (§4.1), never past the player. Derived at the session marker, no event of its own; one Feedback line per move.
 - The fight resume's Force pool now has its own bed (F6's stated gap).

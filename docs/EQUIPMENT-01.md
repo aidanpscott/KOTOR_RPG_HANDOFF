@@ -1372,7 +1372,7 @@ they are — and not by matching text.
 | medium | Medium | Droid plating | `Droid_Medium_Plating` |  |
 | heavy | Heavy | Droid plating | `Droid_Heavy_Plating` |  |
 | armour-class-4 | Armour Class 4 | Armour | `Armor_Class_4` |  |
-| armour-class-5 | Armour Class 5 | Armour | `Armor_Class_5` |  |
+| armour-class-5 | Armour Class 5 | Armour | `Armor_Class_5` · `Armor_Armd_Flight_Suit` | ROW 98 IS ROW 39's TWIN (MAIN, `PT-2752`, 2026-12-25, R6): K2's `Armor_Armd_Flight_Suit` has row 39's `baseac` 5, `dexbonus` +4, `reqfeat0` 5, `armortype` leather, body slot and wearer, so its two items (the Armoured Flight Suit and the Ubese Environmental Suit) take this base type. It was in §14a, unclaimed, and both were ungated. |
 | armour-class-6 | Armour Class 6 | Armour | `Armor_Class_6` |  |
 | armour-class-7 | Armour Class 7 | Armour | `Armor_Class_7` |  |
 | armour-class-8 | Armour Class 8 | Armour | `Armor_Class_8` |  |
@@ -1420,7 +1420,6 @@ made rather than an absence nobody noticed.
 
 | `baseitems.2da` | In | Why not |
 |---|---|---|
-| `Armor_Armd_Flight_Suit` | k2 | baseac 5 / dexbonus 4 = 9, so it obeys §5.1 and is simply a seventh row the table does not list. 2 items. |
 | `Chemicals` | k2 | One item, K2. |
 | `Collar_Light` | k1, k2 | A light source. |
 | `Components` | k2 | Two items, K2. |

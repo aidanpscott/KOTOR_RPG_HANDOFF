@@ -206,7 +206,7 @@ Whether influence is a specialisation or a checklist is a property of the **camp
 | **Presence** (Q6) | The engine drops a shift for a companion who is not in the party at that moment (`PARTY-01` L102: a companion left behind builds nothing), and the app writes one `app.log` line naming the companion and the line. Loom's verify advises an author whose line can run with the companion absent; advice, not a fault. |
 | **Gates** (Q9) | `influence = { companion = "characters/kreia", band = "trusted" }` (the §2.1 bands: hostile, wary, neutral, trusted, confidant, bonded), or K2's windows: `between = [30, 70]` (both inclusive), `greater = 59`, `less = 51`. One of the four per term. The line after a reply reads the influence that reply just moved (`influenceOnto`), so a shift opens or closes the next line's gated replies at once. |
 | **What the player sees** | Only K2's two Status Summary rows, `Influence Gained: <name>` (48607) and `Influence Lost: <name>` (48608): one row per companion per direction, a gain and a loss both shown, never netted, in `statussummary_p`'s order after Net Shift. **No number anywhere and no sheet line** (Q9): K2 never shows it. Two companions in one batch waits on K2-SESSION-LIST 40 (f). |
-| **Not yet** | ~~Drift (§4.1)~~ (built in I1, §10), departure at Hostile, the mastery gate (§4.3), reverse pull (§5), the check modifier (§1, Q10), and band hysteresis (Q8, to be asked when departure and Bonded read bands). |
+| **Not yet** | ~~Drift (§4.1)~~ (built in I1, §10), departure at Hostile, the mastery gate (§4.3), ~~reverse pull (§5)~~ (built in I2, §11), the check modifier (§1, Q10), and band hysteresis (Q8, to be asked when departure and Bonded read bands). |
 
 ## 10. Drift, as built (I1; MAIN, `PT-2752`, 2026-12-26)
 
@@ -218,4 +218,16 @@ Whether influence is a specialisation or a checklist is a property of the **camp
 | **Toward** | The player's own score at the end of that session, and never past it (§4.2). Either direction. |
 | **Not a shift** | No Wisdom resistance, no Neutral reduction. Hysteresis on her alignment bands (§4.4) applies as to every move of the score. |
 | **What the player sees** | One Feedback line per move, at the marker: "<name> has moved closer to the light side of the Force." (K2's degree and side, our frame, as for every companion alignment move). Her sheet's arc shows the moved score. |
+
+## 11. Reverse pull, as built (I2; the owner's pick, MAIN, `PT-2752`, 2026-12-26)
+
+| Piece | Shape |
+|---|---|
+| **Where** | **Heed**, a button on Party Selection right of Select Behavior, for the picked companion. It acts at once, not on OK: it is no party change. Its line shows under Add while she stays picked; Add is unaffected. |
+| **Who** | A companion on the roster, fielded or waiting, at influence 75 or more (§5's "75+", Confidant's floor). One who has left is refused. |
+| **How often** | Once per session per companion: a session runs from the last `session.started`. Another companion's pull does not spend hers. |
+| **What it writes** | The player's own story shift of tier 1 (`ALIGNMENT-01-v3 §2.4`, one point) toward her score, with her tag as `source`: `character.alignment-shifted { tier = 1, side, source }` (`reversePull`). The player's move, never her slice. Not resisted by Wisdom, as no story shift is. Where she stands with the player there is no side, and it is refused. |
+| **What the player sees** | Under Add, and in Feedback, the player's own move line (K2's 1471). The refusals, ours: "<name> is not travelling with you.", "<name> is not close enough to you to sway you.", "You have already heeded <name> this session.", "<name> stands where you do in the Force." |
+| **Wording** | **Provisional.** K2's `dialog.tlk` has no string for accepting a companion's pull (searched: influence, sway, counsel, guidance, heed, learn from, accept). 1073 "Accept" would read as Add's twin, so "Heed" is ours, after 80030's "heed my advice". On K2-SESSION-LIST, item 63. |
+| **The atonement route** | `ALIGNMENT-01-v3 §3.0` already records it as the fourth route (§5.1's instruction). |
 

@@ -206,7 +206,7 @@ Whether influence is a specialisation or a checklist is a property of the **camp
 | **Presence** (Q6) | The engine drops a shift for a companion who is not in the party at that moment (`PARTY-01` L102: a companion left behind builds nothing), and the app writes one `app.log` line naming the companion and the line. Loom's verify advises an author whose line can run with the companion absent; advice, not a fault. |
 | **Gates** (Q9) | `influence = { companion = "characters/kreia", band = "trusted" }` (the §2.1 bands: hostile, wary, neutral, trusted, confidant, bonded), or K2's windows: `between = [30, 70]` (both inclusive), `greater = 59`, `less = 51`. One of the four per term. The line after a reply reads the influence that reply just moved (`influenceOnto`), so a shift opens or closes the next line's gated replies at once. |
 | **What the player sees** | Only K2's two Status Summary rows, `Influence Gained: <name>` (48607) and `Influence Lost: <name>` (48608): one row per companion per direction, a gain and a loss both shown, never netted, in `statussummary_p`'s order after Net Shift. **No number anywhere and no sheet line** (Q9): K2 never shows it. Two companions in one batch waits on K2-SESSION-LIST 40 (f). |
-| **Not yet** | ~~Drift (§4.1)~~ (built in I1, §10), departure at Hostile, the mastery gate (§4.3), ~~reverse pull (§5)~~ (built in I2, §11), the check modifier (§1, Q10), and band hysteresis (Q8, to be asked when departure and Bonded read bands). |
+| **Not yet** | ~~Drift (§4.1)~~ (built in I1, §10), departure at Hostile, the mastery gate (§4.3), ~~reverse pull (§5)~~ (built in I2, §11), the check modifier (§1, Q10), and ~~band hysteresis (Q8)~~ (built in I3, §12). |
 
 ## 10. Drift, as built (I1; MAIN, `PT-2752`, 2026-12-26)
 
@@ -230,4 +230,15 @@ Whether influence is a specialisation or a checklist is a property of the **camp
 | **What the player sees** | Under Add, and in Feedback, the player's own move line (K2's 1471). The refusals, ours: "<name> is not travelling with you.", "<name> is not close enough to you to sway you.", "You have already heeded <name> this session.", "<name> stands where you do in the Force." |
 | **Wording** | **Provisional.** K2's `dialog.tlk` has no string for accepting a companion's pull (searched: influence, sway, counsel, guidance, heed, learn from, accept). 1073 "Accept" would read as Add's twin, so "Heed" is ours, after 80030's "heed my advice". On K2-SESSION-LIST, item 63. |
 | **The atonement route** | `ALIGNMENT-01-v3 §3.0` already records it as the fourth route (§5.1's instruction). |
+
+## 12. Band hysteresis, as built (I3; MAIN, `PT-2752`, 2026-12-26, Q-A)
+
+| Piece | Shape |
+|---|---|
+| **The margin** | Three points, from `ALIGNMENT-01-v3 §1.2` (D-AQ, 2026-10-11), the latest of the three documents that state one (INFLUENCE-ORDERS and INFLUENCE-TASK-REVISED, both 2026-08-22, say two). |
+| **The rule** | Directional, never a symmetric deadband (§1.2): moving away from Neutral changes band at the threshold; moving toward Neutral changes it three points past. Confidant is entered at 75 and left at 72; Bonded entered at 90, left at 87; Hostile entered at 24, left at 27; Wary entered at 49. A fall of several bands stops at the first band whose margin still holds (Bonded 95 to 73 is Confidant). |
+| **Beside Neutral** | Neutral is the one value 50, so the two boundaries beside it carry no margin (three past 51 or 49 lands on the other side): Trusted is left at 50, Wary at 50, and a move across Neutral takes the raw band at once. A default of CODER's, not separately ruled. |
+| **Where it lives** | `influenceStandingFrom(log, companion)`: the raw value (held to 0-100 after each step, as before) and the damped band the path leaves her in. Folded every read, never stored. `influenceBand(value)` stays the raw band. |
+| **Who reads the damped band** | A gate's `band` term (dialogue_run, through the view's `influenceOf`). Popup rows and the sheet would read it too, but today neither shows a band: the popup names Gained and Lost only, and there is no sheet line (Q9). Whatever later shows a band reads `influenceStandingFrom(...).band`. |
+| **Who reads the raw value** | The numeric windows (`between`, `greater`, `less`), drift's rate (§10) and Heed's 75 (§11): all numeric windows (MAIN). At raw 74 after 75, her band is Confidant and Heed is refused. |
 

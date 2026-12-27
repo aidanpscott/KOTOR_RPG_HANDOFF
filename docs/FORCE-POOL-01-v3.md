@@ -58,7 +58,7 @@
 
 > **The formula is `hybrid_authored`, not ported.** It reuses the engine's vitality machinery, matches the stored inputs, and is consistent with reported behaviour. KOTOR's actual arithmetic is not recoverable.
 
-**Not adopted:** the flat +40 from Force Sensitive and +50 from Consular dark Mastery — both KOTOR-scale. **Costs are RCR-scale**, roughly 4–20 across the tiers, not KOTOR's 10–60.
+**Not adopted:** the flat +40 from Force Sensitive and +50 from Consular dark Mastery — both KOTOR-scale. ⚠ Both since ruled at our scale: Force Sensitive +12 (above), and the Consular line's Deep Dark mastery +30 on the derived maximum (MAIN, `PT-2752`, 2026-12-27, D2; `ALIGNMENT-01-v3 §4.1`). **Costs are RCR-scale**, roughly 4–20 across the tiers, not KOTOR's 10–60.
 
 **Companions who are Force-sensitive have a real Force pool**, built from their own levels and ability scores by the same formula (the owner, `PT-2635`, `PT-2636`). A non-Force companion has no pool. A companion's pool is restored on a rest with the rest of the party (`REST-AND-MEDITATION-01 §2`).
 

@@ -261,7 +261,7 @@ Whether influence is a specialisation or a checklist is a property of the **camp
 | Piece | Shape |
 |---|---|
 | **When** | Her own alignment's damped band (§12's rule on `ALIGNMENT-01-v3 §1.2`) is Deep Light or Deep Dark **and** her influence's damped band is Bonded. Bonded is entered at 90 and left at 87, so 88 still holds it. It ends the moment either fails, and comes back when both hold again. |
-| **What** | The player's table (`ALIGNMENT-01-v3 §4.1`) on her classes, the latest Force class deciding: +3 STR, WIS or CON at Deep Light; +3 DEX for the Sentinel line at Deep Dark; the Guardian line's dark +1d8 rider (D1); the Consular line's dark row not built until D2 is ruled. |
+| **What** | The player's table (`ALIGNMENT-01-v3 §4.1`) on her classes, the latest Force class deciding: +3 STR, WIS or CON at Deep Light; +3 DEX for the Sentinel line at Deep Dark; the Guardian line's dark +1d8 rider (D1); the Consular line's dark +30 FP on her Force maximum (D2). |
 | **Where it shows** | Her combatant carries it beside the worn bonuses (`masteryBonus`, `masteryRiders`), so the fight rolls it; her sheet's scores and K2's line in `LBL_FORCEMASTERY`. A Constitution change moves her vitality as a worn one does, by her own level. |
 | **Who** | Every party member on the roster: fielded, elsewhere, or waiting on the bench. |
 | **Her derived maxima** | Her Force pool reads her scores as worn and mastered (`scoreOf`), so a mastered WIS moves her maximum at once and it falls back when mastery ends (MAIN, `PT-2752`, 2026-12-27, TEST 332 Q6, F6). Her vitality follows a Constitution change through the one recompute path the player's uses. |

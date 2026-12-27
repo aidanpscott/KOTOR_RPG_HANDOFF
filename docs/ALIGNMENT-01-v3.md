@@ -365,8 +365,10 @@ Sorcerer, and our Sith Marauder (K2's Marauder is the Guardian line; ours is not
    - **D1, built.** The Guardian line at Deep Dark: +1d8 on every weapon attack that hits, melee or ranged (unarmed is a weapon here),
      never a Force power. Rolled after the critical multiplier like any precision die, and named on the damage line, "+1d8 Dark Mastery
      5". K2's line "Dark Mastery: +1-8 Dam" shows on the sheet.
-   - **D2, not built until MAIN rules the number.** The Consular line at Deep Dark: K2's +50 FP scaled to our pools, part of the
-     derived maximum. CODER's proposal is in the ledger (PT-2752, 2026-12-27). Until then it grants nothing and shows no line.
+   - **D2, ruled +30 FP flat (MAIN, PT-2752, 2026-12-27).** The Consular line at Deep Dark: K2's +50 FP scaled to our pools, a
+     flat +30 on the derived maximum, never stored. Its share tracks K2's (43, 29 and 20 per cent of our Consular's pool at levels 6,
+     10 and 15, against K2's 45, 31 and 23). It moves through Q6's recompute path: a rise holds the current, a fall clamps it. K2's
+     line on the sheet reads "Dark Mastery: +30 FP" (our number in K2's line).
 7. **Companions (I5):** the same table, gated by Bonded as well (`INFLUENCE-01 §14`).
 
 ---

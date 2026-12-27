@@ -85,6 +85,7 @@ faction     = "sith"                 # §2
 alignment   = 50                     # ⚠⚠ §2c — 0-100; absent is 50
 powers      = []                     # ⚠⚠ §2d — power ids, in the order it reaches for them
 feats       = []                     # ⚠⚠ §2e — feat ids beyond its class's; optional
+story_bound = false                  # ⚠⚠ §2f — a companion who never leaves over influence; optional
 
 [abilities]
 str = 14
@@ -178,6 +179,16 @@ reaction   = [                                  # ⚠ PT-1441 — INLINE, no fil
 - **What reads them:** her wear gates (Equip's red rows, her worn kit in a fight). The K2 workbench session's frame 1039 is the bed: Atton, Scoundrel 5, sees the Jedi Robe, Battle Armor, Flex Heavy Armor and Mira's jacket red, and his Clothing, the Light Combat Suit and his own jacket teal.
 - **Loom writes it**, as the creature form's `feats` box under `attacks` (ids separated by commas), written only when set.
 - **Not built yet:** the package check of a listed id against the feats table (as `powerUnknown` checks powers). No Shelf blueprint sets it.
+
+### ⚠⚠ 2f · `story_bound` — A COMPANION WHO NEVER LEAVES OVER INFLUENCE. `PT-2752`
+
+> **`true` or `false` in `[character]`, optional. Absent is `false`.** The opener refuses anything else, in words.
+
+**Ruled (the owner, MAIN, `PT-2752`, 2026-12-26, I4; `INFLUENCE-01` §13):**
+- **A companion whose influence enters Hostile leaves the party at the end of that conversation or fight, unless she is story-bound.** A story-bound one stays, her band still Hostile. The owner's example is Kreia in a K2 campaign.
+- **A package sets or clears it at a join:** `story_bound = true` or `false` on the `party.joined` effect. A join that says nothing keeps what she was; the last join that says wins.
+- **Loom writes it**, as the creature form's `story-bound — stays at Hostile` tick (written only when ticked), and as the join's `story_bound` box in the conversation wizard (blank keeps her blueprint's).
+- **No Shelf blueprint sets it.**
 
 ### ⚠ A CHARACTER BLUEPRINT NAMES ITS SPECIES — `PT-1490`
 

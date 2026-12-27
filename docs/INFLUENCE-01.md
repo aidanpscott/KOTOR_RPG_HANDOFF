@@ -190,7 +190,7 @@ Whether influence is a specialisation or a checklist is a property of the **camp
 | Item | Status |
 |---|---|
 | **Companion mastery bonus values** | Depends on the mastery table in `ALIGNMENT-01 v2 §4`, where community sources conflict on which attribute Consular and Watchman receive. Unresolved there, inherited here. |
-| **What "leaving the party" means at Hostile** | Named as a consequence in §2.1 and unspecified. A package-level or GM-level call, but the trigger should be stated. |
+| ~~**What "leaving the party" means at Hostile**~~ | Ruled and built in I4 (§13): automatic at the end of the conversation or fight in which her band entered Hostile; a story-bound companion stays. |
 | **Whether influence applies to non-companion NPCs** | This system tracks companions. RCR's Jango Fett case is about any NPC. Whether a recurring non-companion NPC can carry an influence value is undecided. |
 
 ---
@@ -206,7 +206,7 @@ Whether influence is a specialisation or a checklist is a property of the **camp
 | **Presence** (Q6) | The engine drops a shift for a companion who is not in the party at that moment (`PARTY-01` L102: a companion left behind builds nothing), and the app writes one `app.log` line naming the companion and the line. Loom's verify advises an author whose line can run with the companion absent; advice, not a fault. It also warns when one line both joins a companion and shifts her influence (TEST 328 H5): with the party full she joins waiting, which is not present, so the shift is dropped. |
 | **Gates** (Q9) | `influence = { companion = "characters/kreia", band = "trusted" }` (the §2.1 bands: hostile, wary, neutral, trusted, confidant, bonded), or K2's windows: `between = [30, 70]` (both inclusive), `greater = 59`, `less = 51`. One of the four per term. The line after a reply reads the influence that reply just moved (`influenceOnto`), so a shift opens or closes the next line's gated replies at once. |
 | **What the player sees** | Only K2's two Status Summary rows, `Influence Gained: <name>` (48607) and `Influence Lost: <name>` (48608): one row per companion per direction, a gain and a loss both shown, never netted, in `statussummary_p`'s order after Net Shift. **No number anywhere and no sheet line** (Q9): K2 never shows it. Two companions in one batch waits on K2-SESSION-LIST 40 (f). |
-| **Not yet** | ~~Drift (§4.1)~~ (built in I1, §10), departure at Hostile, the mastery gate (§4.3), ~~reverse pull (§5)~~ (built in I2, §11), the check modifier (§1, Q10), and ~~band hysteresis (Q8)~~ (built in I3, §12). |
+| **Not yet** | ~~Drift (§4.1)~~ (built in I1, §10), ~~departure at Hostile~~ (built in I4, §13), the mastery gate (§4.3), ~~reverse pull (§5)~~ (built in I2, §11), the check modifier (§1, Q10), and ~~band hysteresis (Q8)~~ (built in I3, §12). |
 
 ## 10. Drift, as built (I1; MAIN, `PT-2752`, 2026-12-26)
 
@@ -244,3 +244,14 @@ Whether influence is a specialisation or a checklist is a property of the **camp
 | **Who reads the damped band** | A gate's `band` term (dialogue_run, through the view's `influenceOf`). Popup rows and the sheet would read it too, but today neither shows a band: the popup names Gained and Lost only, and there is no sheet line (Q9). Whatever later shows a band reads `influenceStandingFrom(...).band`. |
 | **Who reads the raw value** | The numeric windows (`between`, `greater`, `less`), drift's rate (§10) and Heed's 75 (§11): all numeric windows (MAIN). At raw 74 after 75, her band is Confidant and Heed is refused. |
 
+## 13. Departure at Hostile, as built (I4; the owner, MAIN, `PT-2752`, 2026-12-26)
+
+| Piece | Shape |
+|---|---|
+| **When** | Automatic. At the end of a conversation or fight, a party member whose damped band (§12) entered Hostile during it leaves. A conversation that starts a fight is one scene with that fight, so she fights it out and leaves when it is over (PT-656 ③: nobody vanishes mid-combat). A fight that no conversation started is its own scene. |
+| **Who** | A fielded member (`partyIn`): only she can be shifted (§9, presence). Her band at the scene's start was not Hostile and is Hostile at its end. So one a story join brought back while still Hostile stays until she leaves the band and enters it again: the story join is the reconciliation. |
+| **How it is written** | `party.left` with `by = "influence"`, through the one writer, and K2's 1424 line ("<name> has left the party.") after the scene's own line. She leaves the board, and Party Selection does not offer her (as one the story took, TEST 323 F1) until a package's story join puts her back. |
+| **Her gear** | What she wears goes with her: it is her record's, never the bag's, so nothing is moved. The bag stays the party's. A story join brings her back wearing it. |
+| **Story-bound** | `story_bound = true` in her blueprint's `[character]` (`AUTHORED-CHARACTER-01 §2f`; the owner's example is Kreia in a K2 campaign) and she never leaves by influence: her band stays Hostile and she stays. A package sets or clears it at a join, `story_bound = true` or `false` on the `party.joined` effect; a join that says nothing keeps what she was. Loom writes both: the creature form's story-bound tick, and the join's fourth box in the conversation wizard. |
+| **Where it lives** | Lodestar `hostileDepartures(log, sceneStart:, storyBound:)` and `storyBoundIn(log, tag, blueprint:)`. The app keeps the log index where the scene began (a conversation's start, or a fight's when no talk is open) and reads it when the scene ends. |
+| **Not built** | A departure while play is left mid-scene: quitting in a conversation or fight reads nothing, and the next scene's end reads from the older start. A default of CODER's, not separately ruled. |

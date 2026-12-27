@@ -323,13 +323,47 @@ It is slow — 1 point per session, roughly 38 sessions from the floor to Neutra
 
 **Reaching Deep Light or Deep Dark grants a class-appropriate attribute bonus. Dropping below the threshold loses it.**
 
-**This is KOTOR's design and we take it whole.** Community sources agree on the shape — +3 to an attribute, varying by class, with base and prestige class bonuses stacking, and companions receiving it too at high influence. **They disagree on which attribute for Consular and Watchman**; two accounts conflict and neither is data. Marked as needing the actual table.
+**This is KOTOR's design and we take it whole.** Community sources agree on the shape — +3 to an attribute, varying by class, with base and prestige class bonuses stacking, and companions receiving it too at high influence. **They disagree on which attribute for Consular and Watchman**; two accounts conflict and neither is data. ~~Marked as needing the actual table.~~ **Settled from K2's own table, §4.1.**
 
 > **Two feats named `DARK_SIDE_CORRUPTION` and `LIGHT_SIDE_ENLIGHTENMENT` exist in `feat.2da`, but they are *not* the mastery bonuses.** Both are prestige class grants — Sith Lord at level 1 and Jedi Master at level 1 respectively, unavailable to everyone else. Their effects are string references into `dialog.tlk` and unreadable from the data.
 >
 > **Recorded because the integrator initially asserted these were the mastery mechanism from memory, and the file said otherwise.**
 
 **Losable is the important property.** It makes the poles an achievement to hold rather than a state to reach, and it is what gives §3.2 its bite.
+
+### 4.1 K2's own table, as built (MAIN, `PT-2752`, 2026-12-27, Q-C)
+
+**The disagreement is settled by K2's data, not by either account.** No feat or 2DA holds it (a search of every K2 2DA finds none of
+the strrefs). The K2 executable (the Aspyr Linux build) does: two arrays of `dialog.tlk` strrefs in `.rodata` (0x08767f80 light,
+0x08767fc0 dark), read as `table[class - 3]` for `classes.2da` rows 3-5 and 11-16 (rows 6-10 skipped), from the character's
+**last-taken class**, and printed in the character screen's `LBL_FORCEMASTERY`.
+
+| K2 line (classes.2da rows) | Deep Light | Deep Dark |
+|---|---|---|
+| Guardian, Weapon Master, Sith Marauder (3, 11, 14) | 114161 "Light Mastery: +3 STR" | 114164 "Dark Mastery: +1-8 Dam" |
+| Consular, Jedi Master, Sith Lord (4, 12, 15) | 114163 "Light Mastery: +3 WIS" | 114166 "Dark Mastery: +50 FP" |
+| Sentinel, Watchman, Sith Assassin (5, 13, 16) | 114162 "Light Mastery: +3 CON" | 114165 "Dark Mastery: +3 DEX" |
+
+So the **Consular** is +3 Wisdom at Deep Light and +50 FP at Deep Dark; the **Watchman** +3 Constitution and +3 Dexterity.
+
+**Our classes by `CLASS-ROSTER-01`'s lines** (PT-125's mirror, PT-216): the Guardian line is the Jedi Guardian, Jedi Weaponmaster,
+Sith Warrior and Sith Battlemaster; the Sentinel line the Jedi Sentinel, Jedi Watchman, Sith Assassin and our Sith Marauder (which
+fills the Assassin's mirror); the Consular line the Jedi Consular, Jedi Sage, Sith Inquisitor and Sith Sorcerer. **PROVISIONAL**
+where K2 has no such class and its line's row stands in: the Sith Warrior, Sith Battlemaster, Sith Inquisitor, Jedi Sage, Sith
+Sorcerer, and our Sith Marauder (K2's Marauder is the Guardian line; ours is not).
+
+**As built:**
+1. Held at Deep Light or Deep Dark on the **damped band** (§1.2): 86 enters it, 83 leaves it coming down; 14 and 17 for Deep Dark.
+2. One score, +3, from the character's **latest Force class** (K2 reads the last-taken class; a later class with no Force line is
+   passed over, CODER's default). K2's sheet prints one line from one class, so a base and a prestige class do not stack, whatever
+   the community accounts say. It is not worn, so it adds beside the worn bonuses rather than folding with them (a +2 belt and
+   mastery are +5).
+3. A Constitution change moves vitality as a worn one does (`afterConstitutionChange`): +1 modifier at level 4 is +4 maximum.
+4. Wisdom resistance (§2.7) reads the score without mastery, so the bonus never feeds the band that grants it.
+5. The sheet shows K2's own line in `LBL_FORCEMASTERY` while it is held.
+6. **Not built, for a ruling:** the two dark rows that are not attributes. +1-8 damage (the Guardian line) is not an attribute and
+   §4 says "attribute bonus"; +50 FP (the Consular line) is the flat bonus `FORCE-POOL-01-v3 §2` declined as KOTOR-scale. Both grant
+   nothing and show no line.
 
 ---
 
@@ -475,6 +509,7 @@ It holds only where session gain exactly equals session drift. **One point of mi
 | **v2** | `+4/−8` recorded as the dark tier; referent recorded as open, not absent | **Book check: p.181 names five, outside the recorded search scope** |
 | **v3** | **Costs move to the Alignment Step (§1.3): the games' eleven rows exactly; bands keep drift, hysteresis, mastery** | **Owner ruling (PT-2744 item 2a, option 2): the seven-band costs matched the games on 31 of 101 scores** |
 | **v3** | Rounding half up, minimum 1; degradation from the adjusted cost; drift settled at encounter end | Owner ruling; the engine already settled drift at encounter end |
+| **v3** | §4.1: mastery's attributes from K2's own table (the executable's strref arrays), by our lines; two dark rows not built | MAIN, PT-2752, 2026-12-27, Q-C: the Consular and Watchman disagreement settled from K2's data |
 
 ---
 

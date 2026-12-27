@@ -19,7 +19,7 @@ All shared clones are clean and at their origin/main once this push sitting land
 | `Loom` | `20c78f6` | `20c78f6` | Lodestar pinned at 9c56b7b. Pushed in this sitting |
 | `Lens` | `e449221` | `e449221` | |
 | `Atlas` | `0b7cc47` | `0b7cc47` | |
-| `HANDOFF` | this commit | on 57ea053 | this commit: the ledger mirror and these heads |
+| `HANDOFF` | this commit | on 57ea053 | the ledger and ALIGNMENT-01-v3 mirrors and these heads |
 
 KOTOR-RPG-APP-owner (the owner's clone) is at fcf7d0c, behind app 887dd99 and clean. It's the owner's, not CODER's, and was not touched.
 

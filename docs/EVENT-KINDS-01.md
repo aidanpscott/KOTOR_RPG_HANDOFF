@@ -230,6 +230,7 @@ An earlier draft said *past tense*. That was imprecise. **`character.damaged` do
 |---|---|
 | `encounter.began` | **transient — *until the encounter ends*** ⚠ `PT-1612` — was `campaign` |
 | `encounter.ended` | campaign |
+| `scene.began` / `.ended` | **campaign** — MAIN, `PT-2752`, 2026-12-27 (TEST 331 Q1; `INFLUENCE-01` §13). Engine-written (`DIALOGUE-FORMAT-01 §5`: an author naming either is a load failure). A conversation or a fight writes `scene.began` when no scene is open; reading the scene's departures at its end writes `scene.ended`. Campaign because the start must outlive a quit: held in memory, a quit mid-talk lost it and a companion who turned Hostile in that talk stayed for good. A scene opened and never closed stays open across a load, and the next scene's end reads from it and closes both. No payload. |
 | `turn.began` / `.ended` | transient — *until the encounter ends* |
 | `attack.resolved` | transient |
 | `check.resolved` | transient |

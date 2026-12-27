@@ -189,7 +189,7 @@ Whether influence is a specialisation or a checklist is a property of the **camp
 
 | Item | Status |
 |---|---|
-| **Companion mastery bonus values** | Depends on the mastery table in `ALIGNMENT-01 v2 §4`, where community sources conflict on which attribute Consular and Watchman receive. Unresolved there, inherited here. |
+| ~~**Companion mastery bonus values**~~ | Settled from K2's own table (`ALIGNMENT-01-v3 §4.1`) and built for companions in I5 (§14). |
 | ~~**What "leaving the party" means at Hostile**~~ | Ruled and built in I4 (§13): automatic at the end of the conversation or fight in which her band entered Hostile; a story-bound companion stays. |
 | **Whether influence applies to non-companion NPCs** | This system tracks companions. RCR's Jango Fett case is about any NPC. Whether a recurring non-companion NPC can carry an influence value is undecided. |
 
@@ -206,7 +206,7 @@ Whether influence is a specialisation or a checklist is a property of the **camp
 | **Presence** (Q6) | The engine drops a shift for a companion who is not in the party at that moment (`PARTY-01` L102: a companion left behind builds nothing), and the app writes one `app.log` line naming the companion and the line. Loom's verify advises an author whose line can run with the companion absent; advice, not a fault. It also warns when one line both joins a companion and shifts her influence (TEST 328 H5): with the party full she joins waiting, which is not present, so the shift is dropped. |
 | **Gates** (Q9) | `influence = { companion = "characters/kreia", band = "trusted" }` (the §2.1 bands: hostile, wary, neutral, trusted, confidant, bonded), or K2's windows: `between = [30, 70]` (both inclusive), `greater = 59`, `less = 51`. One of the four per term. The line after a reply reads the influence that reply just moved (`influenceOnto`), so a shift opens or closes the next line's gated replies at once. |
 | **What the player sees** | Only K2's two Status Summary rows, `Influence Gained: <name>` (48607) and `Influence Lost: <name>` (48608): one row per companion per direction, a gain and a loss both shown, never netted, in `statussummary_p`'s order after Net Shift. **No number anywhere and no sheet line** (Q9): K2 never shows it. Two companions in one batch waits on K2-SESSION-LIST 40 (f). |
-| **Not yet** | ~~Drift (§4.1)~~ (built in I1, §10), ~~departure at Hostile~~ (built in I4, §13), the mastery gate (§4.3), ~~reverse pull (§5)~~ (built in I2, §11), the check modifier (§1, Q10), and ~~band hysteresis (Q8)~~ (built in I3, §12). |
+| **Not yet** | ~~Drift (§4.1)~~ (built in I1, §10), ~~departure at Hostile~~ (built in I4, §13), ~~the mastery gate (§4.3)~~ (built in I5, §14), ~~reverse pull (§5)~~ (built in I2, §11), the check modifier (§1, Q10), and ~~band hysteresis (Q8)~~ (built in I3, §12). |
 
 ## 10. Drift, as built (I1; MAIN, `PT-2752`, 2026-12-26)
 
@@ -253,5 +253,17 @@ Whether influence is a specialisation or a checklist is a property of the **camp
 | **How it is written** | `party.left` with `by = "influence"`, through the one writer, and K2's 1424 line ("<name> has left the party.") after the scene's own line. She leaves the board, and Party Selection does not offer her (as one the story took, TEST 323 F1) until a package's story join puts her back. |
 | **Her gear** | What she wears goes with her: it is her record's, never the bag's, so nothing is moved. The bag stays the party's. A story join brings her back wearing it. |
 | **Story-bound** | `story_bound = true` in her blueprint's `[character]` (`AUTHORED-CHARACTER-01 §2f`; the owner's example is Kreia in a K2 campaign) and she never leaves by influence: her band stays Hostile and she stays. A package sets or clears it at a join, `story_bound = true` or `false` on the `party.joined` effect; a join that says nothing keeps what she was. Loom writes both: the creature form's story-bound tick, and the join's fourth box in the conversation wizard. |
-| **Where it lives** | Lodestar `hostileDepartures(log, sceneStart:, storyBound:)` and `storyBoundIn(log, tag, blueprint:)`. The app keeps the log index where the scene began (a conversation's start, or a fight's when no talk is open) and reads it when the scene ends. |
-| **Not built** | A departure while play is left mid-scene: quitting in a conversation or fight reads nothing, and the next scene's end reads from the older start. A default of CODER's, not separately ruled. |
+| **Where it lives** | Lodestar `hostileDepartures(log, sceneStart:, storyBound:)`, `storyBoundIn(log, tag, blueprint:)` and `openSceneStart(log)`. The scene's start is the log's, never memory (MAIN, `PT-2752`, 2026-12-27, TEST 331 Q1): a conversation, or a fight when no scene is open, writes `scene.began` (campaign, engine-written, `EVENT-KINDS-01`); the scene's end reads departures from the open `scene.began` and writes `scene.ended`. |
+| **A quit mid-scene** | Built (MAIN, `PT-2752`, 2026-12-27, TEST 331 Q1; it was CODER's unbuilt default, and TEST 331 F1 found a Hostile companion staying for good). A scene opened and never closed (its `scene.began` with no `scene.ended`, a session marker between them or not) stays open across a load. Opening a save is no scene's end. The next scene's end, a conversation's or a fight's, reads from that open start and one `scene.ended` closes both, so she leaves then. |
+
+## 14. A companion's mastery, as built (I5; MAIN, `PT-2752`, 2026-12-26, Q-C)
+
+| Piece | Shape |
+|---|---|
+| **When** | Her own alignment's damped band (§12's rule on `ALIGNMENT-01-v3 §1.2`) is Deep Light or Deep Dark **and** her influence's damped band is Bonded. Bonded is entered at 90 and left at 87, so 88 still holds it. It ends the moment either fails, and comes back when both hold again. |
+| **What** | The player's table (`ALIGNMENT-01-v3 §4.1`) on her classes, the latest Force class deciding: +3 STR, WIS or CON at Deep Light; +3 DEX for the Sentinel line at Deep Dark; the Guardian line's dark +1d8 rider (D1); the Consular line's dark row not built until D2 is ruled. |
+| **Where it shows** | Her combatant carries it beside the worn bonuses (`masteryBonus`, `masteryRiders`), so the fight rolls it; her sheet's scores and K2's line in `LBL_FORCEMASTERY`. A Constitution change moves her vitality as a worn one does, by her own level. |
+| **Who** | Every party member on the roster: fielded, elsewhere, or waiting on the bench. |
+| **Her derived maxima** | Her Force pool reads her scores as worn and mastered (`scoreOf`), so a mastered WIS moves her maximum at once and it falls back when mastery ends (MAIN, `PT-2752`, 2026-12-27, TEST 332 Q6, F6). Her vitality follows a Constitution change through the one recompute path the player's uses. |
+| **Where it lives** | Lodestar `companionMasteryFor(band:, influenceBand:, classIds:)`. The app derives it from the log (her alignment slice, her influence by her blueprint), once per log length, never stored, and sets it on her combatant as events land and before each frame. |
+

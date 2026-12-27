@@ -361,9 +361,13 @@ Sorcerer, and our Sith Marauder (K2's Marauder is the Guardian line; ours is not
 3. A Constitution change moves vitality as a worn one does (`afterConstitutionChange`): +1 modifier at level 4 is +4 maximum.
 4. Wisdom resistance (§2.7) reads the score without mastery, so the bonus never feeds the band that grants it.
 5. The sheet shows K2's own line in `LBL_FORCEMASTERY` while it is held.
-6. **Not built, for a ruling:** the two dark rows that are not attributes. +1-8 damage (the Guardian line) is not an attribute and
-   §4 says "attribute bonus"; +50 FP (the Consular line) is the flat bonus `FORCE-POOL-01-v3 §2` declined as KOTOR-scale. Both grant
-   nothing and show no line.
+6. **The two dark rows that are not attributes (the owner's ruling, MAIN, `PT-2752`, 2026-12-27):**
+   - **D1, built.** The Guardian line at Deep Dark: +1d8 on every weapon attack that hits, melee or ranged (unarmed is a weapon here),
+     never a Force power. Rolled after the critical multiplier like any precision die, and named on the damage line, "+1d8 Dark Mastery
+     5". K2's line "Dark Mastery: +1-8 Dam" shows on the sheet.
+   - **D2, not built until MAIN rules the number.** The Consular line at Deep Dark: K2's +50 FP scaled to our pools, part of the
+     derived maximum. CODER's proposal is in the ledger (PT-2752, 2026-12-27). Until then it grants nothing and shows no line.
+7. **Companions (I5):** the same table, gated by Bonded as well (`INFLUENCE-01 §14`).
 
 ---
 

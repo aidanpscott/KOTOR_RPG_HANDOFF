@@ -8,7 +8,7 @@ PT-2752 entries from 2026-11-17 on), or a file named beside it. Rewritten in ful
 
 ## Heads — the shared clones in KOTOR_APP_PROJECT
 
-All shared clones are clean and at their origin/main once this push sitting lands (Shelf, Lodestar, Loom, MAIN_WORK, the app and HANDOFF, in that order).
+All shared clones are clean and at their origin/main once this push sitting lands (Shelf, Lodestar, Loom, Atlas, MAIN_WORK, the app and HANDOFF, in that order).
 
 | Repository | Shared head | origin/main | Notes |
 |---|---|---|---|
@@ -16,7 +16,7 @@ All shared clones are clean and at their origin/main once this push sitting land
 | `KOTOR_RPG_MAIN_WORK` | see the ledger | on 9cba1608 | The sitting logged (PT-2752, 2026-12-28); EVENT-KINDS-01's force.held names force_drop; the worlds re-exported from Atlas a75f6f7 (Sneeve, Mid Rim). Pushed in this sitting |
 | `Shelf` | `be0f120` | `be0f120` | force.held's note names force_drop; Sneeve's region Mid Rim. Pushed in this sitting |
 | `Lodestar` | `3da636e` | `3da636e` | R1: no §2.6 recovery in a session whose end carries a drift pull (a70d29e); W2: ForcePool.drop and atMaximum, force_drop in the fold, an old force_ceiling still folding. Pushed in this sitting |
-| `Loom` | `a9eee9f` | `a9eee9f` | unchanged |
+| `Loom` | `205728d` | `205728d` | the lock pins Lodestar 3da636e, as the app's does. Pushed in this sitting |
 | `Lens` | `e449221` | `e449221` | |
 | `Atlas` | `a75f6f7` | `a75f6f7` | Sneeve's region, Mid Rim, cited. Pushed in this sitting |
 | `HANDOFF` | this commit | on 3057873 | the ledger and EVENT-KINDS-01 mirrors and these heads |

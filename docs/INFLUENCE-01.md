@@ -212,13 +212,13 @@ Whether influence is a specialisation or a checklist is a property of the **camp
 
 | Piece | Shape |
 |---|---|
-| **When** | At each `session.started` that closes a played session (one that does not open the log or follow another marker, `PT-2432`). Completed sessions only: the sitting being played pays nothing until the next sitting opens. No event of its own; the companion's alignment fold derives it (`driftPullsFor`, `alignmentFrom`'s `pulls`). |
+| **When** | At each `session.started` that closes a played session (one that does not open the log or follow another marker, `PT-2432`). Completed sessions only: the session being played pays nothing until a rest closes it (OWNER RULING 1, 2026-12-27: a session ends at a rest; reloading alone never starts one, `ALIGNMENT-01-v3` §2.6). No event of its own; the companion's alignment fold derives it (`driftPullsFor`, `alignmentFrom`'s `pulls`). |
 | **Who** | A companion on the roster at that marker, fielded or waiting. One who has left (Dismiss, Remove, a story departure) does not drift. |
 | **How far** | §4.1's rate from her influence at the marker: 0 at 50 and below, 1 at 51-69, 2 at 70-89, 3 at 90-100. Drift's own bands, built as written. |
 | **Toward** | The player's own score at the end of that session, and never past it (§4.2). Either direction. |
 | **Not a shift** | No Wisdom resistance, no Neutral reduction. Hysteresis on her alignment bands (§4.4) applies as to every move of the score. |
 | **What the player sees** | One Feedback line per move, at the marker: "<name> has moved closer to the light side of the Force." (K2's degree and side, our frame, as for every companion alignment move). Her sheet's arc shows the moved score. Feedback is a log (TEST 327 H7): a waiting companion's line is written when it happens, and a line once written stays after she leaves. |
-| **A session's marker** | Every log append goes through the one writer that opens the sitting's `session.started` (TEST 327 H6), so a sitting of only walking is a played session and pays its drift. |
+| **A session's marker** | A rest writes it, after its night, when anything was played since the last (OWNER RULING 1, 2026-12-27, replacing TEST 327 H6's marker on a sitting's first write). Walking is play, so walking then resting pays drift once; a quit and Continue pays nothing. |
 | **Her alignment, wherever she is** | One reader for every roster member, fielded, elsewhere or waiting (TEST 328 H1): her own file's start, her own Wisdom, her drift. Her sheet, Heed and Feedback all ask it. The members out of the field are read by the same reader as the rest of the party, at each room load and after each join or departure. |
 
 ## 11. Reverse pull, as built (I2; the owner's pick, MAIN, `PT-2752`, 2026-12-26)
@@ -227,7 +227,7 @@ Whether influence is a specialisation or a checklist is a property of the **camp
 |---|---|
 | **Where** | **Heed**, a button on Party Selection for the picked companion, on Add's row: K2's Add row is split in two, Add keeping its left edge and Heed its right (TEST 328 H2: on the bottom row the portrait footer's name and class drew over it). It acts at once, not on OK: it is no party change. Its line shows under Add while she stays picked; Add is unaffected. A refusal is drawn in the refusal's red, a move in the page's own teal, at the one size the room between Add's border and the bar line allows (TEST 328 H3). |
 | **Who** | A companion on the roster, fielded or waiting, at influence 75 or more (§5's "75+", Confidant's floor). One who has left is refused. |
-| **How often** | Once per session per companion: a session runs from the last `session.started`. Another companion's pull does not spend hers. |
+| **How often** | Once per session per companion: a session runs from the last `session.started`, which a rest writes (OWNER RULING 1, 2026-12-27), so a quit and Continue does not offer it again and a rest does. Another companion's pull does not spend hers. |
 | **What it writes** | The player's own story shift of tier 1 (`ALIGNMENT-01-v3 §2.4`, one point) toward her score, with her tag as `source`: `character.alignment-shifted { tier = 1, side, source }` (`reversePull`). The player's move, never her slice. Not resisted by Wisdom, as no story shift is. Where she stands with the player there is no side, and it is refused. |
 | **What the player sees** | Under Add, and in Feedback, the player's own move line (K2's 1471). The refusals, ours: "<name> is not travelling with you.", "<name> is not close enough to you to sway you.", "You have already heeded <name> this session.", "<name> stands where you do in the Force." |
 | **Wording** | **Provisional.** K2's `dialog.tlk` has no string for accepting a companion's pull (searched: influence, sway, counsel, guidance, heed, learn from, accept). 1073 "Accept" would read as Add's twin, so "Heed" is ours, after 80030's "heed my advice". On K2-SESSION-LIST, item 63. |

@@ -271,7 +271,7 @@ An earlier draft said *past tense*. That was imprecise. **`character.damaged` do
 >
 > **⚠⚠ `meditation.short` LOOKS LIKE THE WEAKEST OF THE FIVE AND IS NOT.** Its only reader is `§3`'s *"maximum two per day"* cap, which never looks further back than today — so `transient` reads as the honest answer. It is the wrong one: **a cap that does not survive a save is not a cap.** `PT-2432` shipped that hole knowingly, holding the count in screen state, and recorded it as a real one a player could walk through by reloading. The lifetime is what closes it.
 >
-> **⚠ `time.advanced` AND `session.started` ARE THE TWO BOUNDARIES THE OTHER THREE ARE COUNTED AGAINST** — `CLOCK-01 §5`'s elapsed clock and `PT-2430`'s accounting window. A boundary with a shorter lifetime than the things it separates would leave the fold unable to say which day or which sitting anything happened in, which is `§4`'s *"once per day"* and `§2.6`'s *"an entire session"* both unanswerable.
+> **⚠ `time.advanced` AND `session.started` ARE THE TWO BOUNDARIES THE OTHER THREE ARE COUNTED AGAINST** — `CLOCK-01 §5`'s elapsed clock and `PT-2430`'s accounting window. **⚠⚠ `session.started` IS A REST's (OWNER RULING 1, 2026-12-27, `PT-2752`): written after a rest's night (sleep or a night of meditation) when anything was played since the last marker, never by a board open (it replaces `PT-2434`'s marker on each open). Old saves keep the markers they hold.** A boundary with a shorter lifetime than the things it separates would leave the fold unable to say which day or which sitting anything happened in, which is `§4`'s *"once per day"* and `§2.6`'s *"an entire session"* both unanswerable.
 
 ### Authoring and social
 

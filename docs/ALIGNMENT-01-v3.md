@@ -229,6 +229,8 @@ A move that is not a tier's (drift's own size) takes the degree of the band it f
 
 **No dark powers used for an entire session and score below 50 → +3, capped at 50. Characters at or above 50 receive nothing.**
 
+**⚠⚠⚠ WHAT A SESSION IS — OWNER RULING 1 (2026-12-27, `PT-2752`): A SESSION ENDS AT A REST.** Reloading alone never starts one, which replaces `PT-2434`'s "every board open is a session". A rest (a night's sleep, or a night of meditation) closes the session it ends by writing `session.started` after its night, so the night falls inside the session it closes. A rest with nothing played since the last closes nothing ("an empty window is not a session", `PT-2432`): what a rest writes, the `session.*` bookkeeping and the engine's own `force.held` are not play, nor is what the board writes while a save opens. Everything per session follows: this section's recovery, §2.7's resistance, the settle, a companion's drift (`INFLUENCE-01` §4.1) and Heed's once per session (§5). A quit and Continue pays nothing. Old saves keep the markers their board opens wrote; the rule applies from the first rest after loading.
+
 **⚠ "50" IS THE CHARACTER's OWN START (MAIN, `PT-2752`, 2026-10-26).** Recovery runs toward where the character began, not toward 50: the player begins at 50, so nothing changes for the player; a companion whose file states `alignment = 35` (`AUTHORED-CHARACTER-01 §2c`) recovers to 35 and stops there, rather than drifting to Neutral by itself.
 
 > **This restriction fixed the system's one blocking defect.** v1 had passive recovery trend toward 50 from both directions, reasoning that a character should not reach Deep Light by doing nothing. The effect was inverted: a disciplined Jedi who never touched a dark power was dragged backward every session, while a curious Jedi who used one dark power per session **disqualified from passive recovery** and kept all their story gains.
@@ -240,6 +242,8 @@ A move that is not a tier's (drift's own size) takes the degree of the band it f
 **Alignment above neutral is maintained by not using dark powers, not by grinding.** A Deep Light character who stops acting holds position — they neither climb nor decay.
 
 ### 2.7 Wisdom resistance
+
+**⚠ PER SESSION, AS §2.6 DEFINES IT (OWNER RULING 1, 2026-12-27):** a session ends at a rest, so two fights either side of a quit and Continue are one session, resisted once.
 
 **Half the Wisdom modifier, rounded down, subtracted from total session drift — minimum 1 if the modifier is +1 or better.**
 

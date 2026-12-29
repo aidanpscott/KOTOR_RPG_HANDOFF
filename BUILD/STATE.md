@@ -16,7 +16,7 @@ All shared clones are clean and at their origin/main once this push sitting land
 | `KOTOR_RPG_MAIN_WORK` | see the ledger | on c53f379e | the 12-29 acceptance, the TEST 339 addendum and CODER's galaxy slice 1 sitting logged; K2-SESSION-LIST item 66 rewritten to K2's 38450 box line. Pushed in this sitting |
 | `Shelf` | `7b18b99` | `7b18b99` | galaxy-ship-bed: the PROVISIONAL ship from 003EBO's walkmesh (41x47), the galaxy map, the workbench, the ramp, three landing pads with ramps back, Korriban shown and locked with its reason. Pushed in this sitting |
 | `Lodestar` | `23204a0` | `23204a0` | galaxy slice 1: [[worlds]] open with the ruled defaults; the validator's six world refusals; a selectable world's landing is a way in. Pushed in this sitting |
-| `Loom` | `62033c0` | `62033c0` | verify hands the base-rules world register to the validator; the lock pins Lodestar 23204a0, as the app's does. Pushed in this sitting |
+| `Loom` | `fcf4ab8` | `fcf4ab8` | verify hands the base-rules world register to the validator; the lock pins Lodestar 23204a0, as the app's does; setting the entry edits only [entry], so a world keeps its arrival; the world keys excused with a bed. Pushed in this sitting |
 | `Lens` | `e449221` | `e449221` | |
 | `Atlas` | `a75f6f7` | `a75f6f7` | |
 | `HANDOFF` | this commit | on 11c9595 | the ledger mirror and these heads |

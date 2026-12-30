@@ -16,7 +16,7 @@ All shared clones are clean and at their origin/main once this push sitting land
 | `KOTOR_RPG_MAIN_WORK` | see the ledger | on e15a4e5c | MAIN's 12-29 order and 12-30 addendum, PACKAGE-FORMAT-01 §4·0b (the ship starts at the first worlds row), and CODER's result entry. Pushed in this sitting |
 | `Shelf` | `8659750` | `8659750` | galaxymap Log out; galaxy-ship-bed's Republic Officer whose reply makes Korriban available (world.available), with a Korriban landing. Pushed in this sitting |
 | `Lodestar` | `b6ea9de` | `b6ea9de` | the gender gate, Combatant.timePassed and withoutRounds, TerminalOption.stop, the worldsStartAt note. Pushed in this sitting |
-| `Loom` | `c8fc0bd` | `c8fc0bd` | Verify names the starting world; the lock pins Lodestar b6ea9de. Pushed in this sitting |
+| `Loom` | `b9791fd` | `b9791fd` | Verify names the starting world; the lock pins Lodestar b6ea9de and Lens 90999eb. Pushed in this sitting |
 | `Lens` | `90999eb` | `90999eb` | the board's showArrivals switch. Pushed in this sitting |
 | `Atlas` | `a75f6f7` | `a75f6f7` | |
 | `HANDOFF` | this commit | on e7fd14a | the ledger and PACKAGE-FORMAT-01 mirrors and these heads |

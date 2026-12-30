@@ -465,6 +465,14 @@ damage = "1d12"        # this blade, not every long sword
 
 ---
 
+## ⚠ 4·0b Before any jump the ship is at the FIRST `[[worlds]]` row — MAIN, `PT-2752`, 2026-12-29
+
+**RULED: a package's `[[worlds]]` table is in the package's own order, and before any jump the ship is at its first row.** No other field says where a campaign begins in the galaxy; `[entry]` says where the player stands, and the first row says which world the ship is at. The current world after that is the last `travel.made` the log holds (`EVENT-KINDS-01`), and a package with no `[[worlds]]` has no current world at all.
+
+**⚠ And Verify says which world that is.** A package that declares worlds gets a Note in Loom's Verify, *Before any jump the ship is at "<id>", the first [[worlds]] row.*, so an author who reorders the table sees the start move. It is a note, not a fault: a package with only that note still reads "No problems found." (`PackageProblem.worldsStartAt`, `validateWorlds`).
+
+---
+
 ## ⚠ 4·0 A package declares which FORMAT it was written against — `PT-1366`
 
 **The agent found this under a migration question and it is the more important half.** `§4` gives the **package** a version — *its own claim about itself* — and **nothing records which version of the FORMAT a file was written against.**

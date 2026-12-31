@@ -137,7 +137,7 @@
 
 #### ⚠⚠ PRESTIGE FEAT RHYTHM, AS DATA — owner ruling, 2026-10-23 (`PT-2752`), the latest decision
 
-**One rule: a class whose feats are written only as a total takes the rhythm of the base-class column with the same total** — 15 is the Sentinel's, 16 is `1, 2, 3, then every odd` (the Scout's, which the Force prestige classes already run), 18 is the Marksman's. **A class documented in part keeps its documented levels and takes the rhythm after them** (`after 20`). The totals are `PT-644`'s (set to each class's rate peers, `audit_bands.py`). **The Sith Marauder runs the Sentinel's 15 (it continues the Sith Assassin, which mirrors the Sentinel — `PT-216`) and the Sith Battlemaster the Marksman's 18 (`PT-216`'s Combat-rate total), superseding `PT-2560`'s 16, whose premise — the same die, BAB and rate as the Weaponmaster — was wrong on BAB and rate.** Read by `extract_classes.py`; a rhythm column whose length is not its total is refused.
+**One rule: a class whose feats are written only as a total takes the rhythm of the base-class column with the same total** — 15 is the Sentinel's, 16 is `1, 2, 3, then every odd` (the Scout's, which the Force prestige classes already run), 18 is the Marksman's. **A class documented in part keeps its documented levels and takes the rhythm after them** (`after 20`). The totals are `PT-644`'s (set to each class's rate peers, `audit_bands.py`). **The Sith Marauder runs the Sentinel's 15 (it continues the Sith Assassin, which mirrors the Sentinel — `PT-216`) and the Sith Battlemaster the Marksman's 18 (`PT-216`'s Combat-rate total), superseding `PT-2560`'s 16, whose premise — the same die, BAB and rate as the Weaponmaster — was wrong on BAB and rate.** Read by `extract_classes.py`; a rhythm column whose length is not its total is refused. **⚠⚠ THE MISSING FEAT LEVELS — OWNER RULING, 2026-12-31 (`PT-2752`, delegated to MAIN).** Five base classes were documented to 20 and then only as totals at 25 and 30, so a character was offered fewer feats than his class table promised (Bounty Hunter 15 of 16, Brawler 16 of 18, Duelist 12 of 15, Treasure Hunter 13 of 16, Medic 10 of 11). Each keeps its documented 1–20 and takes, after 20, the levels named below (`after 20 at …`): the Duelist the Sentinel's, the Treasure Hunter the Scout's and the Medic the Smuggler's ("1, 2, then every third"), which their 1–20 already are; the Bounty Hunter and the Brawler, whom no base rhythm fits, theirs spaced evenly in the open stretches. Each matches its class table's totals at 25 and 30.
 
 ```
 rhythm 15: jedi_sentinel
@@ -145,6 +145,11 @@ rhythm 16: scout
 rhythm 18: marksman
 agent: 15 after 20
 pirate: 15 after 20
+bounty_hunter: 16 after 20 at 25, 28, 30
+brawler: 18 after 20 at 22, 25, 28, 30
+duelist: 15 after 20 at 21, 24, 25, 27, 30
+treasure_hunter: 16 after 20 at 21, 23, 25, 27, 29
+medic: 11 after 20 at 23, 26, 29
 sith_marauder: 15
 sith_battlemaster: 18
 commando: 18

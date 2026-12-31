@@ -1,8 +1,10 @@
 # RECOMMENDED-01 — The Recommended Picks, Class by Class
 
-**Status: an empty frame. No class is ruled yet.** Every class's lists in `rules/recommended.toml` are drafts until its section below cites the owner's ruling.
+**Status: six classes ruled (2026-12-31): Jedi Consular (§2.6), Agent (§2.8), Bounty Hunter (§2.9), Brawler (§2.10), Duelist (§2.11), Engineer (§2.12).** Every class's lists in `rules/recommended.toml` are drafts until its section below cites the owner's ruling.
 
 ## 1. The method (OWNER DIRECTION, 2026-12-31, `PT-2752`)
+
+**RECOMMENDED IS AN ORDER, NOT A LEVEL TABLE (OWNER RULING, 2026-12-31, `PT-2752`).** Each time a pick is due, Recommended takes the first entry of the levelling class's list that the character does not hold and may legally take now (Lodestar `recommend.dart` `walkRanked`). The levels beside each class's picks below are a single-class walk from level 1, an example, never a schedule.
 
 The owner: *"I want to do each by category and each by class because I want to have an active role in kind of determining what these are for each class and how that works."* And: *"the cap is 30 at the end of the day. So I will do 30 of each. And then I'll let you kind of determine the rest."*
 
@@ -32,7 +34,71 @@ The owner: *"I want to do each by category and each by class because I want to h
 ### 2.3 Smuggler — not yet ruled
 ### 2.4 Jedi Guardian — not yet ruled
 ### 2.5 Jedi Sentinel — not yet ruled
-### 2.6 Jedi Consular — not yet ruled
+### 2.6 Jedi Consular — RULED (owner, 2026-12-31, `PT-2752`, the Consular review)
+
+- **Feats, RULED, in this order:** Dueling, Toughness, Conditioning (K2's `jcn_recom` opening, kept), Loremaster, Advanced Dueling, Linguist, Improved Conditioning, Advanced Loremaster, Regenerate Vitality Points, Improved Linguist, Grand Loremaster, then MAIN's wide-first rest.
+  - Why: K2's Consular spent four picks on Jedi feats our rules grant free (Regenerate Force Points, Advanced and Master Jedi Defense, Weapon Focus: Lightsaber), so the K2 order alone left only generic feats. The owner chose the scholar for those picks.
+  - His owned Weapon Proficiency: Blaster and Melee Weapons (classes.toml `starting_proficiencies`) are last.
+  - A single-class walk (example) takes the 11 at levels 1, 3, 6, 9, 12, 15, 18, 21, 24, 27, 30.
+- **The Jedi feats opened by the owner's ruling of 2026-12-31 (the Jedi feats as K2)** sit at the foot of his feat list, above his owned grants, so the ruled order is unchanged: Regenerate Force Points, Advanced Jedi Defense, Weapon Focus: Lightsaber, Master Jedi Defense (K2's `jcn_recom` 5, 6, 7 and 9), then Empathy's three tiers, Finesse: Lightsabers, Finesse: Melee Weapons and Stealth Run (K2 ranks none). By K2's ranks they would fall after his 2nd pick (Toughness), before Conditioning; that is for the owner.
+- **Powers and forms, RULED, unchanged:** K2's `light_recom`, `dark_recom` and suggested forms on top, as before.
+- **Attacks, skills, attributes and attribute order, RULED, unchanged.**
 ### 2.7 The other base classes — not yet ruled
+
+### 2.8 Agent — RULED (owner, 2026-12-31, `PT-2752`, the Agent review)
+
+**The owner approved MAIN's feat draft and left the rest of the Agent's lists to MAIN.** The Agent takes 15 feats in a career. His list opens with the owner's 15 in this order; under the tier floors (FEATS-LIBRARY-01, owner 2026-12-31) a single-class walk from level 1 takes them at these levels:
+
+| Single-class walk (example) | Feat | Level | Feat | Level | Feat |
+|---|---|---|---|---|---|
+| 1 | Linguist | 12 | Improved Hustler | 21 | Master Hustler |
+| 3 | Hustler | 13 | Weapon Focus: Blaster | 24 | Weapon Specialization: Blaster |
+| 6 | Underworld Connections | 15 | Master Linguist | 25 | Improved Perceptive |
+| 7 | Improved Linguist | 18 | Improved Cautious | 27 | Master Cautious |
+| 9 | Cautious | 19 | Perceptive | 30 | Loremaster |
+
+- **Feats (organic), RULED.** The owner's 15 in this order, then MAIN's wide-first rest: every remaining tier 1 in the class's identity order, then every tier 2, then every tier 3. The four level-1 grants (Weapon Proficiency: Blaster, Blaster Rifle, Melee Weapons; Armour Proficiency: Light) come last, since they are owned. 85 entries. Source: the owner's ruling, then MAIN.
+- **Feats (droid), RULED under the owner's delegation.** MAIN's wide-first order, 61 entries, with what the droid kit grants moved to the end as owned: the class's Weapon Proficiency: Blaster and Blaster Rifle at 1, and the Droid Upgrade and Plating Proficiency tiers (1, 7, and 13 where the chassis is open). Blaster Integration stays in place: it is granted at 1 to Astromech and Remote only, and is a pick for Assassin and Battle droids. Source: MAIN.
+- **Attacks, RULED, unchanged.** The identity draft. Each tier carries its own level, so the gates space the tiers out (at level 1 only tier 1s are open). Source: MAIN.
+- **Skills, attributes and attribute order, RULED, unchanged.** Skills: the role's four first (Streetwise, Persuade, Slicing, Security; MAIN, 2026-11-23), then derived. Attributes: INT 16, DEX 14, CON 14, CHA 12, the rest 10. Order: INT first. Source: the 2026-11-23 table (MAIN), unchanged.
+- **The walk, level by level, is in HANDOFF `docs/recommended/classes/agent.txt`.**
+
+### 2.9 Bounty Hunter — RULED (owner, 2026-12-31, `PT-2752`, the Bounty Hunter review)
+
+- **Feats, RULED, in this order:** Weapon Proficiency: Wrist-Mounted, Hardiness, Weapon Focus: Wrist-Mounted, Weapon Focus: Blaster Rifle, Perceptive, Weapon Specialization: Wrist-Mounted, Tenacity, Weapon Specialization: Blaster Rifle, Improved Hardiness, Close Combat, Improved Tenacity, Improved Perceptive, Improved Close Combat, Master Tenacity, Spotter, Master Hardiness.
+  - Then MAIN's wide-first rest.
+  - **No Toughness** (not his identity): its three tiers are at the bottom, above only the six owned grants.
+- **All 16 picks are reached** (the missing feat levels, owner ruling 2026-12-31, FEAT-SCHEDULE-01: 25, 28 and 30 after his documented 1–20). A single-class walk (example) takes them at 1, 3, 4, 6, 7, 8, 10, 11, 13, 14, 16, 18, 20, 25, 28, 30: Master Tenacity at 25, Spotter at 28, Master Hardiness at 30.
+- **Feats (droid), RULED:** MAIN's wide-first order, Toughness's three last, the droid kit's grants after them as owned.
+- **Attacks, skills, attributes and attribute order, RULED, unchanged.**
+
+### 2.10 Brawler — RULED (owner, 2026-12-31, `PT-2752`, the Brawler review)
+
+- **Feats, RULED, in this order:** Toughness, Dueling, Conditioning, Improved Toughness, Elusive, Advanced Dueling, Tenacity, Master Toughness, Blindside, Improved Conditioning, Master Dueling, Improved Elusive, Hustler, Nimble, Guarded, Hardiness, Perceptive, Guarded Step.
+  - Then Improved Tenacity, Master Conditioning, Improved Blindside and Master Tenacity, then MAIN's wide-first rest.
+  - He holds no level-1 weapon or armour proficiencies: `class_proficiency_map.py` has no Brawler row.
+- **All 18 picks are reached** (the missing feat levels, owner ruling 2026-12-31, FEAT-SCHEDULE-01: 22, 25, 28 and 30 after his documented 1–20). A single-class walk (example) takes them at 1, 2, 4, 5, 6, 8, 9, 10, 11, 13, 14, 15, 16, 20, 22, 25, 28, 30: Guarded at 22, Hardiness at 25, Perceptive at 28, Guarded Step at 30.
+- **The owner's direction for every class (the Brawler review):** use more of the feat catalogue. Once the core chains are done, later picks open new chains that fit, rather than finishing every Master.
+- **Attacks, skills, attributes and attribute order, RULED, unchanged.** Organic only.
+
+### 2.11 Duelist — RULED (owner, 2026-12-31, `PT-2752`, the Duelist review)
+
+- **Feats, RULED, in this order:** Dueling, Weapon Focus: Melee Weapons, Advanced Dueling, Elusive, Weapon Specialization: Melee Weapons, Master Dueling, Nimble, Improved Elusive, Guarded Step, Mobility, Improvisation, Linguist, Improved Nimble, Guarded, Master Elusive.
+  - Then MAIN's wide-first rest.
+  - **Two-Weapon Fighting's three at the bottom** (a second blade is the thing the class refuses), above only the six owned grants.
+- **All 15 picks are reached** (the missing feat levels, owner ruling 2026-12-31, FEAT-SCHEDULE-01: 21, 24, 25, 27 and 30 after his documented 1–20). A single-class walk (example) takes them at 1, 3, 6, 7, 9, 12, 13, 15, 18, 19, 21, 24, 25, 27, 30: Improvisation at 21, Linguist at 24, Improved Nimble at 25, Guarded at 27, Master Elusive at 30.
+- **Feats (droid), RULED:** MAIN's wide-first order, Two-Weapon Fighting's three last, the droid kit's grants after them.
+- **The owner's direction for every class (the Duelist review):** shared chains only where they truly fit. A class's later picks lean on its own key abilities and class skills.
+- **Attacks, skills, attributes and attribute order, RULED, unchanged.**
+
+### 2.12 Engineer — RULED (owner, 2026-12-31, `PT-2752`, the Engineer review)
+
+- **Feats, RULED, in this order:** Gear Head, Cybernetic Implantation, Adept Gear Head, Freetrader, Advanced Cybernetic Implantation, Improvisation, Master Gear Head, Improved Freetrader, Naturalist, Master Cybernetic Implantation, Improved Improvisation, Perceptive, Master Freetrader, Linguist, Master Improvisation, Improved Perceptive.
+  - Then MAIN's wide-first rest.
+  - No combat feats in the 16: the class that does something instead of fighting badly.
+  - His owned Weapon Proficiency: Blaster (K2's Expert Droid grant, `class_proficiency_map.py`) is last.
+  - A single-class walk (example) takes the 16 at 1, 3, 5, 6, 9, 11, 12, 15, 17, 18, 21, 23, 24, 27, 29, 30.
+- **Feats (droid), RULED:** MAIN's wide-first order, the droid kit's grants last.
+- **Attacks, skills, attributes and attribute order, RULED, unchanged.**
 
 ## 3. Prestige classes — not yet ruled

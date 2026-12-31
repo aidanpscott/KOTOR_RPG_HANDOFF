@@ -265,29 +265,31 @@ The shot that should have ended you lands. You fire back before you go down. Tha
 
 ## Progression
 
+**⚠ FEATS COLUMN CORRECTED — OWNER RULING, 2026-12-31 (`PT-2752`, "THE MISSING FEAT LEVELS, RULED"):** `FEAT-SCHEDULE-01` is the authority on feat counts, so this class's `feat_levels` stand and the Feats column below was corrected to count them. The column before disagreed with them.
+
 | Level | Feats | Attack picks | Fort | Ref | Will |
 |---|---|---|---|---|---|
 | **1** | 1 | 1 | +2 | +0 | +0 |
-| **2** | 2 | 2 | +3 | +0 | +0 |
+| **2** | 1 | 2 | +3 | +0 | +0 |
 | **3** | 2 | 4 | +3 | +1 | +1 |
-| **4** | 3 | 5 | +4 | +1 | +1 |
-| **5** | 4 | 6 | +4 | +1 | +1 |
-| **6** | 5 | 7 | +5 | +2 | +2 |
-| **7** | 5 | 8 | +5 | +2 | +2 |
-| **8** | 6 | 10 | +6 | +2 | +2 |
-| **9** | 7 | 11 | +6 | +3 | +3 |
-| **10** | 8 | 12 | +7 | +3 | +3 |
-| **11** | 9 | 13 | +7 | +3 | +3 |
-| **12** | 9 | 14 | +8 | +4 | +4 |
-| **13** | 10 | 16 | +8 | +4 | +4 |
-| **14** | 11 | 17 | +9 | +4 | +4 |
-| **15** | 12 | 18 | +9 | +5 | +5 |
-| **16** | 13 | 19 | +10 | +5 | +5 |
-| **17** | 13 | 20 | +10 | +5 | +5 |
-| **18** | 13 | 22 | +11 | +6 | +6 |
-| **19** | 13 | 23 | +11 | +6 | +6 |
-| **20** | 14 | 24 | +12 | +6 | +6 |
-| **25** | 16 | 30 | +14 | +8 | +8 |
+| **4** | 2 | 5 | +4 | +1 | +1 |
+| **5** | 3 | 6 | +4 | +1 | +1 |
+| **6** | 4 | 7 | +5 | +2 | +2 |
+| **7** | 4 | 8 | +5 | +2 | +2 |
+| **8** | 5 | 10 | +6 | +2 | +2 |
+| **9** | 5 | 11 | +6 | +3 | +3 |
+| **10** | 6 | 12 | +7 | +3 | +3 |
+| **11** | 7 | 13 | +7 | +3 | +3 |
+| **12** | 7 | 14 | +8 | +4 | +4 |
+| **13** | 8 | 16 | +8 | +4 | +4 |
+| **14** | 8 | 17 | +9 | +4 | +4 |
+| **15** | 9 | 18 | +9 | +5 | +5 |
+| **16** | 10 | 19 | +10 | +5 | +5 |
+| **17** | 10 | 20 | +10 | +5 | +5 |
+| **18** | 11 | 22 | +11 | +6 | +6 |
+| **19** | 11 | 23 | +11 | +6 | +6 |
+| **20** | 12 | 24 | +12 | +6 | +6 |
+| **25** | 15 | 30 | +14 | +8 | +8 |
 | **30** | 18 | 36 | +17 | +10 | +10 |
 
 ~~**⚠ Attack picks are shown at the rate's own accrual. Four of them are the credits every character receives at 1st level.**~~ **⚠ SUPERSEDED (owner, 2026-10-23, `PT-2752`): this column is a smoothed draft. The attack picks of record are `CLASS-ATTACKS-01 §3` by rate (`ATTACKS-01 §11.3` to 20), and the four level-1 credits are on top of them, not among them.**
@@ -552,29 +554,31 @@ And in a fight you do the thing no one else in the galaxy can: you reach into an
 
 ## Progression
 
+**⚠ FEATS COLUMN CORRECTED — OWNER RULING, 2026-12-31 (`PT-2752`, "THE MISSING FEAT LEVELS, RULED"):** `FEAT-SCHEDULE-01` is the authority on feat counts, so this class's `feat_levels` stand and the Feats column below was corrected to count them. The column before disagreed with them.
+
 | Level | Feats | Attack picks | Fort | Ref | Will |
 |---|---|---|---|---|---|
 | **1** | 1 | 1 | +0 | +2 | +2 |
-| **2** | 2 | 2 | +0 | +3 | +3 |
-| **3** | 3 | 3 | +1 | +3 | +3 |
-| **4** | 3 | 4 | +1 | +4 | +4 |
-| **5** | 4 | 4 | +1 | +4 | +4 |
+| **2** | 1 | 2 | +0 | +3 | +3 |
+| **3** | 2 | 3 | +1 | +3 | +3 |
+| **4** | 2 | 4 | +1 | +4 | +4 |
+| **5** | 3 | 4 | +1 | +4 | +4 |
 | **6** | 4 | 5 | +2 | +5 | +5 |
-| **7** | 5 | 6 | +2 | +5 | +5 |
-| **8** | 5 | 7 | +2 | +6 | +6 |
-| **9** | 6 | 8 | +3 | +6 | +6 |
-| **10** | 6 | 9 | +3 | +7 | +7 |
-| **11** | 7 | 10 | +3 | +7 | +7 |
+| **7** | 4 | 6 | +2 | +5 | +5 |
+| **8** | 4 | 7 | +2 | +6 | +6 |
+| **9** | 5 | 8 | +3 | +6 | +6 |
+| **10** | 5 | 9 | +3 | +7 | +7 |
+| **11** | 6 | 10 | +3 | +7 | +7 |
 | **12** | 7 | 11 | +4 | +8 | +8 |
-| **13** | 8 | 12 | +4 | +8 | +8 |
-| **14** | 8 | 13 | +4 | +9 | +9 |
-| **15** | 9 | 14 | +5 | +9 | +9 |
-| **16** | 9 | 14 | +5 | +10 | +10 |
-| **17** | 10 | 15 | +5 | +10 | +10 |
+| **13** | 7 | 12 | +4 | +8 | +8 |
+| **14** | 7 | 13 | +4 | +9 | +9 |
+| **15** | 8 | 14 | +5 | +9 | +9 |
+| **16** | 8 | 14 | +5 | +10 | +10 |
+| **17** | 9 | 15 | +5 | +10 | +10 |
 | **18** | 10 | 16 | +6 | +11 | +11 |
-| **19** | 11 | 17 | +6 | +11 | +11 |
-| **20** | 11 | 18 | +6 | +12 | +12 |
-| **25** | 14 | 22 | +8 | +14 | +14 |
+| **19** | 10 | 17 | +6 | +11 | +11 |
+| **20** | 10 | 18 | +6 | +12 | +12 |
+| **25** | 13 | 22 | +8 | +14 | +14 |
 | **30** | 16 | 27 | +10 | +17 | +17 |
 
 ~~**⚠ Attack picks are shown at the rate's own accrual. Four of them are the credits every character receives at 1st level.**~~ **⚠ SUPERSEDED (owner, 2026-10-23, `PT-2752`): this column is a smoothed draft. The attack picks of record are `CLASS-ATTACKS-01 §3` by rate (`ATTACKS-01 §11.3` to 20), and the four level-1 credits are on top of them, not among them.**

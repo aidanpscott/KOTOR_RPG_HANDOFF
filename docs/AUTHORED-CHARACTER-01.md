@@ -86,6 +86,7 @@ alignment   = 50                     # ⚠⚠ §2c — 0-100; absent is 50
 powers      = []                     # ⚠⚠ §2d — power ids, in the order it reaches for them
 feats       = []                     # ⚠⚠ §2e — feat ids beyond its class's; optional
 story_bound = false                  # ⚠⚠ §2f — a companion who never leaves over influence; optional
+gender      = "female"               # ⚠⚠ §2g — "female" or "male"; absent is undeclared, not either
 
 [abilities]
 str = 14
@@ -189,6 +190,18 @@ reaction   = [                                  # ⚠ PT-1441 — INLINE, no fil
 - **A package sets or clears it at a join:** `story_bound = true` or `false` on the `party.joined` effect. A join that says nothing keeps what she was; the last join that says wins.
 - **Loom writes it**, as the creature form's `story-bound — stays at Hostile` tick (written only when ticked), and as the join's `story_bound` box in the conversation wizard (blank keeps her blueprint's).
 - **No Shelf blueprint sets it.**
+
+### ⚠⚠ 2g · `gender` — WHAT A GENDER GATE READS. `PT-2752`
+
+> **`"female"` or `"male"` in `[character]`, optional. Lodestar reads it trimmed and lower-cased; absent or empty is UNDECLARED.**
+
+**Ruled (MAIN, `PT-2752`, 2026-12-30, TEST 341 J1):**
+- **An item's `gender` gate reads the wearer's gender.** The Shelf's one is the Dancer's Outfit (`g_danceroutfit`, female; and Handmaiden, Mira or Player by name). The player's comes from chargen's Gender step; a companion's from this field.
+- **UNDECLARED IS NOT EITHER.** A companion with no `gender` fails every gender gate, on Equip and on her file kit at fight loading alike.
+- **Verify warns** (`PackageProblem.companionNoGender`, a warning): once for each blueprint a `party.joined` names whose file has no `gender`.
+- **Fight loading passes the class too**: a companion's file kit is gated by its class's NAME (`classes.toml`), so the Nikto gloves (Scoundrel) go on a Scoundrel only.
+- **Loom writes it**, as the creature form's `gender — female` and `gender — male` ticks (one at a time; neither is undeclared, and nothing is written).
+- **No Shelf blueprint sets it yet**, so every Shelf package with a join now carries the warning until its companions declare one.
 
 ### ⚠ A CHARACTER BLUEPRINT NAMES ITS SPECIES — `PT-1490`
 

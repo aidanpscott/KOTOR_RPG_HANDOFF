@@ -12,21 +12,21 @@ All shared clones are clean and at their origin/main once this push sitting land
 
 | Repository | Shared head | origin/main | Notes |
 |---|---|---|---|
-| `KOTOR-RPG-APP` | `963fb10` | `963fb10` | K1-K5 (P6 per screen as K2, the workbench's last box and hover, dimmed upgrade boxes, H1's labels, the stack count), P4 (granted feats on the Feats page), J1 (fights pass class and gender), 42271, A (companions' Auto Level Up), B (the jump line), L1-L5 (the footer L, the board under a message in a talk, Auto's legal fallback, no recast on one already under it, Thanks.). FULL 6923/0. Pushed in this sitting |
-| `KOTOR_RPG_MAIN_WORK` | see the ledger | on 15eff7ca | AUTHORED-CHARACTER-01 §2g gender, K2-SESSION-LIST 69, the GALAXY-MAP-01 build plan (3a, 3b, 3c), the TEST 342 and addendum entries, and CODER's result entry. Pushed in this sitting |
+| `KOTOR-RPG-APP` | `5fed2d1` | `5fed2d1` | K1-K5 (P6 per screen as K2, the workbench's last box and hover, dimmed upgrade boxes, H1's labels, the stack count), P4 (granted feats on the Feats page), J1 (fights pass class and gender), 42271, A (companions' Auto Level Up), B (the jump line), L1-L5 (the footer L, the board under a message in a talk, Auto's legal fallback, no recast on one already under it, Thanks.). the lock's Lodestar ref quoted as pub writes it (5fed2d1). FULL 6926/0. Pushed in this sitting |
+| `KOTOR_RPG_MAIN_WORK` | see the ledger | on 9614eaaa | AUTHORED-CHARACTER-01 §2g gender, K2-SESSION-LIST 69, the GALAXY-MAP-01 build plan (3a, 3b, 3c), the TEST 342 and addendum entries, and CODER's result entry. Pushed in this sitting |
 | `Shelf` | `656a274` | `656a274` | the galaxy ship bed's officer answered with Thanks. after the clearance. Pushed in this sitting |
 | `Lodestar` | `3a9d998` | `3a9d998` | the blueprint's gender (blank reads as none), Verify's companionNoGender warning, timePassed ends ongoing damage in rounds. Pushed in this sitting |
-| `Loom` | `579dfd7` | `579dfd7` | Loom writes a creature's gender from two ticks; the lock pins Lodestar 3a9d998 and Lens 90999eb. Pushed in this sitting |
+| `Loom` | `b9cbf97` | `b9cbf97` | Loom writes a creature's gender from two ticks; the lock pins Lodestar 3a9d998 (quoted as pub writes it) and Lens 90999eb. Pushed in this sitting |
 | `Lens` | `90999eb` | `90999eb` | unchanged this sitting |
 | `Atlas` | `a75f6f7` | `a75f6f7` | |
 | `HANDOFF` | this commit | on c254070 | the ledger and AUTHORED-CHARACTER-01 mirrors and these heads |
 
 KOTOR-RPG-APP-owner (the owner's clone) is at fcf7d0c, behind app 887dd99 and clean. It's the owner's, not CODER's, and was not touched.
 
-## The fixes sitting and its addendum — app 963fb10, Lodestar 3a9d998, Loom 579dfd7, Shelf 656a274 (MAIN, `PT-2752`, 2026-12-30, TEST 342 passed and the addendum)
+## The fixes sitting and its addendum — app 5fed2d1, Lodestar 3a9d998, Loom b9cbf97, Shelf 656a274 (MAIN, `PT-2752`, 2026-12-30, TEST 342 passed and the addendum)
 
 - K1-K5, P4, J1, J2, 42271 and item 48 from MAIN's K rulings; A, B and L1-L5 from the addendum. Companions take Auto Level Up (PT-2638 superseded on this point). Auto takes the highest-ranked legal pick, then the class's legal picks, and stops only with none legal.
-- L4, CODER's provisional reading of "extend": a recast extends only a copy in its last round. 55 mutants killed; FULL 6923/0 at 963fb10.
+- L4, CODER's provisional reading of "extend": a recast extends only a copy in its last round. 55 mutants killed; FULL 6926/0 at 5fed2d1 (the lock-quote commit on 963fb10, itself 6923/0).
 
 ## The player's alignment mastery, with S3 and S4 — app 9fa3419, Lodestar 9c56b7b, Loom 20c78f6 (MAIN, `PT-2752`, 2026-12-27, TEST 330 and I4 accepted)
 

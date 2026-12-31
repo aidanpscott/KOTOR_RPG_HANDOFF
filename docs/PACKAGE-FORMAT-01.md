@@ -471,6 +471,8 @@ damage = "1d12"        # this blade, not every long sword
 
 **⚠ And Verify says which world that is.** A package that declares worlds gets a Note in Loom's Verify, *Before any jump the ship is at "<id>", the first [[worlds]] row.*, so an author who reorders the table sees the start move. It is a note, not a fault: a package with only that note still reads "No problems found." (`PackageProblem.worldsStartAt`, `validateWorlds`).
 
+**⚠ And how a package opens its map — owner via MAIN, `PT-2752`, 2026-12-31 (M1).** A package chooses per terminal: `opens = "galaxy"` on a terminal placement opens the galaxy map straight from Use (the ship bed's map terminal does this), and a terminal with a `conversation` whose reply carries `galaxy.opened` puts a terminal page in front. The field and its refusals are `AREA-FORMAT-01 §3f`.
+
 ---
 
 ## ⚠ 4·0 A package declares which FORMAT it was written against — `PT-1366`

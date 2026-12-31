@@ -543,6 +543,26 @@ One of eight: `east`, `south-east`, `south`, `south-west`, `west`, `north-west`,
 
 An arrival (`§4·0`) takes the same field: the player and the party face its way when they arrive there.
 
+### ⚠⚠ `3f` · `opens = "galaxy"` — a terminal whose Use is the galaxy map, `PT-2752` (owner via MAIN, 2026-12-31, M1)
+
+```toml
+[[contents]]
+tag   = "galaxy-map.ship.1"
+from  = "placeables/galaxy-map"
+at    = [20, 4]
+kind  = "terminal"
+opens = "galaxy"      # Use opens the galaxy map, with no terminal page
+```
+
+**How a package chooses (owner, 12-31: "We could just go right to the galaxy map").** A terminal placement with `opens = "galaxy"` opens the galaxy map (`GALAXY-MAP-01`) on Use, as the ship's own map terminal does. The verb stays Use. A package that wants a terminal page in front instead leaves `opens` out and gives the terminal a `conversation` whose reply carries the `galaxy.opened` effect (`DIALOGUE-FORMAT-01`); that page then opens the map.
+
+- **`"galaxy"` is its one value.** Anything else is refused by name.
+- **On a terminal only:** `opens` on any other kind is refused.
+- **Not beside `conversation`:** a terminal opens the map or shows a page, never both, so the two together are refused.
+- Loom sets it on the placement sheet ("Opens the galaxy map"); turning it on clears the conversation, and choosing a conversation clears it.
+
+The door's `opens = "cleared"` (`§4a·1`) is the same word on a connection, where it names when the door opens; on a terminal placement it names what Use opens.
+
 ### ⚠ And what is NOT here — `PT-1550`
 
 **⚠ AMENDED (`PT-2746`, 2026-10-13): THE MAP NOW HAS K2's EXPLORED AREA; THE BOARD STAYS UNFOGGED.** The Map shows only what the party has explored of the current area (5 squares round each member, through no wall, only ever adding, kept per character in the log as `map.revealed`), and `blocksSight` is now read for it. Nothing below changes for the board: PT-1550 stands, there is no fog on the terrain in play. Two optional fields serve the Map: `mapped = true` in `[area]` ("fully mapped": the whole area explored at once, for towns and the like) and `[[map_notes]]` (`name`, `at = [x, y]`), a named place listed once its square is explored; a connection may carry `map_note = "…"` to name itself on the Map, else it is noted by where it leads (named once that area has been visited, else "Exit"). The original text follows.

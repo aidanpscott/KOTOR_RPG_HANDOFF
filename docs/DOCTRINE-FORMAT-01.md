@@ -140,6 +140,8 @@ reaction = [ { on = "character.downed", then = "rally" } ]
 
 **No target it can reach for.** A doctrine sees `DoctrineView` — self, enemies in initiative order, allies, and distances **if the caller has them.**
 
+**⚠⚠ No recast on a target already under it — the caster's rule, not a doctrine's** (MAIN, `PT-2752`, 2026-12-30, L4; the reading accepted as PROVISIONAL). The AI does not cast a power whose condition the target already has from that same power with more than one round left (`_castHarmAt`). CODER's reading of *"unless the cast would extend or strengthen it"*: a recast only refreshes its own copy, so it extends it only in that copy's last round, and no power strengthens its own condition by our rules. Every doctrine gets this, and none can turn it off. Beds: `a_power_is_not_cast_on_one_already_under_it_test`, and the TEST 221 Fearless One bed (Force Slow until it lands, then not again while more than one round of it is left).
+
 **⚠ No reactions.** `PT-1373`: a trigger produces an event and a reaction consumes one; **a doctrine is neither — it is a decision procedure invoked at a known point.** They are two mechanisms and this file is one of them.
 
 ---

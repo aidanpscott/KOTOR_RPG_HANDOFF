@@ -456,7 +456,7 @@
 
 | Feat | Description | Effects |
 |---|---|---|
-| **Light Side Enlightenment** | Jedi Masters are greatly attuned to the light. Their presence inspires; close companions grow more in touch with the light side by example, while others rebel and fall further. | Shifts companion alignment. **Matures as the Master learns more about the Force.** |
+| **Light Side Enlightenment** | Jedi Masters are greatly attuned to the light. Their presence inspires; close companions grow more in touch with the light side by example, while others rebel and fall further. Granted free to the Jedi Sage at level 1. (note: MAIN, 2027-01-01, `PT-2752`, ruling 2: K2's `jma` `_list` 3 at `_granted` 1.) | Shifts companion alignment. **Matures as the Master learns more about the Force.** |
 
 
 ## Sith Lord
@@ -465,7 +465,7 @@
 
 | Feat | Description | Effects |
 |---|---|---|
-| **Dark Side Corruption** | A Sith Lord's command of the dark side is so great that it influences his companions. Some grow more corrupt; others find new resolve and align further with the light. | Shifts companion alignment. **Strengthens as the Sith Lord grows in power.** |
+| **Dark Side Corruption** | A Sith Lord's command of the dark side is so great that it influences his companions. Some grow more corrupt; others find new resolve and align further with the light. Granted free to the Sith Sorcerer at level 1. (note: MAIN, 2027-01-01, `PT-2752`, ruling 2: K2's `sld` `_list` 3 at `_granted` 1.) | Shifts companion alignment. **Strengthens as the Sith Lord grows in power.** |
 
 
 ## Force classes and the Brawler

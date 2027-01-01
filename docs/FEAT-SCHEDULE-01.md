@@ -13,9 +13,9 @@
 | **Soldier** | 18 | **23** | | Weaponmaster | 11 | **16** |
 | **Scout** | 11 | **16** | | Jedi Master | 7 | **11** |
 | **Smuggler** | 8 | **11** | | Watchman | 10 | **15** |
-| **Guardian** | 13 | **20** | | Marauder | 11 | **16** |
+| **Guardian** | 13 | **20** | | Marauder *(K2's own class; ours, the Sith Marauder, differs: 10/15, Totals below; noted 2027-01-01, PT-2752)* | 11 | **16** |
 | **Consular** | 7 | **11** | | Sith Lord | 7 | **11** |
-| **Sentinel** | 10 | **15** | | Assassin | 7 | **10** |
+| **Sentinel** | 10 | **15** | | Assassin *(K2's own class; ours, the Sith Assassin, differs: 10/15, left column and Totals below; noted 2027-01-01, PT-2752)* | 7 | **10** |
 | **Marksman** | 12 | **18** | | **Machinist** | 8 | **11** |
 | **Engineer** | 10 | **16** | | **Bounty Hunter** | 13 | **16** |
 | **Sith Warrior** | 13 | **20** | | | | |
@@ -26,7 +26,7 @@
 | **Treasure Hunter** | 11 | **16** | | | | |
 | **Medic** | 8 | **11** | | | | |
 | **Brawler** | 14 | **18** | | | | |
-| **Duelist** | 10 | **15** | | **Tech Specialist** *(prestige)* | 7 | **11** |
+| **Duelist** | 10 | **15** | | **Tech Specialist** *(prestige; ⚠ corrected 7 to 8, MAIN, 2027-01-01, PT-2752, ruling B: K2 k2_featgain.2da tec_reg (feats at 1, 2, 5, 8 … 29), this document's level table and feat_levels all give 8 by 20 and 11 by 30; the 7 of 2026-08-24, PT-140, was an error)* | 8 | **11** |
 | | | | | **Smuggler** | 8 | **11** |
 
 > **⚠ THREE L20 CELLS CORRECTED — MAIN, 2026-12-31 (`PT-2752`, "the at-20 disagreement": the latest ruling wins).** The Bounty Hunter's 11, the Medic's 7 and the Brawler's 12 (set 2026-08-23 under `PT-68` and 2026-08-24 under `PT-140`) are now 13, 8 and 14: CLASSES-STANDARD-PHB's progression tables, drafted later on 2026-08-24, give those counts; `feat_levels` is read from them (`PT-2752`, TEST 191 gap 5, 2026-10-22); and the owner's ruling of 2026-12-31 (the missing feat levels) kept that documented 1–20. The L30 totals were never in question.
@@ -182,7 +182,7 @@ scoundrel: 15
 | **Sentinel** | 10 | **15** |
 | **Marksman** | 12 | **18** |
 | **Engineer** | 10 | **16** |
-| **Tech Spec** | 8 | **11** |
+| **Tech Spec** *(8 confirmed, MAIN, 2027-01-01, PT-2752, ruling B: K2 k2_featgain.2da tec_reg, the level table and feat_levels give 8 by 20)* | 8 | **11** |
 | **Weaponmstr** | 11 | **16** |
 | **Jedi Sage** | 7 | **11** | **⚠ was `Jedi Master`; the class was cut and the line moved — `PT-215`** |
 | **Watchman** | 10 | **15** |

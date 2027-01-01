@@ -25,6 +25,10 @@ The owner: *"I want to do each by category and each by class because I want to h
 - **When the owner rules a class:**
   - its top 30 per category goes into `recommended.toml` marked RULED, not PROVISIONAL;
   - a section below records it, citing his ruling by date and `PT-2752`.
+- **The feats newly buyable under the Jedi feats as K2 (owner, 2026-12-31) go into the lists like this:**
+  - in a ruled list: just above the owned grants at the foot, so the ruled order is unchanged;
+  - in a Force class or prestige class read through a K2 column (Jedi Sage `jma`, Sith Sorcerer `sld`, Tech Specialist `tec` and the mirrors) that has no K2 top of its own: at the place K2's `<col>_recom` ranks it, else in the identity draft's order (MAIN ruling 3, 2026-12-31);
+  - Finesse: Melee Weapons and Stealth Run in the Soldier and Scoundrel lineage (Soldier, Bounty Hunter, Duelist; Smuggler, Agent, Saboteur, Scoundrel): ranked low, after every feat the class already lists and just above its owned tail; they are not early picks (MAIN ruling 2, 2026-12-31).
 - **The level cap is 30.** The coverage bed (`auto_completes_every_class_to_twenty_test.dart` in the app) walks every class and chassis from 1 to 30 on its ranked lists alone. The ability-reach rule applies (OWNER RULING, 2026-12-31, option (ii)): a level's attribute point goes first to an ability whose +1 reaches a ranked pick that is otherwise out of reach before the next point.
 
 ## 2. Base classes
@@ -36,11 +40,11 @@ The owner: *"I want to do each by category and each by class because I want to h
 ### 2.5 Jedi Sentinel — not yet ruled
 ### 2.6 Jedi Consular — RULED (owner, 2026-12-31, `PT-2752`, the Consular review)
 
-- **Feats, RULED, in this order:** Dueling, Toughness, Conditioning (K2's `jcn_recom` opening, kept), Loremaster, Advanced Dueling, Linguist, Improved Conditioning, Advanced Loremaster, Regenerate Vitality Points, Improved Linguist, Grand Loremaster, then MAIN's wide-first rest.
-  - Why: K2's Consular spent four picks on Jedi feats our rules grant free (Regenerate Force Points, Advanced and Master Jedi Defense, Weapon Focus: Lightsaber), so the K2 order alone left only generic feats. The owner chose the scholar for those picks.
+- **Feats, RULED (re-ruled by MAIN with the Jedi feats, 2026-12-31), in this order:** Empathy, Toughness, Regenerate Force Points, Advanced Jedi Defense, Loremaster, Improved Empathy, Master Jedi Defense, Advanced Loremaster, Conditioning, Master Empathy, Linguist; then Dueling, Advanced Dueling, Improved Conditioning, Regenerate Vitality Points, Improved Linguist, Grand Loremaster; then MAIN's wide-first order for the rest.
+  - Why: the owner's ruling of 2026-12-31 (the Jedi feats as K2) made Regenerate Force Points, Advanced and Master Jedi Defense and Empathy's three tiers buyable, so the four picks the first ruling gave the scholar go back to the Jedi feats. This replaces the first ruling's order (Dueling, Toughness, Conditioning, …).
   - His owned Weapon Proficiency: Blaster and Melee Weapons (classes.toml `starting_proficiencies`) are last.
-  - A single-class walk (example) takes the 11 at levels 1, 3, 6, 9, 12, 15, 18, 21, 24, 27, 30.
-- **The Jedi feats opened by the owner's ruling of 2026-12-31 (the Jedi feats as K2)** sit at the foot of his feat list, above his owned grants, so the ruled order is unchanged: Regenerate Force Points, Advanced Jedi Defense, Weapon Focus: Lightsaber, Master Jedi Defense (K2's `jcn_recom` 5, 6, 7 and 9), then Empathy's three tiers, Finesse: Lightsabers, Finesse: Melee Weapons and Stealth Run (K2 ranks none). By K2's ranks they would fall after his 2nd pick (Toughness), before Conditioning; that is for the owner.
+  - No entry sits above its prerequisite: Advanced Jedi Defense after the Jedi Defense he holds from level 1, Master Jedi Defense after Advanced, Improved and Master Empathy after Empathy, Advanced Loremaster after Loremaster.
+  - A single-class walk takes the 11 at levels 1, 3, 6, 9, 12, 15, 18, 21, 24, 27, 30 (the coverage bed, 2026-12-31, light and dark, 8s and normal). That is an example, not a schedule.
 - **Powers and forms, RULED, unchanged:** K2's `light_recom`, `dark_recom` and suggested forms on top, as before.
 - **Attacks, skills, attributes and attribute order, RULED, unchanged.**
 ### 2.7 The other base classes — not yet ruled

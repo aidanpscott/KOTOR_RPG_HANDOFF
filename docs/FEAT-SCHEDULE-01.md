@@ -17,17 +17,19 @@
 | **Consular** | 7 | **11** | | Sith Lord | 7 | **11** |
 | **Sentinel** | 10 | **15** | | Assassin | 7 | **10** |
 | **Marksman** | 12 | **18** | | **Machinist** | 8 | **11** |
-| **Engineer** | 10 | **16** | | **Bounty Hunter** | 11 | **16** |
+| **Engineer** | 10 | **16** | | **Bounty Hunter** | 13 | **16** |
 | **Sith Warrior** | 13 | **20** | | | | |
 | **Sith Assassin** | 10 | **15** | | | | |
 | **Sith Inquisitor** | 7 | **11** | | | | |
 | **Sith Battlemaster** | 12 | **18** | | | | |
 | **Agent** | 10 | **15** | | | | |
 | **Treasure Hunter** | 11 | **16** | | | | |
-| **Medic** | 7 | **11** | | | | |
-| **Brawler** | 12 | **18** | | | | |
+| **Medic** | 8 | **11** | | | | |
+| **Brawler** | 14 | **18** | | | | |
 | **Duelist** | 10 | **15** | | **Tech Specialist** *(prestige)* | 7 | **11** |
 | | | | | **Smuggler** | 8 | **11** |
+
+> **⚠ THREE L20 CELLS CORRECTED — MAIN, 2026-12-31 (`PT-2752`, "the at-20 disagreement": the latest ruling wins).** The Bounty Hunter's 11, the Medic's 7 and the Brawler's 12 (set 2026-08-23 under `PT-68` and 2026-08-24 under `PT-140`) are now 13, 8 and 14: CLASSES-STANDARD-PHB's progression tables, drafted later on 2026-08-24, give those counts; `feat_levels` is read from them (`PT-2752`, TEST 191 gap 5, 2026-10-22); and the owner's ruling of 2026-12-31 (the missing feat levels) kept that documented 1–20. The L30 totals were never in question.
 
 > **The Soldier's 23 is the ceiling. The Assassin's 10 is the floor.**
 

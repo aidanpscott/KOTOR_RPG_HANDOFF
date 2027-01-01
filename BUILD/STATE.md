@@ -16,7 +16,7 @@ All shared clones are clean and at their origin/main once this push sitting land
 | `KOTOR_RPG_MAIN_WORK` | `017a7499a` | `017a7499a` | every class's feat, attack and skill lists ruled (RECOMMENDED-01), attack picks every level to 30 (Ruling A), Tech Specialist 8 (Ruling B), the power lists in check_recommended_order |
 | `Shelf` | `8c31651` | `8c31651` | classes, feats and recommended regenerated. Pushed in this sitting |
 | `Lodestar` | `39e3f6d` | `39e3f6d` | a feat taken twice in the ledger is read once. Pushed in this sitting |
-| `Loom` | `10545d7` | `10545d7` | unchanged this sitting |
+| `Loom` | `a4c18de` | `a4c18de` | the Lodestar lock moved to 39e3f6d (check_engine_pin). Pushed in this sitting |
 | `Lens` | `90999eb` | `90999eb` | unchanged this sitting |
 | `Atlas` | `a75f6f7` | `a75f6f7` | |
 | `HANDOFF` | this commit | on d238310 | the ledger and doc mirrors, the Recommended review files for all 39 classes, these heads |

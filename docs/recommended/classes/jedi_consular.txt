@@ -4,7 +4,7 @@ Text only. Names and effects are this project's own rules text, not the games'.
 
 RECOMMENDED IS AN ORDER, NOT A LEVEL TABLE (owner, PT-2752, 2026-12-31): each time a pick is due, Recommended takes the first entry of the levelling class's list that the character does not hold and may legally take now.
 STATUS: RULED (owner, PT-2752, 2026-12-31, the Consular review).
-SOURCE: the owner's order at the top of the feat list, MAIN's order below it; the other lists as drafted, RULED with the class.
+SOURCE: MAIN's re-rule with the Jedi feats (2026-12-31) at the top of the feat list, MAIN's order below it; the other lists as the owner ruled them, unchanged.
 IDENTITY: K2 Jedi Consular's own order, then the scholar's guard.
 METHOD: the owner sets each list's order; below his picks the list follows the class identity. Until he rules the class, this draft stays live. The walk below is an example only: the levels are what a single-class character gets walking the lists.
 
@@ -72,17 +72,17 @@ basis: RULED (owner, PT-2752, 2026-12-31, the Consular review), unchanged: K2 jc
 
 FEATS - 95 in the list, in order, top 30 shown
 basis: RULED (owner, PT-2752, 2026-12-31, the Consular review; feats re-ruled by MAIN with the Jedi feats, 2026-12-31): feats, in this order, Empathy, Toughness, Regenerate Force Points, Advanced Jedi Defense, Loremaster, Improved Empathy, Master Jedi Defense, Advanced Loremaster, Conditioning, Master Empathy, Linguist, then Dueling, Advanced Dueling, Improved Conditioning, Regenerate Vitality Points, Improved Linguist, Grand Loremaster, then MAIN's wide-first rest, his owned Weapon Proficiency: Blaster and Melee Weapons last; powers: K2's light_recom and dark_recom (k2_spells.2da) on top as before; forms: K2's suggested second and third first; attacks, the identity draft (K2 Jedi Consular's own order, then the scholar's guard); powers: K2's light_recom and dark_recom (k2_spells.2da) on top, then every other power level-up may buy (heal control buff droid damage utility); forms: K2's suggested second and third (forms.toml) first, then by identity
- 1. Empathy - the owner's pick, #1 (RULED, the Consular review)
- 2. Toughness - the owner's pick, #2 (RULED, the Consular review)
- 3. Regenerate Force Points - the owner's pick, #3 (RULED, the Consular review)
- 4. Advanced Jedi Defense - the owner's pick, #4 (RULED, the Consular review)
- 5. Loremaster - the owner's pick, #5 (RULED, the Consular review)
- 6. Improved Empathy - the owner's pick, #6 (RULED, the Consular review)
- 7. Master Jedi Defense - the owner's pick, #7 (RULED, the Consular review)
- 8. Advanced Loremaster - the owner's pick, #8 (RULED, the Consular review)
- 9. Conditioning - the owner's pick, #9 (RULED, the Consular review)
-10. Master Empathy - the owner's pick, #10 (RULED, the Consular review)
-11. Linguist - the owner's pick, #11 (RULED, the Consular review)
+ 1. Empathy - MAIN's pick, #1 (RULED, MAIN's re-rule with the Jedi feats (2026-12-31))
+ 2. Toughness - MAIN's pick, #2 (RULED, MAIN's re-rule with the Jedi feats (2026-12-31))
+ 3. Regenerate Force Points - MAIN's pick, #3 (RULED, MAIN's re-rule with the Jedi feats (2026-12-31))
+ 4. Advanced Jedi Defense - MAIN's pick, #4 (RULED, MAIN's re-rule with the Jedi feats (2026-12-31))
+ 5. Loremaster - MAIN's pick, #5 (RULED, MAIN's re-rule with the Jedi feats (2026-12-31))
+ 6. Improved Empathy - MAIN's pick, #6 (RULED, MAIN's re-rule with the Jedi feats (2026-12-31))
+ 7. Master Jedi Defense - MAIN's pick, #7 (RULED, MAIN's re-rule with the Jedi feats (2026-12-31))
+ 8. Advanced Loremaster - MAIN's pick, #8 (RULED, MAIN's re-rule with the Jedi feats (2026-12-31))
+ 9. Conditioning - MAIN's pick, #9 (RULED, MAIN's re-rule with the Jedi feats (2026-12-31))
+10. Master Empathy - MAIN's pick, #10 (RULED, MAIN's re-rule with the Jedi feats (2026-12-31))
+11. Linguist - MAIN's pick, #11 (RULED, MAIN's re-rule with the Jedi feats (2026-12-31))
 12. Dueling - MAIN's wide-first order (RULED with the class)
 13. Advanced Dueling - MAIN's wide-first order (RULED with the class)
 14. Improved Conditioning - MAIN's wide-first order (RULED with the class)
